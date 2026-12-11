@@ -1,0 +1,286 @@
+{
+  "id": "chicken-korma",
+  "num": 11,
+  "rev": 1,
+  "title": "Chicken korma",
+  "category": "Mains",
+  "desc": "A mild Mughlai curry of chicken in curd, fried onions and cashew paste. Rich without being hot.",
+  "kicker": "Mild, rich and nutty",
+  "added": "2026-12-12",
+  "tags": [
+    "korma",
+    "mughlai",
+    "mild",
+    "creamy",
+    "festive",
+    "gravy",
+    "high protein",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken, bone-in curry cut",
+      "short": "chicken",
+      "note": "curry cut, skinned",
+      "amount": 800,
+      "unit": "g",
+      "protein": 12,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "curd",
+      "name": "Thick curd (dahi)",
+      "short": "curd",
+      "note": "whisked",
+      "amount": 150,
+      "unit": "g",
+      "protein": 4,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Plain coconut yoghurt",
+            "short": "coconut yoghurt",
+            "note": "unsweetened",
+            "protein": 1,
+            "contains": [
+              "coconut"
+            ],
+            "amount": null
+          },
+          {
+            "name": "Lemon juice mixed with water",
+            "short": "lemon and water",
+            "note": "use half the amount of curd, as a liquid",
+            "amount": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "ghee",
+      "name": "Ghee",
+      "short": "ghee",
+      "amount": 3,
+      "unit": "tbsp",
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": {
+          "name": "Oil",
+          "short": "oil",
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "sliced thin",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    },
+    {
+      "key": "gg",
+      "name": "Ginger-garlic paste",
+      "amount": 1.5,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "cardamom",
+      "name": "Green cardamom pods",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cloves",
+      "name": "Cloves",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cinnamon",
+      "name": "Cinnamon stick",
+      "note": "about 5 cm",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cashews",
+      "name": "Cashews",
+      "short": "cashews",
+      "note": "soaked in warm water for 15 minutes",
+      "amount": 30,
+      "unit": "g",
+      "protein": 18,
+      "contains": [
+        "nuts"
+      ]
+    },
+    {
+      "key": "coriPowder",
+      "name": "Coriander powder",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "kashmiri",
+      "name": "Kashmiri chilli powder",
+      "note": "for colour; it is mild",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "to finish",
+      "amount": 10,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "onions",
+      "title": "Brown the onions",
+      "body": [
+        "Heat {amt:ghee} {nm:ghee} in a heavy pot. Cook {amt:onion} sliced onions on medium until deep golden.",
+        "Lift out half of them and set aside to blend later."
+      ],
+      "timer": 900,
+      "range": "12–15 min",
+      "look": "Deep golden onions, not burnt."
+    },
+    {
+      "id": "paste",
+      "title": "Make the cashew-onion paste",
+      "body": [
+        "Blend the reserved onions with {amt:cashews} soaked cashews and a splash of water until perfectly smooth."
+      ],
+      "est": 300,
+      "look": "A smooth pale-brown paste."
+    },
+    {
+      "id": "spices",
+      "title": "Cook the chicken",
+      "body": [
+        "To the pot add {amt:cardamom} cardamom, {amt:cloves} cloves, {amt:cinnamon} cinnamon and {amt:gg} ginger-garlic paste. Stir for a minute.",
+        "Add {amt:chicken} chicken, {amt:coriPowder} coriander powder, {amt:kashmiri} Kashmiri chilli, {amt:turmeric} turmeric and {amt:salt} salt. Cook until the chicken turns opaque."
+      ],
+      "timer": 480,
+      "range": "6–8 min",
+      "look": "Chicken sealed on the outside."
+    },
+    {
+      "id": "curd",
+      "title": "Add the curd",
+      "body": [
+        "Lower the heat, then stir in {amt:curd} {nm:curd} a little at a time so it doesn't split. Cook until the oil separates."
+      ],
+      "timer": 480,
+      "range": "6–8 min",
+      "look": "A thick masala with the oil on top."
+    },
+    {
+      "id": "simmer",
+      "title": "Simmer",
+      "body": [
+        "Add the cashew paste and {amt:water} water. Cover and cook on low until the chicken is tender."
+      ],
+      "timer": 1500,
+      "range": "20–25 min",
+      "look": "Tender chicken in a creamy, pale-gold gravy.",
+      "alerts": [
+        {
+          "key": "stir",
+          "title": "Stir gently",
+          "text": "Scrape the bottom so the cashew paste doesn't catch.",
+          "after": 720
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "title": "Finish",
+      "body": [
+        "Stir in {amt:garam} garam masala and top with {amt:coriander} coriander. Rest for 5 minutes."
+      ],
+      "est": 360
+    }
+  ],
+  "finish": {
+    "title": "Chicken korma is ready",
+    "text": "Serve with naan or pulao."
+  },
+  "tips": [
+    {
+      "title": "The curd split",
+      "icon": "drop",
+      "items": [
+        "Take the pot off the heat, whisk the curd well and add it very slowly next time, stirring constantly."
+      ]
+    }
+  ],
+  "image": "curry-cream.svg",
+  "imageAlt": "Illustration of a bowl of creamy chicken curry with naan"
+}

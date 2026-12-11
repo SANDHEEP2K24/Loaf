@@ -1,0 +1,242 @@
+{
+  "id": "tandoori-chicken",
+  "num": 23,
+  "rev": 1,
+  "title": "Tandoori chicken",
+  "category": "Sides",
+  "desc": "Smoky, red, yoghurt-marinated chicken legs roasted until charred. Better made the day before.",
+  "kicker": "Oven roast · marinate 4 hours",
+  "added": "2026-12-12",
+  "tags": [
+    "tandoori",
+    "oven",
+    "roast",
+    "north indian",
+    "party",
+    "weekend",
+    "high protein",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken drumsticks",
+      "short": "chicken",
+      "note": "about 8 drumsticks, skin removed, slashed to the bone",
+      "amount": 800,
+      "unit": "g",
+      "protein": 13,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "lemonA",
+      "name": "Lemon juice, for the first marinade",
+      "short": "lemon juice",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 1,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "curd",
+      "name": "Thick curd (dahi)",
+      "short": "curd",
+      "note": "thick, hung if you can",
+      "amount": 150,
+      "unit": "g",
+      "protein": 4,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Plain coconut yoghurt",
+            "short": "coconut yoghurt",
+            "note": "unsweetened",
+            "protein": 1,
+            "contains": [
+              "coconut"
+            ],
+            "amount": null
+          },
+          {
+            "name": "Lemon juice mixed with water",
+            "short": "lemon and water",
+            "note": "use half the amount of curd, as a liquid",
+            "amount": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "gg",
+      "name": "Ginger-garlic paste",
+      "amount": 2,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "kashmiri",
+      "name": "Kashmiri chilli powder",
+      "note": "for colour; it is mild",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "kasuri",
+      "name": "Kasuri methi (dried fenugreek)",
+      "short": "kasuri methi",
+      "note": "crushed between your palms",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "key": "butter",
+      "name": "Butter",
+      "short": "butter",
+      "note": "melted, for basting",
+      "amount": 1,
+      "unit": "tbsp",
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": {
+          "name": "Oil",
+          "short": "oil",
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "chaat",
+      "name": "Chaat masala",
+      "note": "to finish",
+      "amount": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": "first",
+      "title": "First marinade",
+      "body": [
+        "Make deep slashes in the {amt:chicken} chicken. Rub with {amt:lemonA} lemon juice, {amt:salt} salt and {amt:chilliPowder} chilli powder and rest."
+      ],
+      "timer": 1200,
+      "look": "Chicken pieces rubbed red with the seasoning."
+    },
+    {
+      "id": "second",
+      "title": "Main marinade",
+      "body": [
+        "Mix {amt:curd} {nm:curd}, {amt:gg} ginger-garlic paste, {amt:kashmiri} Kashmiri chilli, {amt:garam} garam masala, {amt:kasuri} kasuri methi and {amt:oil} oil. Coat the chicken well. Cover and refrigerate."
+      ],
+      "timer": 14400,
+      "range": "4 hours, or overnight",
+      "look": "A thick red marinade, even on the slashes."
+    },
+    {
+      "id": "roast",
+      "title": "Roast",
+      "body": [
+        "Heat the oven to 230°C. Place the chicken on a rack over a foil-lined tray. Roast, turning once, until charred at the edges and cooked through. Cut one piece open to check: no pink inside and the juices run clear (74°C in the middle)."
+      ],
+      "timer": 2100,
+      "range": "30–35 min",
+      "look": "Deep red with charred tips.",
+      "alerts": [
+        {
+          "key": "turn",
+          "title": "Turn and baste",
+          "text": "Flip the chicken and brush with melted butter.",
+          "after": 1020
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "title": "Finish",
+      "body": [
+        "Brush with {amt:butter} {nm:butter} again, then rest for 5 minutes. Sprinkle with {amt:chaat} chaat masala and lemon juice."
+      ],
+      "timer": 300
+    }
+  ],
+  "notes": [
+    {
+      "text": "Bone-in chicken is weighed with the bones."
+    }
+  ],
+  "finish": {
+    "title": "Tandoori chicken is ready",
+    "text": "Serve with mint chutney, sliced onion and lemon."
+  },
+  "tips": [
+    {
+      "title": "It looks pale",
+      "icon": "flame",
+      "items": [
+        "Use Kashmiri chilli for colour and finish under the grill for 3–4 minutes."
+      ]
+    },
+    {
+      "title": "The chicken is dry",
+      "icon": "info",
+      "items": [
+        "Use skinned legs with a thick marinade and don't overcook. Check at 30 minutes."
+      ]
+    }
+  ],
+  "image": "roast-chicken.svg",
+  "imageAlt": "Illustration of roasted chicken legs"
+}

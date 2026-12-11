@@ -1,0 +1,229 @@
+{
+  "id": "chicken-sukka",
+  "num": 46,
+  "rev": 1,
+  "title": "Chicken sukka",
+  "category": "Sides",
+  "desc": "A dry, deeply spiced Mangalorean chicken coated in roasted coconut and chilli masala.",
+  "kicker": "Mangalorean dry curry",
+  "added": "2026-12-12",
+  "tags": [
+    "sukka",
+    "mangalorean",
+    "karnataka",
+    "coconut",
+    "dry",
+    "spicy",
+    "high protein",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken, bone-in curry cut",
+      "short": "chicken",
+      "note": "small curry cut, skinned",
+      "amount": 600,
+      "unit": "g",
+      "protein": 12,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "finely chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    },
+    {
+      "key": "curryLeaves",
+      "name": "Curry leaf sprigs",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "gg",
+      "name": "Ginger-garlic paste",
+      "amount": 1.5,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "key": "dryRed",
+      "name": "Dried red chillies",
+      "amount": 6,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "corSeeds",
+      "name": "Coriander seeds",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "key": "cumin",
+      "name": "Cumin seeds (jeera)",
+      "short": "cumin seeds",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "pepper",
+      "name": "Black pepper",
+      "note": "freshly crushed",
+      "amount": 1,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "coconut",
+      "name": "Grated coconut",
+      "note": "fresh or frozen",
+      "amount": 40,
+      "unit": "g",
+      "contains": [
+        "coconut"
+      ]
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "to finish",
+      "amount": 10,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "roast",
+      "title": "Roast and grind the masala",
+      "body": [
+        "Dry-roast {amt:dryRed} chillies, {amt:corSeeds} coriander seeds, {amt:cumin} cumin and {amt:pepper} pepper until fragrant. Add {amt:coconut} coconut for the last minute until lightly golden.",
+        "Cool and grind with a splash of water to a coarse paste."
+      ],
+      "est": 600,
+      "look": "A coarse, fragrant brown paste."
+    },
+    {
+      "id": "base",
+      "title": "Cook the base",
+      "body": [
+        "Heat {amt:oil} {nm:oil} in a wide pan. Add {amt:curryLeaves} curry leaves and {amt:onion} chopped onions. Fry until golden. Add {amt:gg} ginger-garlic paste for a minute."
+      ],
+      "timer": 600,
+      "range": "8–10 min",
+      "look": "Golden onions."
+    },
+    {
+      "id": "chicken",
+      "title": "Cook the chicken",
+      "body": [
+        "Add {amt:chicken} chicken, {amt:turmeric} turmeric and {amt:salt} salt. Cook on high for 5 minutes. Add {amt:water} water, cover and cook on low until tender."
+      ],
+      "timer": 1500,
+      "range": "20–25 min",
+      "look": "Chicken tender.",
+      "alerts": [
+        {
+          "key": "stir",
+          "title": "Check the pan",
+          "text": "Add a splash of water if it dries out before the chicken is tender.",
+          "after": 720
+        }
+      ]
+    },
+    {
+      "id": "dry",
+      "title": "Add the masala and dry it out",
+      "body": [
+        "Stir in the ground masala. Cook uncovered on medium, stirring, until the masala clings to the chicken and the pan is dry. Finish with {amt:lemon} lemon juice and {amt:coriander} coriander."
+      ],
+      "timer": 480,
+      "range": "6–8 min",
+      "look": "A dry, dark masala clinging to the chicken."
+    }
+  ],
+  "notes": [
+    {
+      "text": "Bone-in chicken is weighed with the bones."
+    }
+  ],
+  "finish": {
+    "title": "Chicken sukka is ready",
+    "text": "Serve with rice and dal, or neer dosa."
+  },
+  "tips": [
+    {
+      "title": "The masala is raw",
+      "icon": "check",
+      "items": [
+        "Cook the masala for the full 6–8 minutes until the raw smell goes."
+      ]
+    }
+  ],
+  "image": "dry-fry.svg",
+  "imageAlt": "Illustration of dry-fried chicken in a pan"
+}

@@ -1,0 +1,203 @@
+{
+  "id": "buffalo-chicken-wings",
+  "num": 41,
+  "rev": 1,
+  "title": "Buffalo chicken wings",
+  "category": "Sides",
+  "desc": "Crisp, oven-baked wings tossed in a tangy, buttery hot sauce. No deep fryer needed.",
+  "kicker": "Oven-baked · hot sauce and butter",
+  "added": "2026-12-12",
+  "tags": [
+    "wings",
+    "buffalo",
+    "baked",
+    "oven",
+    "spicy",
+    "party",
+    "game day",
+    "western",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken wings",
+      "short": "chicken",
+      "note": "wings split at the joint, tips removed",
+      "amount": 800,
+      "unit": "g",
+      "protein": 10,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "bakingPowder",
+      "name": "Baking powder",
+      "note": "not baking soda",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "pepper",
+      "name": "Black pepper",
+      "note": "freshly crushed",
+      "amount": 0.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "garlicPowder",
+      "name": "Garlic powder",
+      "amount": 1,
+      "unit": "tsp",
+      "contains": [
+        "garlic"
+      ]
+    },
+    {
+      "key": "hotSauce",
+      "name": "Hot sauce",
+      "note": "such as Frank's RedHot or Tabasco",
+      "amount": 60,
+      "unit": "ml",
+      "spice": true
+    },
+    {
+      "key": "butter",
+      "name": "Butter",
+      "short": "butter",
+      "note": "melted",
+      "amount": 3,
+      "unit": "tbsp",
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": {
+          "name": "Oil",
+          "short": "oil",
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "vinegar",
+      "name": "White vinegar",
+      "short": "vinegar",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "celery",
+      "name": "Celery sticks",
+      "note": "to serve",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "celery"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "dry",
+      "title": "Dry and season",
+      "body": [
+        "Heat the oven to 220°C and line a tray with foil, with a wire rack on top. Pat {amt:chicken} wings completely dry with paper towels.",
+        "Toss with {amt:bakingPowder} baking powder, {amt:salt} salt, {amt:pepper} pepper and {amt:garlicPowder} garlic powder."
+      ],
+      "est": 480,
+      "look": "Dry wings with a fine dusting of seasoning. Dry is what makes them crisp."
+    },
+    {
+      "id": "bake",
+      "title": "Bake",
+      "body": [
+        "Lay the wings on the rack, not touching, and bake, turning once, until the skin is deep golden and crisp. Cut one piece open to check: no pink inside and the juices run clear (74°C in the middle)."
+      ],
+      "timer": 3000,
+      "range": "45–50 min",
+      "look": "Blistered, crisp skin.",
+      "alerts": [
+        {
+          "key": "turn",
+          "title": "Turn the wings",
+          "text": "Flip the wings so both sides crisp.",
+          "after": 1500
+        }
+      ]
+    },
+    {
+      "id": "sauce",
+      "title": "Make the sauce",
+      "body": [
+        "Whisk {amt:hotSauce} hot sauce, {amt:butter} {nm:butter} and {amt:vinegar} vinegar in a large bowl."
+      ],
+      "est": 180,
+      "look": "A glossy, orange-red sauce."
+    },
+    {
+      "id": "toss",
+      "title": "Toss",
+      "body": [
+        "Toss the hot wings in the sauce until coated. Serve at once with {amt:celery} celery sticks."
+      ],
+      "est": 120
+    }
+  ],
+  "notes": [
+    {
+      "text": "Air fryer: 200°C for 22–25 minutes, shaking halfway."
+    }
+  ],
+  "finish": {
+    "title": "Buffalo chicken wings are ready",
+    "text": "Serve with a cooling dip such as curd with lemon and salt."
+  },
+  "tips": [
+    {
+      "title": "The skin is not crisp",
+      "icon": "flame",
+      "items": [
+        "Dry the wings well, use baking powder (not soda) and put them on a rack."
+      ]
+    },
+    {
+      "title": "The sauce is too hot",
+      "icon": "flame",
+      "items": [
+        "Add more butter. Melted butter softens the heat."
+      ]
+    }
+  ],
+  "image": "wings-red.svg",
+  "imageAlt": "Illustration of chicken wings in a red sauce"
+}

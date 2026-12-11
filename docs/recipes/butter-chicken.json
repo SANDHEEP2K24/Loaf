@@ -1,0 +1,345 @@
+{
+  "id": "butter-chicken",
+  "num": 6,
+  "rev": 1,
+  "title": "Butter chicken",
+  "category": "Mains",
+  "desc": "Tandoor-style chicken in a silky, mildly sweet tomato and butter gravy. Rich, gentle and made for naan or rice.",
+  "kicker": "Murgh makhani · marinate ahead",
+  "added": "2026-12-12",
+  "tags": [
+    "butter chicken",
+    "murgh makhani",
+    "punjabi",
+    "north indian",
+    "gravy",
+    "creamy",
+    "mild",
+    "festive",
+    "high protein",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken thigh, boneless, skinless",
+      "short": "chicken",
+      "note": "cut into 4 cm pieces",
+      "amount": 600,
+      "unit": "g",
+      "protein": 19,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "curd",
+      "name": "Thick curd (dahi)",
+      "short": "curd",
+      "note": "whisked",
+      "amount": 100,
+      "unit": "g",
+      "protein": 4,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Plain coconut yoghurt",
+            "short": "coconut yoghurt",
+            "note": "unsweetened",
+            "protein": 1,
+            "contains": [
+              "coconut"
+            ],
+            "amount": null
+          },
+          {
+            "name": "Lemon juice mixed with water",
+            "short": "lemon and water",
+            "note": "use half the amount of curd, as a liquid",
+            "amount": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "ggM",
+      "name": "Ginger-garlic paste, for the marinade",
+      "short": "ginger-garlic paste",
+      "amount": 1,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "kashM",
+      "name": "Kashmiri chilli powder",
+      "note": "for the marinade",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "saltM",
+      "name": "Salt, for the marinade",
+      "short": "salt",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "oilM",
+      "name": "Oil, for the chicken",
+      "short": "oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "tomato",
+      "name": "Tomatoes, medium",
+      "note": "about 500 g, roughly chopped",
+      "amount": 5,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "ggG",
+      "name": "Ginger-garlic paste, for the gravy",
+      "short": "ginger-garlic paste",
+      "amount": 1,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "butter",
+      "name": "Butter",
+      "short": "butter",
+      "amount": 3,
+      "unit": "tbsp",
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": {
+          "name": "Oil",
+          "short": "oil",
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "kashG",
+      "name": "Kashmiri chilli powder",
+      "note": "for the gravy",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 0.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "sugar",
+      "name": "Sugar",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "saltG",
+      "name": "Salt, for the gravy",
+      "short": "salt",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "key": "cream",
+      "name": "Fresh cream",
+      "short": "cream",
+      "amount": 80,
+      "unit": "ml",
+      "protein": 2,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Coconut cream",
+            "short": "coconut cream",
+            "protein": 1.5,
+            "contains": [
+              "coconut"
+            ],
+            "amount": null
+          },
+          {
+            "name": "Cashew paste",
+            "short": "cashew paste",
+            "note": "soaked cashews, blended smooth",
+            "protein": 18,
+            "contains": [
+              "nuts"
+            ],
+            "amount": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "kasuri",
+      "name": "Kasuri methi (dried fenugreek)",
+      "short": "kasuri methi",
+      "note": "crushed between your palms",
+      "amount": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": "marinate",
+      "title": "Marinate the chicken",
+      "body": [
+        "Mix {amt:curd} {nm:curd}, {amt:ggM} ginger-garlic paste, {amt:kashM} Kashmiri chilli powder, {amt:lemon} lemon juice, {amt:saltM} salt and {amt:oilM} oil in a bowl.",
+        "Add {amt:chicken} chicken and coat every piece. Cover and leave to marinate."
+      ],
+      "timer": 1800,
+      "range": "30 min, or up to 12 hours in the fridge",
+      "look": "Every piece coated in a thick, red-orange marinade."
+    },
+    {
+      "id": "sear",
+      "title": "Cook the chicken",
+      "body": [
+        "Heat a heavy pan on high. Cook the chicken in a single layer, in batches, turning until it has brown spots on all sides and is nearly cooked through.",
+        "No need to cook it fully: it finishes in the gravy. Set aside."
+      ],
+      "timer": 600,
+      "range": "8–10 min",
+      "look": "Charred spots on the edges, juices running clear when you cut a piece."
+    },
+    {
+      "id": "tomato",
+      "title": "Cook the tomato base",
+      "body": [
+        "In the same pan, melt {amt:butter} {nm:butter} on medium heat. Add {amt:ggG} ginger-garlic paste and stir for 30 seconds.",
+        "Add {amt:tomato} chopped tomatoes, {amt:kashG} Kashmiri chilli powder, {amt:chilliPowder} chilli powder and {amt:saltG} salt. Cover and cook, stirring now and then, until the tomatoes collapse."
+      ],
+      "timer": 900,
+      "range": "12–15 min",
+      "look": "Soft tomatoes with the butter separating at the edges.",
+      "alerts": [
+        {
+          "key": "stir",
+          "title": "Stir the tomatoes",
+          "text": "Scrape the bottom of the pan so the tomatoes don't catch.",
+          "after": 420
+        }
+      ]
+    },
+    {
+      "id": "blend",
+      "title": "Blend the gravy",
+      "body": [
+        "Let the tomato mixture cool for a few minutes, then blend it until completely smooth. For a restaurant finish, pass it through a sieve.",
+        "Pour it back into the pan and add {amt:water} water."
+      ],
+      "est": 480,
+      "look": "A smooth, deep red sauce with no skin or seeds."
+    },
+    {
+      "id": "simmer",
+      "title": "Simmer",
+      "body": [
+        "Add {amt:garam} garam masala and {amt:sugar} sugar. Simmer on low until the gravy thickens slightly.",
+        "Add the chicken and any juices from the plate. Cook until the chicken is tender and cooked through."
+      ],
+      "timer": 600,
+      "range": "8–10 min",
+      "look": "Chicken tender, with no pink inside, and the gravy coating a spoon."
+    },
+    {
+      "id": "finish",
+      "title": "Finish with cream",
+      "body": [
+        "Stir in {amt:cream} {nm:cream} and rub {amt:kasuri} kasuri methi between your palms over the pan.",
+        "Warm through for 2 minutes without boiling hard. Taste and add salt if needed."
+      ],
+      "est": 240,
+      "look": "Glossy, orange-red gravy."
+    }
+  ],
+  "notes": [
+    {
+      "text": "Breast works too. Cook it for 2 minutes less so it stays juicy."
+    }
+  ],
+  "finish": {
+    "title": "Butter chicken is ready",
+    "text": "Serve with naan, roti or jeera rice. Leftovers taste even better the next day."
+  },
+  "tips": [
+    {
+      "title": "The gravy is sour",
+      "icon": "drop",
+      "items": [
+        "Add another pinch of sugar and a little more cream. Cook the tomatoes a few minutes longer next time."
+      ]
+    },
+    {
+      "title": "The cream split",
+      "icon": "flame",
+      "items": [
+        "Take the pan off the heat before adding the cream, and stir it in on low heat."
+      ]
+    }
+  ],
+  "image": "curry-red.svg",
+  "imageAlt": "Illustration of a bowl of red chicken curry with naan"
+}

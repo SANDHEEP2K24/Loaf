@@ -1,0 +1,230 @@
+{
+  "id": "achari-chicken-tikka",
+  "num": 26,
+  "rev": 1,
+  "title": "Achari chicken tikka",
+  "category": "Sides",
+  "desc": "Chicken tikka flavoured like Indian pickle: fennel, mustard, fenugreek and nigella, with a sharp lemony tang.",
+  "kicker": "Pickle-spiced starter · 30 min",
+  "added": "2026-12-12",
+  "tags": [
+    "achari",
+    "pickle",
+    "tikka",
+    "starter",
+    "oven",
+    "north indian",
+    "tangy",
+    "high protein",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken thigh, boneless, skinless",
+      "short": "chicken",
+      "note": "cut into 4 cm pieces",
+      "amount": 500,
+      "unit": "g",
+      "protein": 19,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "curd",
+      "name": "Thick curd (dahi)",
+      "short": "curd",
+      "amount": 100,
+      "unit": "g",
+      "protein": 4,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Plain coconut yoghurt",
+            "short": "coconut yoghurt",
+            "note": "unsweetened",
+            "protein": 1,
+            "contains": [
+              "coconut"
+            ],
+            "amount": null
+          },
+          {
+            "name": "Lemon juice mixed with water",
+            "short": "lemon and water",
+            "note": "use half the amount of curd, as a liquid",
+            "amount": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "mustardOil",
+      "name": "Mustard oil",
+      "short": "mustard oil",
+      "note": "or any neutral oil",
+      "amount": 1.5,
+      "unit": "tbsp",
+      "contains": [
+        "mustard"
+      ],
+      "swap": {
+        "mustard": {
+          "name": "Oil",
+          "short": "oil",
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "fennel",
+      "name": "Fennel seeds",
+      "note": "coarsely crushed",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "mustardSeeds",
+      "name": "Mustard seeds",
+      "note": "coarsely crushed",
+      "amount": 1,
+      "unit": "tsp",
+      "contains": [
+        "mustard"
+      ]
+    },
+    {
+      "key": "nigella",
+      "name": "Nigella seeds (kalonji)",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "fenugreek",
+      "name": "Fenugreek seeds",
+      "note": "coarsely crushed",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 1,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "key": "gg",
+      "name": "Ginger-garlic paste",
+      "amount": 1,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 1.5,
+      "unit": "tbsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.25,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": "spices",
+      "title": "Crush the pickle spices",
+      "body": [
+        "Crush {amt:fennel} fennel, {amt:mustardSeeds} mustard seeds and {amt:fenugreek} fenugreek coarsely in a mortar."
+      ],
+      "est": 180,
+      "look": "Coarse, fragrant spice crumble."
+    },
+    {
+      "id": "marinate",
+      "title": "Marinate",
+      "body": [
+        "Mix {amt:curd} {nm:curd}, {amt:mustardOil} {nm:mustardOil}, the crushed spices, {amt:nigella} nigella seeds, {amt:chilliPowder} chilli powder, {amt:turmeric} turmeric, {amt:gg} ginger-garlic paste, {amt:lemon} lemon juice and {amt:salt} salt.",
+        "Coat {amt:chicken} chicken. Cover and refrigerate."
+      ],
+      "timer": 1800,
+      "range": "30 min to 4 hours",
+      "look": "A thick, yellow-brown marinade with spice flecks."
+    },
+    {
+      "id": "cook",
+      "title": "Grill",
+      "body": [
+        "Heat the oven to 230°C with the grill on. Thread onto skewers and grill, turning once, until charred at the edges and cooked through. Cut one piece open to check: no pink inside and the juices run clear (74°C in the middle)."
+      ],
+      "timer": 960,
+      "range": "14–18 min",
+      "look": "Charred edges, juices clear."
+    },
+    {
+      "id": "rest",
+      "title": "Rest",
+      "body": [
+        "Rest for 3 minutes, then add a squeeze of lemon."
+      ],
+      "timer": 180
+    }
+  ],
+  "notes": [
+    {
+      "text": "Mustard oil gives the proper pickle taste. Any neutral oil works too."
+    }
+  ],
+  "finish": {
+    "title": "Achari chicken tikka is ready",
+    "text": "Serve with onion rings and mint chutney."
+  },
+  "tips": [
+    {
+      "title": "It tastes too sharp",
+      "icon": "drop",
+      "items": [
+        "Use a little less mustard seed and fenugreek next time. Both are strong."
+      ]
+    }
+  ],
+  "image": "skewers.svg",
+  "imageAlt": "Illustration of grilled chicken skewers"
+}

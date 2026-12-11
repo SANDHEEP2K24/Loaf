@@ -1,0 +1,264 @@
+{
+  "id": "honey-garlic-chicken-wings",
+  "num": 42,
+  "rev": 1,
+  "title": "Honey-garlic chicken wings",
+  "category": "Sides",
+  "desc": "Crisp baked wings glazed in a sticky honey, soy and garlic sauce.",
+  "kicker": "Sticky, sweet and savoury",
+  "added": "2026-12-12",
+  "tags": [
+    "wings",
+    "honey garlic",
+    "sticky",
+    "baked",
+    "oven",
+    "party",
+    "asian",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken wings",
+      "short": "chicken",
+      "note": "wings split at the joint, tips removed",
+      "amount": 800,
+      "unit": "g",
+      "protein": 10,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "bakingPowder",
+      "name": "Baking powder",
+      "note": "not baking soda",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "pepper",
+      "name": "Black pepper",
+      "note": "freshly crushed",
+      "amount": 0.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "honey",
+      "name": "Honey",
+      "short": "honey",
+      "amount": 3,
+      "unit": "tbsp",
+      "contains": [
+        "honey"
+      ],
+      "swap": {
+        "honey": {
+          "name": "Jaggery or sugar",
+          "short": "jaggery",
+          "note": "grated or powdered",
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "soy",
+      "name": "Soy sauce",
+      "short": "soy sauce",
+      "amount": 2,
+      "unit": "tbsp",
+      "contains": [
+        "soy",
+        "gluten"
+      ],
+      "swap": {
+        "gluten": {
+          "name": "Tamari",
+          "short": "tamari",
+          "contains": [
+            "soy"
+          ],
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "minced",
+      "amount": 5,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ]
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "note": "grated",
+      "amount": 10,
+      "unit": "g",
+      "contains": [
+        "root"
+      ]
+    },
+    {
+      "key": "vinegar",
+      "name": "White vinegar",
+      "short": "vinegar",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "flakes",
+      "name": "Red chilli flakes",
+      "amount": 0.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "butter",
+      "name": "Butter",
+      "short": "butter",
+      "amount": 1,
+      "unit": "tbsp",
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": {
+          "name": "Oil",
+          "short": "oil",
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "sesame",
+      "name": "Sesame seeds",
+      "short": "sesame seeds",
+      "note": "toasted, to finish",
+      "amount": 1,
+      "unit": "tsp",
+      "contains": [
+        "sesame"
+      ]
+    },
+    {
+      "key": "springOnion",
+      "name": "Spring onion greens",
+      "note": "sliced",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "season",
+      "title": "Dry and season",
+      "body": [
+        "Heat the oven to 220°C. Line a tray with foil and set a rack on it. Pat {amt:chicken} wings dry and toss with {amt:bakingPowder} baking powder, {amt:salt} salt and {amt:pepper} pepper."
+      ],
+      "est": 480,
+      "look": "Dry, evenly seasoned wings."
+    },
+    {
+      "id": "glaze",
+      "title": "Make the glaze",
+      "body": [
+        "Simmer {amt:honey} {nm:honey}, {amt:soy} {nm:soy}, {amt:garlic} garlic clove(s), {amt:ginger} ginger, {amt:vinegar} vinegar, {amt:flakes} chilli flakes and {amt:butter} {nm:butter} in a small pan on medium-low until syrupy. Set aside: it thickens as it cools, so warm it again before tossing."
+      ],
+      "timer": 360,
+      "range": "5–6 min",
+      "look": "A thick, glossy glaze that coats a spoon.",
+      "alerts": [
+        {
+          "key": "watch",
+          "title": "Watch the glaze",
+          "text": "Honey burns quickly. Take it off the heat once it has thickened.",
+          "after": 240
+        }
+      ]
+    },
+    {
+      "id": "bake",
+      "title": "Bake",
+      "body": [
+        "Bake the wings on the rack, turning once, until the skin is crisp and golden. Cut one piece open to check: no pink inside and the juices run clear (74°C in the middle)."
+      ],
+      "timer": 2700,
+      "range": "40–45 min",
+      "look": "Blistered golden skin.",
+      "alerts": [
+        {
+          "key": "turn",
+          "title": "Turn the wings",
+          "text": "Flip so both sides crisp.",
+          "after": 1320
+        }
+      ]
+    },
+    {
+      "id": "toss",
+      "title": "Toss",
+      "body": [
+        "Toss the hot wings in the glaze until coated. Return to the oven for 3–4 minutes so the glaze sets. Top with {amt:sesame} sesame seeds and {amt:springOnion} spring onion."
+      ],
+      "timer": 240,
+      "look": "A sticky, lacquered coating."
+    }
+  ],
+  "notes": [
+    {
+      "text": "Air fryer: 200°C for 22–25 minutes, then toss in the glaze."
+    }
+  ],
+  "finish": {
+    "title": "Honey-garlic chicken wings are ready",
+    "text": "Serve warm with napkins."
+  },
+  "tips": [
+    {
+      "title": "The glaze burned",
+      "icon": "flame",
+      "items": [
+        "Simmer on medium-low and remove it from the heat as soon as it coats a spoon."
+      ]
+    }
+  ],
+  "image": "wings-glazed.svg",
+  "imageAlt": "Illustration of glazed chicken wings"
+}

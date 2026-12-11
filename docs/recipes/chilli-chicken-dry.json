@@ -1,0 +1,275 @@
+{
+  "id": "chilli-chicken-dry",
+  "num": 33,
+  "rev": 1,
+  "title": "Chilli chicken (dry)",
+  "category": "Sides",
+  "desc": "Crisp chicken tossed with green chillies, onion and capsicum in a tangy, savoury soy glaze.",
+  "kicker": "Indo-Chinese starter",
+  "added": "2026-12-12",
+  "tags": [
+    "chilli chicken",
+    "indo-chinese",
+    "starter",
+    "dry",
+    "spicy",
+    "party",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken thigh, boneless, skinless",
+      "short": "chicken",
+      "note": "cut into 3 cm pieces",
+      "amount": 400,
+      "unit": "g",
+      "protein": 19,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "egg",
+      "name": "Egg",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "protein": 6.3,
+      "contains": [
+        "egg"
+      ]
+    },
+    {
+      "key": "cornflour",
+      "name": "Cornflour",
+      "amount": 24,
+      "unit": "g",
+      "tbsp": 8
+    },
+    {
+      "key": "maida",
+      "name": "Plain flour (maida)",
+      "short": "plain flour",
+      "amount": 16,
+      "unit": "g",
+      "protein": 10,
+      "contains": [
+        "gluten"
+      ],
+      "swap": {
+        "gluten": {
+          "name": "Rice flour",
+          "short": "rice flour",
+          "protein": 6,
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 0.75,
+      "unit": "tsp"
+    },
+    {
+      "key": "frying",
+      "name": "Oil, for deep frying",
+      "short": "oil",
+      "note": "enough for 4 cm depth",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "key": "oilS",
+      "name": "Oil, for the stir-fry",
+      "short": "oil",
+      "amount": 1.5,
+      "unit": "tbsp"
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "finely chopped",
+      "amount": 5,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ]
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "note": "finely chopped",
+      "amount": 10,
+      "unit": "g",
+      "contains": [
+        "root"
+      ]
+    },
+    {
+      "key": "greenChilli",
+      "name": "Green chillies",
+      "note": "slit",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "cut into squares",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    },
+    {
+      "key": "capsicum",
+      "name": "Capsicum (bell pepper)",
+      "note": "cut into squares",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "soy",
+      "name": "Soy sauce",
+      "short": "soy sauce",
+      "amount": 2,
+      "unit": "tbsp",
+      "contains": [
+        "soy",
+        "gluten"
+      ],
+      "swap": {
+        "gluten": {
+          "name": "Tamari",
+          "short": "tamari",
+          "contains": [
+            "soy"
+          ],
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "vinegar",
+      "name": "White vinegar",
+      "short": "vinegar",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "chilliSauce",
+      "name": "Red chilli sauce",
+      "amount": 1,
+      "unit": "tbsp",
+      "spice": true
+    },
+    {
+      "key": "pepper",
+      "name": "Black pepper",
+      "note": "freshly crushed",
+      "amount": 0.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "note": "mixed with 1 tsp cornflour",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "key": "springOnion",
+      "name": "Spring onion greens",
+      "note": "chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "batter",
+      "title": "Coat the chicken",
+      "body": [
+        "Mix {amt:chicken} chicken with {amt:egg} egg, {amt:cornflour} cornflour, {amt:maida} {nm:maida} and {amt:salt} salt. Rest."
+      ],
+      "timer": 900,
+      "look": "A thin, even coating."
+    },
+    {
+      "id": "fry",
+      "title": "Fry the chicken",
+      "body": [
+        "Heat {amt:frying} {nm:frying} to 175°C and fry in batches until golden and crisp. Cut one piece open to check: no pink inside and the juices run clear (74°C in the middle)."
+      ],
+      "timer": 600,
+      "range": "8–10 min in batches",
+      "look": "Crisp, golden and cooked through."
+    },
+    {
+      "id": "stirfry",
+      "title": "Stir-fry",
+      "body": [
+        "Heat {amt:oilS} {nm:oilS} in a wok on high. Stir-fry {amt:garlic} garlic clove(s), {amt:ginger} ginger and {amt:greenChilli} green chillies for 30 seconds. Add {amt:onion} onion and {amt:capsicum} capsicum and stir-fry for 2 minutes. They should stay crunchy.",
+        "Add {amt:soy} {nm:soy}, {amt:vinegar} vinegar, {amt:chilliSauce} chilli sauce and {amt:pepper} pepper, then {amt:water} cornflour water. Stir until glossy."
+      ],
+      "est": 360,
+      "look": "Crunchy vegetables in a glossy sauce."
+    },
+    {
+      "id": "toss",
+      "title": "Toss",
+      "body": [
+        "Add the fried chicken and toss for 30 seconds. Top with {amt:springOnion} spring onion greens."
+      ],
+      "est": 120
+    }
+  ],
+  "finish": {
+    "title": "Chilli chicken (dry) is ready",
+    "text": "Serve at once, with fried rice if you like."
+  },
+  "tips": [
+    {
+      "title": "It is too salty",
+      "icon": "drop",
+      "items": [
+        "Soy sauce is salty. Use less, and taste before adding salt."
+      ]
+    }
+  ],
+  "image": "fried-chicken.svg",
+  "imageAlt": "Illustration of crispy fried chicken pieces"
+}

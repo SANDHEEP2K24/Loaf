@@ -1,0 +1,253 @@
+{
+  "id": "chicken-vindaloo",
+  "num": 15,
+  "rev": 1,
+  "title": "Chicken vindaloo",
+  "category": "Mains",
+  "desc": "A fiery, sharp Goan curry with a vinegar and red chilli paste. Properly tangy, properly hot.",
+  "kicker": "Goan hot and tangy · marinate ahead",
+  "added": "2026-12-12",
+  "tags": [
+    "vindaloo",
+    "goan",
+    "spicy",
+    "tangy",
+    "gravy",
+    "high protein",
+    "vinegar",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken thigh, boneless, skinless",
+      "short": "chicken",
+      "note": "cut into 4 cm pieces",
+      "amount": 600,
+      "unit": "g",
+      "protein": 19,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "kChilli",
+      "name": "Dried Kashmiri chillies",
+      "note": "soaked in warm water for 15 minutes",
+      "amount": 8,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "cumin",
+      "name": "Cumin seeds (jeera)",
+      "short": "cumin seeds",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "mustardSeeds",
+      "name": "Mustard seeds",
+      "amount": 1,
+      "unit": "tsp",
+      "contains": [
+        "mustard"
+      ]
+    },
+    {
+      "key": "peppercorns",
+      "name": "Black peppercorns",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "cloves",
+      "name": "Cloves",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cinnamon",
+      "name": "Cinnamon stick",
+      "note": "about 5 cm",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "peeled",
+      "amount": 8,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ]
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "note": "peeled",
+      "amount": 25,
+      "unit": "g",
+      "contains": [
+        "root"
+      ]
+    },
+    {
+      "key": "vinegar",
+      "name": "White vinegar",
+      "short": "vinegar",
+      "amount": 4,
+      "unit": "tbsp"
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "sugar",
+      "name": "Sugar",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "finely chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "amount": 200,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "id": "paste",
+      "title": "Grind the paste",
+      "body": [
+        "Grind {amt:kChilli} soaked chillies with {amt:cumin} cumin, {amt:mustardSeeds} mustard seeds, {amt:peppercorns} peppercorns, {amt:cloves} cloves, {amt:cinnamon} cinnamon, {amt:garlic} garlic clove(s), {amt:ginger} ginger and {amt:vinegar} vinegar to a smooth paste."
+      ],
+      "est": 480,
+      "look": "A deep red, smooth paste."
+    },
+    {
+      "id": "marinate",
+      "title": "Marinate",
+      "body": [
+        "Coat {amt:chicken} chicken with the paste, {amt:turmeric} turmeric, {amt:sugar} sugar and {amt:salt} salt. Cover and rest."
+      ],
+      "timer": 1800,
+      "range": "30 min, or overnight in the fridge",
+      "look": "Every piece coated in dark red paste."
+    },
+    {
+      "id": "onions",
+      "title": "Cook the onions",
+      "body": [
+        "Heat {amt:oil} {nm:oil} in a heavy pot. Cook {amt:onion} chopped onions until golden brown."
+      ],
+      "timer": 600,
+      "range": "8–10 min",
+      "look": "Golden onions."
+    },
+    {
+      "id": "chicken",
+      "title": "Cook the chicken",
+      "body": [
+        "Add the marinated chicken and fry on high for 5 minutes. Pour in {amt:water} water, cover and simmer on low until the chicken is tender."
+      ],
+      "timer": 1800,
+      "range": "25–30 min",
+      "look": "Tender chicken, a thick dark-red gravy.",
+      "alerts": [
+        {
+          "key": "stir",
+          "title": "Stir the pot",
+          "text": "Scrape the bottom so the paste doesn't catch. Add a splash of water if needed.",
+          "after": 900
+        }
+      ]
+    },
+    {
+      "id": "rest",
+      "title": "Rest",
+      "body": [
+        "Let the curry rest off the heat for 10 minutes. Vindaloo tastes better as it sits."
+      ],
+      "timer": 600
+    }
+  ],
+  "notes": [
+    {
+      "text": "Use fewer chillies for a milder vindaloo."
+    }
+  ],
+  "finish": {
+    "title": "Chicken vindaloo is ready",
+    "text": "Serve with rice, pav or fried potatoes. Even better the next day."
+  },
+  "tips": [
+    {
+      "title": "Too sharp",
+      "icon": "drop",
+      "items": [
+        "Add a little more sugar and simmer for a few minutes. The vinegar mellows as it sits."
+      ]
+    },
+    {
+      "title": "Too hot",
+      "icon": "flame",
+      "items": [
+        "Next time use fewer chillies. Serve with rice or potatoes to cool it."
+      ]
+    }
+  ],
+  "image": "curry-red.svg",
+  "imageAlt": "Illustration of a bowl of red chicken curry with naan"
+}

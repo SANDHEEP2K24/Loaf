@@ -1,0 +1,232 @@
+{
+  "id": "chicken-souvlaki",
+  "num": 52,
+  "rev": 1,
+  "title": "Chicken souvlaki",
+  "category": "Sides",
+  "desc": "Lemon, garlic and oregano chicken skewers, grilled and served with a cool cucumber and curd tzatziki.",
+  "kicker": "Greek skewers with tzatziki",
+  "added": "2026-12-12",
+  "tags": [
+    "souvlaki",
+    "greek",
+    "skewers",
+    "grill",
+    "mediterranean",
+    "high protein",
+    "party",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken thigh, boneless, skinless",
+      "short": "chicken",
+      "note": "cut into 3 cm cubes",
+      "amount": 500,
+      "unit": "g",
+      "protein": 19,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "note": "olive oil if you have it",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "key": "lemonM",
+      "name": "Lemon juice, for the marinade",
+      "short": "lemon juice",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "crushed",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ]
+    },
+    {
+      "key": "oregano",
+      "name": "Dried oregano",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "key": "paprika",
+      "name": "Paprika",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "pepper",
+      "name": "Black pepper",
+      "note": "freshly crushed",
+      "amount": 0.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "curd",
+      "name": "Thick curd (dahi)",
+      "short": "curd",
+      "note": "thick, for the tzatziki",
+      "amount": 150,
+      "unit": "g",
+      "protein": 4,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Plain coconut yoghurt",
+            "short": "coconut yoghurt",
+            "note": "unsweetened",
+            "protein": 1,
+            "contains": [
+              "coconut"
+            ],
+            "amount": null
+          },
+          {
+            "name": "Lemon juice mixed with water",
+            "short": "lemon and water",
+            "note": "use half the amount of curd, as a liquid",
+            "amount": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "cucumber",
+      "name": "Cucumber",
+      "note": "grated and squeezed dry",
+      "amount": 0.5,
+      "unit": "pc"
+    },
+    {
+      "key": "garlicT",
+      "name": "Garlic clove, for the tzatziki",
+      "short": "garlic",
+      "note": "grated, for the tzatziki",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ]
+    },
+    {
+      "key": "lemonT",
+      "name": "Lemon juice, for the tzatziki",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "mint",
+      "name": "Mint leaves",
+      "note": "chopped",
+      "amount": 5,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "marinate",
+      "title": "Marinate",
+      "body": [
+        "Mix {amt:oil} {nm:oil}, {amt:lemonM} lemon juice, {amt:garlic} garlic clove(s), {amt:oregano} oregano, {amt:paprika} paprika, {amt:salt} salt and {amt:pepper} pepper. Add {amt:chicken} chicken and coat. Cover and refrigerate."
+      ],
+      "timer": 3600,
+      "range": "1 hour to 8 hours",
+      "look": "Chicken glistening in the herb marinade."
+    },
+    {
+      "id": "tzatziki",
+      "title": "Make the tzatziki",
+      "body": [
+        "Stir {amt:curd} {nm:curd}, {amt:cucumber} cucumber, {amt:garlicT} garlic clove(s), {amt:lemonT} lemon juice, {amt:mint} mint and a pinch of salt together. Chill."
+      ],
+      "est": 300,
+      "look": "A thick, cool sauce."
+    },
+    {
+      "id": "skewer",
+      "title": "Skewer",
+      "body": [
+        "Soak wooden skewers for 20 minutes. Thread the chicken onto them. Heat a grill pan or the oven (230°C with the grill on)."
+      ],
+      "est": 480
+    },
+    {
+      "id": "grill",
+      "title": "Grill",
+      "body": [
+        "Grill the skewers, turning every 3 minutes, until charred in spots and cooked through. Cut one piece open to check: no pink inside and the juices run clear (74°C in the middle)."
+      ],
+      "timer": 720,
+      "range": "10–12 min",
+      "look": "Charred edges, juicy inside.",
+      "alerts": [
+        {
+          "key": "turn",
+          "title": "Turn the skewers",
+          "text": "Give them a quarter turn so they char evenly.",
+          "after": 180
+        }
+      ]
+    }
+  ],
+  "finish": {
+    "title": "Chicken souvlaki is ready",
+    "text": "Serve in pita with salad and tzatziki."
+  },
+  "tips": [
+    {
+      "title": "The chicken is dry",
+      "icon": "info",
+      "items": [
+        "Use thigh meat, don't marinate in lemon for more than 8 hours and don't cook past 74°C."
+      ]
+    }
+  ],
+  "image": "skewers.svg",
+  "imageAlt": "Illustration of grilled chicken skewers"
+}

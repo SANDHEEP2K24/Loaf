@@ -1,0 +1,248 @@
+{
+  "id": "chicken-kathi-roll",
+  "num": 48,
+  "rev": 1,
+  "title": "Chicken kathi roll",
+  "category": "Sides",
+  "desc": "Spiced, charred chicken with onions, green chutney and lemon, rolled in a soft flatbread.",
+  "kicker": "Street-food wrap",
+  "added": "2026-12-12",
+  "tags": [
+    "kathi roll",
+    "wrap",
+    "street food",
+    "kolkata",
+    "snack",
+    "lunchbox",
+    "high protein",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken thigh, boneless, skinless",
+      "short": "chicken",
+      "note": "cut into thin strips",
+      "amount": 400,
+      "unit": "g",
+      "protein": 19,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "curd",
+      "name": "Thick curd (dahi)",
+      "short": "curd",
+      "amount": 60,
+      "unit": "g",
+      "protein": 4,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Plain coconut yoghurt",
+            "short": "coconut yoghurt",
+            "note": "unsweetened",
+            "protein": 1,
+            "contains": [
+              "coconut"
+            ],
+            "amount": null
+          },
+          {
+            "name": "Lemon juice mixed with water",
+            "short": "lemon and water",
+            "note": "use half the amount of curd, as a liquid",
+            "amount": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "gg",
+      "name": "Ginger-garlic paste",
+      "amount": 1,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "kashmiri",
+      "name": "Kashmiri chilli powder",
+      "note": "for colour; it is mild",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 0.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "lemonM",
+      "name": "Lemon juice, for the marinade",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.25,
+      "unit": "tsp"
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "sliced into thin rings",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    },
+    {
+      "key": "lemonO",
+      "name": "Lemon juice, for the onions",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "corChutney",
+      "name": "Coriander leaves, for the chutney",
+      "short": "coriander",
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "key": "chilliC",
+      "name": "Green chillies",
+      "note": "for the chutney",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "rotis",
+      "name": "Rotis or parathas",
+      "note": "fresh or ready-made",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true,
+      "protein": 3,
+      "contains": [
+        "gluten"
+      ]
+    },
+    {
+      "key": "chaat",
+      "name": "Chaat masala",
+      "note": "to finish",
+      "amount": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": "marinate",
+      "title": "Marinate",
+      "body": [
+        "Mix {amt:chicken} chicken strips with {amt:curd} {nm:curd}, {amt:gg} ginger-garlic paste, {amt:kashmiri} Kashmiri chilli, {amt:chilliPowder} chilli powder, {amt:garam} garam masala, {amt:lemonM} lemon juice and {amt:salt} salt. Rest."
+      ],
+      "timer": 1800,
+      "range": "30 min to 4 hours",
+      "look": "Strips coated in a red marinade."
+    },
+    {
+      "id": "onions",
+      "title": "Prepare the onions and chutney",
+      "body": [
+        "Toss {amt:onion} onion (sliced into rings) with {amt:lemonO} lemon juice and a pinch of salt.",
+        "Blend {amt:corChutney} coriander, {amt:chilliC} green chilli, a splash of water and a pinch of salt into a smooth green chutney."
+      ],
+      "est": 360,
+      "look": "Tangy onion rings and a bright green chutney."
+    },
+    {
+      "id": "cook",
+      "title": "Cook the chicken",
+      "body": [
+        "Heat {amt:oil} {nm:oil} in a wide pan on high. Cook the chicken in batches, stirring, until browned with charred spots and cooked through. Cut one piece open to check: no pink inside and the juices run clear (74°C in the middle)."
+      ],
+      "timer": 480,
+      "range": "6–8 min",
+      "look": "Charred edges, juicy inside."
+    },
+    {
+      "id": "roll",
+      "title": "Warm the rotis and roll",
+      "body": [
+        "Warm {amt:rotis} rotis on a hot tawa. Spread a spoon of green chutney on each, add the chicken and onions, sprinkle with {amt:chaat} chaat masala and roll tightly. Wrap the bottom in foil or paper."
+      ],
+      "est": 360,
+      "look": "A tight, neat roll."
+    }
+  ],
+  "notes": [
+    {
+      "text": "For protein, each roti adds about 3 g. Use wholewheat rotis for more fibre."
+    }
+  ],
+  "finish": {
+    "title": "Chicken kathi roll is ready",
+    "text": "Best eaten warm."
+  },
+  "tips": [
+    {
+      "title": "The roll falls apart",
+      "icon": "info",
+      "items": [
+        "Roll it tightly, seam-side down, and wrap the bottom in foil."
+      ]
+    }
+  ],
+  "image": "wraps.svg",
+  "imageAlt": "Illustration of chicken rolls"
+}

@@ -1,0 +1,236 @@
+{
+  "id": "chicken-majestic",
+  "num": 38,
+  "rev": 1,
+  "title": "Chicken majestic",
+  "category": "Sides",
+  "desc": "Crisp chicken strips tossed with sautéed green chillies, curry leaves, ginger and cashews in a thin curd glaze.",
+  "kicker": "Hyderabadi curd-pepper starter",
+  "added": "2026-12-12",
+  "tags": [
+    "majestic",
+    "hyderabadi",
+    "starter",
+    "fried",
+    "party",
+    "creamy",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken thigh, boneless, skinless",
+      "short": "chicken",
+      "note": "cut into thin strips",
+      "amount": 400,
+      "unit": "g",
+      "protein": 19,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "curd",
+      "name": "Thick curd (dahi)",
+      "short": "curd",
+      "note": "whisked, for the marinade",
+      "amount": 80,
+      "unit": "g",
+      "protein": 4,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Plain coconut yoghurt",
+            "short": "coconut yoghurt",
+            "note": "unsweetened",
+            "protein": 1,
+            "contains": [
+              "coconut"
+            ],
+            "amount": null
+          },
+          {
+            "name": "Lemon juice mixed with water",
+            "short": "lemon and water",
+            "note": "use half the amount of curd, as a liquid",
+            "amount": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "gg",
+      "name": "Ginger-garlic paste",
+      "amount": 1,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "pepper",
+      "name": "Black pepper",
+      "note": "freshly crushed",
+      "amount": 0.75,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.25,
+      "unit": "tsp"
+    },
+    {
+      "key": "cornflour",
+      "name": "Cornflour",
+      "amount": 24,
+      "unit": "g",
+      "tbsp": 8
+    },
+    {
+      "key": "frying",
+      "name": "Oil, for deep frying",
+      "short": "oil",
+      "note": "enough for 4 cm depth",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "amount": 1.5,
+      "unit": "tbsp"
+    },
+    {
+      "key": "curryLeaves",
+      "name": "Curry leaf sprigs",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "greenChilli",
+      "name": "Green chillies",
+      "note": "chopped",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "note": "julienned",
+      "amount": 10,
+      "unit": "g",
+      "contains": [
+        "root"
+      ]
+    },
+    {
+      "key": "cashews",
+      "name": "Cashews",
+      "short": "cashews",
+      "note": "halved and lightly toasted",
+      "amount": 20,
+      "unit": "g",
+      "protein": 18,
+      "contains": [
+        "nuts"
+      ]
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "to finish",
+      "amount": 10,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "marinate",
+      "title": "Marinate",
+      "body": [
+        "Mix {amt:chicken} chicken with {amt:curd} {nm:curd}, {amt:gg} ginger-garlic paste, {amt:pepper} pepper, {amt:salt} salt and {amt:cornflour} cornflour."
+      ],
+      "timer": 1800,
+      "range": "30 min",
+      "look": "A thick, pale marinade on every strip."
+    },
+    {
+      "id": "fry",
+      "title": "Fry the chicken",
+      "body": [
+        "Heat {amt:frying} {nm:frying} to 175°C. Fry in small batches until golden and crisp. Cut one piece open to check: no pink inside and the juices run clear (74°C in the middle)."
+      ],
+      "timer": 600,
+      "range": "8–10 min in batches",
+      "look": "Crisp and light gold."
+    },
+    {
+      "id": "aromatics",
+      "title": "Fry the aromatics",
+      "body": [
+        "Heat {amt:oil} {nm:oil} in a wide pan. Add {amt:curryLeaves} curry leaves, {amt:greenChilli} green chillies, {amt:ginger} ginger and {amt:cashews} cashews. Fry for a minute."
+      ],
+      "est": 180,
+      "look": "Fragrant, with lightly browned cashews."
+    },
+    {
+      "id": "toss",
+      "title": "Toss",
+      "body": [
+        "Add the fried chicken and {amt:lemon} lemon juice and toss for 30 seconds. Scatter {amt:coriander} coriander and serve hot."
+      ],
+      "est": 120
+    }
+  ],
+  "finish": {
+    "title": "Chicken majestic is ready",
+    "text": "Serve at once."
+  },
+  "tips": [
+    {
+      "title": "It tastes bland",
+      "icon": "check",
+      "items": [
+        "Add a pinch more salt and pepper at the end. Fried strips need generous seasoning."
+      ]
+    }
+  ],
+  "image": "fried-chicken.svg",
+  "imageAlt": "Illustration of crispy fried chicken pieces"
+}

@@ -1,0 +1,243 @@
+{
+  "id": "chicken-ghee-roast",
+  "num": 36,
+  "rev": 1,
+  "title": "Chicken ghee roast",
+  "category": "Sides",
+  "desc": "A dark, rich Mangalorean roast: chicken coated in a thick paste of red chillies and spices, cooked in ghee.",
+  "kicker": "Mangalorean roast · marinate 1 hour",
+  "added": "2026-12-12",
+  "tags": [
+    "ghee roast",
+    "mangalorean",
+    "karnataka",
+    "spicy",
+    "dry",
+    "roast",
+    "high protein",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken thigh, boneless, skinless",
+      "short": "chicken",
+      "note": "cut into 4 cm pieces",
+      "amount": 600,
+      "unit": "g",
+      "protein": 19,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "kChilli",
+      "name": "Dried Kashmiri chillies",
+      "note": "soaked in warm water for 15 minutes",
+      "amount": 10,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "cumin",
+      "name": "Cumin seeds (jeera)",
+      "short": "cumin seeds",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "corSeeds",
+      "name": "Coriander seeds",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "fenugreek",
+      "name": "Fenugreek seeds",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "key": "peppercorns",
+      "name": "Black peppercorns",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "amount": 6,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ]
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "amount": 15,
+      "unit": "g",
+      "contains": [
+        "root"
+      ]
+    },
+    {
+      "key": "vinegar",
+      "name": "White vinegar",
+      "short": "vinegar",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "curd",
+      "name": "Thick curd (dahi)",
+      "short": "curd",
+      "amount": 80,
+      "unit": "g",
+      "protein": 4,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Plain coconut yoghurt",
+            "short": "coconut yoghurt",
+            "note": "unsweetened",
+            "protein": 1,
+            "contains": [
+              "coconut"
+            ],
+            "amount": null
+          },
+          {
+            "name": "Lemon juice mixed with water",
+            "short": "lemon and water",
+            "note": "use half the amount of curd, as a liquid",
+            "amount": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "sugar",
+      "name": "Sugar",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "ghee",
+      "name": "Ghee",
+      "short": "ghee",
+      "amount": 4,
+      "unit": "tbsp",
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": {
+          "name": "Oil",
+          "short": "oil",
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "curryLeaves",
+      "name": "Curry leaf sprigs",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true
+    }
+  ],
+  "steps": [
+    {
+      "id": "paste",
+      "title": "Grind the paste",
+      "body": [
+        "Dry-roast {amt:cumin} cumin, {amt:corSeeds} coriander seeds, {amt:fenugreek} fenugreek and {amt:peppercorns} peppercorns for a minute. Grind with {amt:kChilli} soaked chillies, {amt:garlic} garlic clove(s), {amt:ginger} ginger and {amt:vinegar} vinegar to a smooth paste."
+      ],
+      "est": 600,
+      "look": "A smooth, deep red paste."
+    },
+    {
+      "id": "marinate",
+      "title": "Marinate",
+      "body": [
+        "Mix the paste with {amt:curd} {nm:curd}, {amt:salt} salt and {amt:sugar} sugar. Coat {amt:chicken} chicken well and rest."
+      ],
+      "timer": 3600,
+      "range": "1 hour, or overnight",
+      "look": "Chicken coated dark red."
+    },
+    {
+      "id": "roast",
+      "title": "Roast in ghee",
+      "body": [
+        "Heat {amt:ghee} {nm:ghee} in a heavy pan. Add {amt:curryLeaves} curry leaves, then the chicken with its marinade. Cook on medium, stirring, until the chicken is cooked through and the masala has darkened and clings in a thick coating. Cut one piece open to check: no pink inside and the juices run clear (74°C in the middle)."
+      ],
+      "timer": 1800,
+      "range": "25–30 min",
+      "look": "Dark red-brown masala, shining with ghee.",
+      "alerts": [
+        {
+          "key": "stir",
+          "title": "Stir often",
+          "text": "The paste burns easily as it thickens. Lower the heat if it sticks.",
+          "after": 900
+        }
+      ]
+    },
+    {
+      "id": "rest",
+      "title": "Rest",
+      "body": [
+        "Rest for 5 minutes before serving."
+      ],
+      "timer": 300
+    }
+  ],
+  "finish": {
+    "title": "Chicken ghee roast is ready",
+    "text": "Serve with neer dosa, appam or rice."
+  },
+  "tips": [
+    {
+      "title": "The paste is bitter",
+      "icon": "drop",
+      "items": [
+        "It burned. Cook on lower heat and stir more often next time."
+      ]
+    }
+  ],
+  "image": "dry-fry.svg",
+  "imageAlt": "Illustration of dry-fried chicken in a pan"
+}

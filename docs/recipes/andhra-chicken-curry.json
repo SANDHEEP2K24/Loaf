@@ -1,0 +1,246 @@
+{
+  "id": "andhra-chicken-curry",
+  "num": 10,
+  "rev": 1,
+  "title": "Andhra chicken curry",
+  "category": "Mains",
+  "desc": "A bright, hot and tangy curry from Andhra: onions, tomatoes, green chillies and a generous hand with chilli powder.",
+  "kicker": "Spicy Telugu home curry",
+  "added": "2026-12-12",
+  "tags": [
+    "andhra",
+    "kodi kura",
+    "telugu",
+    "south indian",
+    "spicy",
+    "gravy",
+    "high protein",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken, bone-in curry cut",
+      "short": "chicken",
+      "note": "curry cut, skinned",
+      "amount": 800,
+      "unit": "g",
+      "protein": 12,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "amount": 4,
+      "unit": "tbsp"
+    },
+    {
+      "key": "cinnamon",
+      "name": "Cinnamon stick",
+      "note": "about 5 cm",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cloves",
+      "name": "Cloves",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cardamom",
+      "name": "Green cardamom pods",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "sliced",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    },
+    {
+      "key": "curryLeaves",
+      "name": "Curry leaf sprigs",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "gg",
+      "name": "Ginger-garlic paste",
+      "amount": 1.5,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "greenChilli",
+      "name": "Green chillies",
+      "note": "slit",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "tomato",
+      "name": "Tomatoes, medium",
+      "note": "chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 2,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "coriPowder",
+      "name": "Coriander powder",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "amount": 250,
+      "unit": "ml"
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "to finish",
+      "amount": 10,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "temper",
+      "title": "Start the pot",
+      "body": [
+        "Heat {amt:oil} {nm:oil} in a heavy pot. Add {amt:cinnamon} cinnamon, {amt:cloves} cloves and {amt:cardamom} cardamom, then {amt:onion} sliced onions and {amt:curryLeaves} curry leaves.",
+        "Cook until the onions are golden brown."
+      ],
+      "timer": 720,
+      "range": "10–12 min",
+      "look": "Golden-brown onions."
+    },
+    {
+      "id": "paste",
+      "title": "Add ginger-garlic and chillies",
+      "body": [
+        "Add {amt:gg} ginger-garlic paste and {amt:greenChilli} green chillies. Cook for a minute until the raw smell is gone.",
+        "Add {amt:tomato} chopped tomatoes, {amt:turmeric} turmeric and {amt:salt} salt. Cook until soft and mushy."
+      ],
+      "timer": 480,
+      "range": "6–8 min",
+      "look": "A soft tomato-onion paste."
+    },
+    {
+      "id": "chicken",
+      "title": "Brown the chicken",
+      "body": [
+        "Add {amt:chicken} chicken, {amt:chilliPowder} chilli powder and {amt:coriPowder} coriander powder. Cook on high, stirring, until the chicken is coated and the oil begins to separate."
+      ],
+      "timer": 480,
+      "range": "6–8 min",
+      "look": "Chicken coated in red masala."
+    },
+    {
+      "id": "simmer",
+      "title": "Simmer",
+      "body": [
+        "Pour in {amt:water} water, cover and simmer on medium-low until the chicken is tender and the gravy has thickened."
+      ],
+      "timer": 1500,
+      "range": "20–25 min",
+      "look": "Tender chicken in a thick, oily red gravy.",
+      "alerts": [
+        {
+          "key": "check",
+          "title": "Check the water",
+          "text": "Add a splash if the gravy has dried out.",
+          "after": 720
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "title": "Finish",
+      "body": [
+        "Stir in {amt:garam} garam masala and scatter {amt:coriander} coriander. Rest for 5 minutes."
+      ],
+      "est": 360
+    }
+  ],
+  "finish": {
+    "title": "Andhra chicken curry is ready",
+    "text": "Serve with rice, ragi mudde or hot rotis."
+  },
+  "tips": [
+    {
+      "title": "It is too spicy",
+      "icon": "flame",
+      "items": [
+        "Next time use less chilli powder. Today, serve with plain rice and curd to cool it."
+      ]
+    }
+  ],
+  "image": "curry-red.svg",
+  "imageAlt": "Illustration of a bowl of red chicken curry with naan"
+}

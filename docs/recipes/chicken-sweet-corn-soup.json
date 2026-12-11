@@ -1,0 +1,224 @@
+{
+  "id": "chicken-sweet-corn-soup",
+  "num": 51,
+  "rev": 1,
+  "title": "Chicken sweet corn soup",
+  "category": "Sides",
+  "desc": "A thick, silky soup of sweet corn and shredded chicken with egg ribbons, finished with pepper and a little vinegar.",
+  "kicker": "Indo-Chinese soup · 30 minutes",
+  "added": "2026-12-12",
+  "tags": [
+    "soup",
+    "sweet corn",
+    "indo-chinese",
+    "comfort",
+    "winter",
+    "quick",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken breast, boneless, skinless",
+      "short": "chicken",
+      "note": "one small breast",
+      "amount": 150,
+      "unit": "g",
+      "protein": 22,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "note": "or chicken stock",
+      "amount": 900,
+      "unit": "ml"
+    },
+    {
+      "key": "corn",
+      "name": "Sweet corn kernels",
+      "short": "sweet corn",
+      "note": "half of them crushed",
+      "amount": 150,
+      "unit": "g",
+      "protein": 3
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "note": "grated",
+      "amount": 10,
+      "unit": "g",
+      "contains": [
+        "root"
+      ]
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "minced",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ]
+    },
+    {
+      "key": "springOnion",
+      "name": "Spring onions",
+      "note": "chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    },
+    {
+      "key": "soy",
+      "name": "Soy sauce",
+      "short": "soy sauce",
+      "amount": 1,
+      "unit": "tbsp",
+      "contains": [
+        "soy",
+        "gluten"
+      ],
+      "swap": {
+        "gluten": {
+          "name": "Tamari",
+          "short": "tamari",
+          "contains": [
+            "soy"
+          ],
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "vinegar",
+      "name": "White vinegar",
+      "short": "vinegar",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "pepper",
+      "name": "Black pepper",
+      "note": "or to taste",
+      "amount": 0.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "sugar",
+      "name": "Sugar",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "cornflour",
+      "name": "Cornflour",
+      "note": "mixed with 60 ml water, as a slurry",
+      "amount": 24,
+      "unit": "g",
+      "tbsp": 8
+    },
+    {
+      "key": "egg",
+      "name": "Egg",
+      "note": "lightly beaten",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "protein": 6.3,
+      "contains": [
+        "egg"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "poach",
+      "title": "Poach the chicken",
+      "body": [
+        "Bring {amt:water} water to a boil with {amt:ginger} ginger and {amt:garlic} garlic clove(s). Add {amt:chicken} chicken breast, lower the heat and poach until cooked through. Lift it out and shred finely."
+      ],
+      "timer": 900,
+      "range": "12–15 min",
+      "look": "Chicken cooked white throughout."
+    },
+    {
+      "id": "corn",
+      "title": "Add the corn",
+      "body": [
+        "Add {amt:corn} sweet corn (crush about half with the back of a spoon or pulse briefly), the shredded chicken, {amt:springOnion} spring onions, {amt:soy} {nm:soy}, {amt:salt} salt, {amt:pepper} pepper and {amt:sugar} sugar. Simmer."
+      ],
+      "timer": 480,
+      "range": "6–8 min",
+      "look": "Corn tender, soup lightly thickened by the crushed kernels."
+    },
+    {
+      "id": "thicken",
+      "title": "Thicken",
+      "body": [
+        "Stir the {amt:cornflour} cornflour slurry and pour it in, stirring until the soup turns glossy and thick."
+      ],
+      "timer": 180,
+      "look": "A silky, slightly thick soup."
+    },
+    {
+      "id": "egg",
+      "title": "Add the egg",
+      "body": [
+        "Lower the heat. Pour in {amt:egg} beaten egg in a slow stream while stirring gently in one direction, to make fine ribbons. Stir in {amt:vinegar} vinegar and serve."
+      ],
+      "est": 180,
+      "look": "Fine, pale yellow egg ribbons."
+    }
+  ],
+  "finish": {
+    "title": "Chicken sweet corn soup is ready",
+    "text": "Serve piping hot with chilli vinegar on the side."
+  },
+  "tips": [
+    {
+      "title": "The soup is lumpy",
+      "icon": "drop",
+      "items": [
+        "Stir the slurry well before adding it, and pour in slowly while stirring."
+      ]
+    }
+  ],
+  "image": "soup-corn.svg",
+  "imageAlt": "Illustration of a bowl of sweet corn soup"
+}

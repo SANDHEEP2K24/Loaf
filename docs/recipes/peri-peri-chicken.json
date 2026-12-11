@@ -1,0 +1,204 @@
+{
+  "id": "peri-peri-chicken",
+  "num": 53,
+  "rev": 1,
+  "title": "Peri-peri chicken",
+  "category": "Sides",
+  "desc": "Chicken legs marinated in a smoky, hot chilli, garlic and lemon sauce, then roasted until charred.",
+  "kicker": "Grilled in a chilli-lemon marinade · 2 hours",
+  "added": "2026-12-12",
+  "tags": [
+    "peri peri",
+    "piri piri",
+    "portuguese",
+    "african",
+    "grill",
+    "roast",
+    "spicy",
+    "high protein",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken leg quarters",
+      "short": "chicken",
+      "note": "leg quarters, skin on, slashed",
+      "amount": 1000,
+      "unit": "g",
+      "protein": 12,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "chillies",
+      "name": "Dried red chillies",
+      "note": "soaked in warm water for 15 minutes",
+      "amount": 5,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "amount": 6,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ]
+    },
+    {
+      "key": "paprika",
+      "name": "Paprika",
+      "note": "smoked if you have it",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "key": "vinegar",
+      "name": "White vinegar",
+      "short": "vinegar",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "key": "oregano",
+      "name": "Dried oregano",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "sugar",
+      "name": "Sugar",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "key": "butter",
+      "name": "Butter",
+      "short": "butter",
+      "note": "for basting",
+      "amount": 1,
+      "unit": "tbsp",
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": {
+          "name": "Oil",
+          "short": "oil",
+          "amount": null
+        }
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "blend",
+      "title": "Blend the sauce",
+      "body": [
+        "Blend {amt:chillies} soaked chillies, {amt:garlic} garlic clove(s), {amt:paprika} paprika, {amt:lemon} lemon juice, {amt:vinegar} vinegar, {amt:oil} oil, {amt:oregano} oregano, {amt:sugar} sugar and {amt:salt} salt until smooth. Keep about a quarter aside for basting."
+      ],
+      "est": 360,
+      "look": "A thick, bright red sauce."
+    },
+    {
+      "id": "marinate",
+      "title": "Marinate",
+      "body": [
+        "Coat {amt:chicken} chicken in the rest of the sauce, working it into the slashes. Cover and refrigerate."
+      ],
+      "timer": 7200,
+      "range": "2 hours, or overnight",
+      "look": "Chicken coated deep red."
+    },
+    {
+      "id": "roast",
+      "title": "Roast",
+      "body": [
+        "Heat the oven to 220°C. Place the chicken skin-side up on a rack over a tray. Roast, basting halfway with the reserved sauce mixed with {amt:butter} {nm:butter}, until charred at the edges and cooked through. Cut one piece open to check: no pink inside and the juices run clear (74°C in the middle)."
+      ],
+      "timer": 2700,
+      "range": "40–45 min",
+      "look": "Dark, charred edges and clear juices.",
+      "alerts": [
+        {
+          "key": "baste",
+          "title": "Baste the chicken",
+          "text": "Brush with the reserved sauce and butter.",
+          "after": 1320
+        }
+      ]
+    },
+    {
+      "id": "rest",
+      "title": "Rest",
+      "body": [
+        "Rest for 8 minutes."
+      ],
+      "timer": 480
+    }
+  ],
+  "notes": [
+    {
+      "text": "Bone-in chicken is weighed with the bones. Lower the chillies for a milder sauce."
+    }
+  ],
+  "finish": {
+    "title": "Peri-peri chicken is ready",
+    "text": "Serve with chips, rice or salad."
+  },
+  "tips": [
+    {
+      "title": "The sauce burned",
+      "icon": "flame",
+      "items": [
+        "Don't baste in the last 10 minutes: the sugar in the sauce scorches."
+      ]
+    }
+  ],
+  "image": "roast-chicken.svg",
+  "imageAlt": "Illustration of roasted chicken legs"
+}

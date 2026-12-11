@@ -1,0 +1,218 @@
+{
+  "id": "kerala-chicken-fry",
+  "num": 34,
+  "rev": 1,
+  "title": "Kerala chicken fry",
+  "category": "Sides",
+  "desc": "Chicken marinated in a spice paste and shallow-fried until crisp, with a pile of fried curry leaves and onion.",
+  "kicker": "Spiced fry with curry leaves",
+  "added": "2026-12-12",
+  "tags": [
+    "kerala",
+    "chicken fry",
+    "south indian",
+    "fried",
+    "spicy",
+    "starter",
+    "high protein",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken, bone-in curry cut",
+      "short": "chicken",
+      "note": "small curry cut, skinned",
+      "amount": 600,
+      "unit": "g",
+      "protein": 12,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "kashmiri",
+      "name": "Kashmiri chilli powder",
+      "note": "for colour; it is mild",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 1,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "coriPowder",
+      "name": "Coriander powder",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "fennelPowder",
+      "name": "Fennel powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "pepper",
+      "name": "Black pepper",
+      "note": "freshly crushed",
+      "amount": 0.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "gg",
+      "name": "Ginger-garlic paste",
+      "amount": 1.5,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "cornflour",
+      "name": "Cornflour",
+      "note": "for crispness",
+      "amount": 16,
+      "unit": "g",
+      "tbsp": 8
+    },
+    {
+      "key": "frying",
+      "name": "Oil, for deep frying",
+      "short": "oil",
+      "note": "for shallow frying",
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "key": "curryLeaves",
+      "name": "Curry leaf sprigs",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "thinly sliced",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "marinate",
+      "title": "Marinate",
+      "body": [
+        "Mix {amt:chicken} chicken with {amt:kashmiri} Kashmiri chilli, {amt:chilliPowder} chilli powder, {amt:turmeric} turmeric, {amt:coriPowder} coriander powder, {amt:fennelPowder} fennel powder, {amt:pepper} pepper, {amt:gg} ginger-garlic paste, {amt:lemon} lemon juice, {amt:salt} salt and {amt:cornflour} cornflour."
+      ],
+      "timer": 1800,
+      "range": "30 min to 2 hours",
+      "look": "A thick red paste on every piece."
+    },
+    {
+      "id": "fry",
+      "title": "Fry the chicken",
+      "body": [
+        "Heat {amt:frying} {nm:frying} in a wide pan to about 165°C. Fry the chicken in batches, turning, until deep red-brown and cooked to the bone. Cut one piece open to check: no pink inside and the juices run clear (74°C in the middle)."
+      ],
+      "timer": 900,
+      "range": "12–15 min in batches",
+      "look": "Dark red crust, juices clear.",
+      "alerts": [
+        {
+          "key": "heat",
+          "title": "Keep the heat medium",
+          "text": "Too hot and the outside burns before the inside cooks.",
+          "after": 180
+        }
+      ]
+    },
+    {
+      "id": "leaves",
+      "title": "Fry the curry leaves and onion",
+      "body": [
+        "Fry {amt:curryLeaves} curry leaves and {amt:onion} sliced onion in the same oil for 1–2 minutes until crisp. Drain on paper towels."
+      ],
+      "timer": 180,
+      "look": "Crisp, green curry leaves and golden onion."
+    },
+    {
+      "id": "finish",
+      "title": "Finish",
+      "body": [
+        "Scatter the crispy leaves and onion over the chicken and serve hot."
+      ],
+      "est": 120
+    }
+  ],
+  "notes": [
+    {
+      "text": "Bone-in chicken is weighed with the bones."
+    }
+  ],
+  "finish": {
+    "title": "Kerala chicken fry is ready",
+    "text": "Serve with a squeeze of lemon and sliced onion."
+  },
+  "tips": [
+    {
+      "title": "It is raw at the bone",
+      "icon": "info",
+      "items": [
+        "Use smaller pieces, lower the heat and fry a little longer."
+      ]
+    }
+  ],
+  "image": "dry-fry.svg",
+  "imageAlt": "Illustration of dry-fried chicken in a pan"
+}

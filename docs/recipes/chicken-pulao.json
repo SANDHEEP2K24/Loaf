@@ -1,0 +1,303 @@
+{
+  "id": "chicken-pulao",
+  "num": 20,
+  "rev": 1,
+  "title": "Chicken pulao",
+  "category": "Mains",
+  "desc": "A fragrant, mildly spiced one-pot rice with chicken, mint and whole spices. Simpler and quicker than biryani.",
+  "kicker": "One-pot rice",
+  "added": "2026-12-12",
+  "tags": [
+    "pulao",
+    "rice",
+    "one pot",
+    "everyday",
+    "mild",
+    "north indian",
+    "high protein",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken, bone-in curry cut",
+      "short": "chicken",
+      "note": "curry cut, skinned",
+      "amount": 600,
+      "unit": "g",
+      "protein": 12,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "rice",
+      "name": "Basmati rice",
+      "note": "washed and soaked for 30 minutes",
+      "amount": 300,
+      "unit": "g",
+      "cup": 185,
+      "protein": 8
+    },
+    {
+      "key": "ghee",
+      "name": "Ghee",
+      "short": "ghee",
+      "amount": 2,
+      "unit": "tbsp",
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": {
+          "name": "Oil",
+          "short": "oil",
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "bay",
+      "name": "Bay leaves",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cardamom",
+      "name": "Green cardamom pods",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cloves",
+      "name": "Cloves",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cinnamon",
+      "name": "Cinnamon stick",
+      "note": "about 5 cm",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "sliced",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    },
+    {
+      "key": "gg",
+      "name": "Ginger-garlic paste",
+      "amount": 1.5,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "greenChilli",
+      "name": "Green chillies",
+      "note": "slit",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "curd",
+      "name": "Thick curd (dahi)",
+      "short": "curd",
+      "note": "whisked",
+      "amount": 80,
+      "unit": "g",
+      "protein": 4,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Plain coconut yoghurt",
+            "short": "coconut yoghurt",
+            "note": "unsweetened",
+            "protein": 1,
+            "contains": [
+              "coconut"
+            ],
+            "amount": null
+          },
+          {
+            "name": "Lemon juice mixed with water",
+            "short": "lemon and water",
+            "note": "use half the amount of curd, as a liquid",
+            "amount": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "mint",
+      "name": "Mint leaves",
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "finely chopped",
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "note": "hot",
+      "amount": 480,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "id": "soak",
+      "title": "Soak the rice",
+      "body": [
+        "Rinse {amt:rice} basmati rice until the water runs nearly clear. Cover with water and soak."
+      ],
+      "timer": 1800,
+      "look": "Rice that has turned opaque white."
+    },
+    {
+      "id": "temper",
+      "title": "Start the pot",
+      "body": [
+        "Heat {amt:ghee} {nm:ghee} and {amt:oil} {nm:oil} in a heavy pot. Add {amt:bay} bay leaves, {amt:cardamom} cardamom, {amt:cloves} cloves and {amt:cinnamon} cinnamon.",
+        "Add {amt:onion} sliced onions and fry until golden."
+      ],
+      "timer": 600,
+      "range": "8–10 min",
+      "look": "Golden onions."
+    },
+    {
+      "id": "chicken",
+      "title": "Cook the chicken",
+      "body": [
+        "Add {amt:gg} ginger-garlic paste and {amt:greenChilli} green chillies. Add {amt:chicken} chicken, {amt:curd} {nm:curd}, {amt:turmeric} turmeric, {amt:garam} garam masala and {amt:salt} salt.",
+        "Cook on medium, stirring, until the chicken is half cooked and the oil begins to separate."
+      ],
+      "timer": 720,
+      "range": "10–12 min",
+      "look": "Chicken coated in a thick masala."
+    },
+    {
+      "id": "rice",
+      "title": "Add the rice and water",
+      "body": [
+        "Add the drained rice, {amt:mint} mint, {amt:coriander} coriander and {amt:water} hot water. Stir once and taste: the water should be well salted.",
+        "Bring to a boil on high."
+      ],
+      "est": 300,
+      "look": "Water level just above the rice."
+    },
+    {
+      "id": "cook",
+      "title": "Cook covered",
+      "body": [
+        "When most of the water has been absorbed and bubbles are at the top, cover tightly and cook on the lowest heat."
+      ],
+      "timer": 900,
+      "range": "12–15 min",
+      "look": "Rice cooked, fluffy and separate."
+    },
+    {
+      "id": "rest",
+      "title": "Rest",
+      "body": [
+        "Turn off the heat and leave it covered. Fluff gently with a fork before serving."
+      ],
+      "timer": 600
+    }
+  ],
+  "notes": [
+    {
+      "text": "Bone-in chicken is weighed with the bones."
+    }
+  ],
+  "finish": {
+    "title": "Chicken pulao is ready",
+    "text": "Serve with raita and salad."
+  },
+  "tips": [
+    {
+      "title": "The rice is mushy",
+      "icon": "drop",
+      "items": [
+        "Use a little less water next time, and don't stir once the lid is on."
+      ]
+    },
+    {
+      "title": "The bottom burnt",
+      "icon": "flame",
+      "items": [
+        "Use a heavy pot on the lowest heat, with a tawa underneath if you have one."
+      ]
+    }
+  ],
+  "image": "pulao.svg",
+  "imageAlt": "Illustration of chicken pulao"
+}

@@ -1,0 +1,250 @@
+{
+  "id": "crispy-fried-chicken",
+  "num": 40,
+  "rev": 1,
+  "title": "Crispy fried chicken",
+  "category": "Sides",
+  "desc": "Juicy chicken pieces brined in spiced curd, coated in seasoned flour and fried until deeply crisp.",
+  "kicker": "Buttermilk-brined · fry or bake",
+  "added": "2026-12-12",
+  "tags": [
+    "fried chicken",
+    "crispy",
+    "buttermilk",
+    "kfc style",
+    "party",
+    "western",
+    "weekend",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken, bone-in curry cut",
+      "short": "chicken",
+      "note": "small curry cut, skinned or skin-on",
+      "amount": 800,
+      "unit": "g",
+      "protein": 12,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "curd",
+      "name": "Thick curd (dahi)",
+      "short": "curd",
+      "note": "thick curd, thinned with water",
+      "amount": 150,
+      "unit": "g",
+      "protein": 4,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Plain coconut yoghurt",
+            "short": "coconut yoghurt",
+            "note": "unsweetened",
+            "protein": 1,
+            "contains": [
+              "coconut"
+            ],
+            "amount": null
+          },
+          {
+            "name": "Lemon juice mixed with water",
+            "short": "lemon and water",
+            "note": "use half the amount of curd, as a liquid",
+            "amount": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "note": "to thin the curd",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "key": "saltB",
+      "name": "Salt, for the brine",
+      "short": "salt",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "key": "maida",
+      "name": "Plain flour (maida)",
+      "short": "plain flour",
+      "amount": 100,
+      "unit": "g",
+      "protein": 10,
+      "contains": [
+        "gluten"
+      ],
+      "swap": {
+        "gluten": {
+          "name": "Rice flour",
+          "short": "rice flour",
+          "protein": 6,
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "cornflour",
+      "name": "Cornflour",
+      "amount": 30,
+      "unit": "g",
+      "tbsp": 8
+    },
+    {
+      "key": "paprika",
+      "name": "Paprika",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "key": "pepper",
+      "name": "Black pepper",
+      "note": "freshly crushed",
+      "amount": 1,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 1,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "oregano",
+      "name": "Dried oregano",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "saltC",
+      "name": "Salt, for the coating",
+      "short": "salt",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "frying",
+      "name": "Oil, for deep frying",
+      "short": "oil",
+      "note": "enough for 4 cm depth",
+      "amount": 800,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "id": "brine",
+      "title": "Brine the chicken",
+      "body": [
+        "Whisk {amt:curd} {nm:curd}, {amt:water} water, {amt:lemon} lemon juice and {amt:saltB} salt. Add {amt:chicken} chicken, turning to coat. Cover and refrigerate."
+      ],
+      "timer": 7200,
+      "range": "2 hours, or overnight",
+      "look": "Chicken sitting in the brine, tender after resting."
+    },
+    {
+      "id": "coat",
+      "title": "Make the coating",
+      "body": [
+        "Mix {amt:maida} {nm:maida}, {amt:cornflour} cornflour, {amt:paprika} paprika, {amt:pepper} pepper, {amt:chilliPowder} chilli powder, {amt:oregano} oregano and {amt:saltC} salt in a wide dish.",
+        "Lift each piece from the brine, let the excess drip off, then press firmly into the flour mix. Dip briefly back in the brine and coat in the flour again for a thick crust. Rest on a rack."
+      ],
+      "timer": 900,
+      "look": "A shaggy, thick coating. The shaggy bits fry to crunchy ones."
+    },
+    {
+      "id": "fry",
+      "title": "Fry",
+      "body": [
+        "Heat {amt:frying} {nm:frying} in a deep, heavy pot to 170°C. Fry 3–4 pieces at a time, turning, until deep golden and cooked through. Cut one piece open to check: no pink inside and the juices run clear (74°C in the middle)."
+      ],
+      "timer": 960,
+      "range": "14–16 min per batch",
+      "look": "Deep golden crust, juices clear.",
+      "alerts": [
+        {
+          "key": "heat",
+          "title": "Watch the temperature",
+          "text": "Keep the oil at about 170°C. Below 160°C the coating turns greasy.",
+          "after": 120
+        }
+      ]
+    },
+    {
+      "id": "drain",
+      "title": "Drain",
+      "body": [
+        "Drain on a rack over a tray, not on paper towels, so the underside stays crisp. Rest for 5 minutes."
+      ],
+      "timer": 300
+    }
+  ],
+  "notes": [
+    {
+      "text": "Oven option: spray the coated chicken with oil and bake at 220°C for 40–45 minutes, turning once. Less crisp, but easier. Bone-in chicken is weighed with the bones."
+    }
+  ],
+  "finish": {
+    "title": "Crispy fried chicken is ready",
+    "text": "Best eaten within 30 minutes of frying."
+  },
+  "tips": [
+    {
+      "title": "The coating fell off",
+      "icon": "info",
+      "items": [
+        "Let the coated chicken rest for 15 minutes before frying and don't move it for the first minute in the oil."
+      ]
+    },
+    {
+      "title": "It is greasy",
+      "icon": "drop",
+      "items": [
+        "The oil was too cool. Use a thermometer and fry fewer pieces at once."
+      ]
+    }
+  ],
+  "image": "fried-chicken.svg",
+  "imageAlt": "Illustration of crispy fried chicken pieces"
+}

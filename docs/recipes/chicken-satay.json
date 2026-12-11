@@ -1,0 +1,276 @@
+{
+  "id": "chicken-satay",
+  "num": 43,
+  "rev": 1,
+  "title": "Chicken satay",
+  "category": "Sides",
+  "desc": "Marinated, grilled chicken skewers served with a warm, creamy peanut dipping sauce.",
+  "kicker": "Skewers with peanut sauce",
+  "added": "2026-12-12",
+  "tags": [
+    "satay",
+    "skewers",
+    "peanut",
+    "thai",
+    "indonesian",
+    "grill",
+    "party",
+    "high protein",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken thigh, boneless, skinless",
+      "short": "chicken",
+      "note": "cut into strips for skewering",
+      "amount": 500,
+      "unit": "g",
+      "protein": 19,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "cmM",
+      "name": "Coconut milk, for the marinade",
+      "short": "coconut milk",
+      "amount": 60,
+      "unit": "ml",
+      "protein": 2,
+      "contains": [
+        "coconut"
+      ]
+    },
+    {
+      "key": "coriPowder",
+      "name": "Coriander powder",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "cuminPowder",
+      "name": "Cumin powder",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "soyM",
+      "name": "Soy sauce, for the marinade",
+      "short": "soy sauce",
+      "amount": 1,
+      "unit": "tbsp",
+      "contains": [
+        "soy",
+        "gluten"
+      ],
+      "swap": {
+        "gluten": {
+          "name": "Tamari",
+          "short": "tamari",
+          "contains": [
+            "soy"
+          ],
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "sugar",
+      "name": "Sugar",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "crushed",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ]
+    },
+    {
+      "key": "peanutButter",
+      "name": "Peanut butter",
+      "short": "peanut butter",
+      "note": "smooth, unsweetened",
+      "amount": 60,
+      "unit": "g",
+      "protein": 25,
+      "contains": [
+        "peanut"
+      ],
+      "swap": {
+        "peanut": {
+          "name": "Sunflower seed butter",
+          "short": "sunflower seed butter",
+          "protein": 20,
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "cmS",
+      "name": "Coconut milk, for the sauce",
+      "short": "coconut milk",
+      "amount": 100,
+      "unit": "ml",
+      "protein": 2,
+      "contains": [
+        "coconut"
+      ]
+    },
+    {
+      "key": "soyS",
+      "name": "Soy sauce, for the sauce",
+      "short": "soy sauce",
+      "amount": 1.5,
+      "unit": "tbsp",
+      "contains": [
+        "soy",
+        "gluten"
+      ],
+      "swap": {
+        "gluten": {
+          "name": "Tamari",
+          "short": "tamari",
+          "contains": [
+            "soy"
+          ],
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "note": "lime juice if you have it",
+      "amount": 1.5,
+      "unit": "tbsp"
+    },
+    {
+      "key": "sugarS",
+      "name": "Sugar, for the sauce",
+      "short": "sugar",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "chilliS",
+      "name": "Red chilli powder",
+      "note": "or to taste",
+      "amount": 0.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "amount": 40,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "id": "marinate",
+      "title": "Marinate",
+      "body": [
+        "Mix {amt:cmM} coconut milk, {amt:coriPowder} coriander powder, {amt:cuminPowder} cumin powder, {amt:turmeric} turmeric, {amt:soyM} soy sauce, {amt:sugar} sugar, {amt:oil} oil and {amt:garlic} garlic clove(s). Add {amt:chicken} chicken strips and coat. Rest."
+      ],
+      "timer": 1800,
+      "range": "30 min to 4 hours",
+      "look": "Chicken tinged yellow with the marinade."
+    },
+    {
+      "id": "skewer",
+      "title": "Skewer",
+      "body": [
+        "Soak wooden skewers in water for 20 minutes. Thread the chicken strips onto them in a ribbon shape, and heat the oven to 230°C with the grill on."
+      ],
+      "est": 600
+    },
+    {
+      "id": "grill",
+      "title": "Grill",
+      "body": [
+        "Grill the skewers, turning once, until browned at the edges and cooked through. Cut one piece open to check: no pink inside and the juices run clear (74°C in the middle)."
+      ],
+      "timer": 720,
+      "range": "10–12 min",
+      "look": "Browned with charred spots.",
+      "alerts": [
+        {
+          "key": "turn",
+          "title": "Turn the skewers",
+          "text": "Flip so both sides brown.",
+          "after": 300
+        }
+      ]
+    },
+    {
+      "id": "sauce",
+      "title": "Make the peanut sauce",
+      "body": [
+        "Warm {amt:peanutButter} {nm:peanutButter}, {amt:cmS} coconut milk, {amt:soyS} soy sauce, {amt:lemon} lemon juice, {amt:sugarS} sugar, {amt:chilliS} chilli powder and {amt:water} water in a small pan on low, whisking, until smooth and pourable."
+      ],
+      "timer": 240,
+      "look": "A smooth, thick sauce."
+    }
+  ],
+  "notes": [
+    {
+      "text": "Contains peanuts. The sauce can be made without them: the swap uses sunflower seed butter."
+    }
+  ],
+  "finish": {
+    "title": "Chicken satay is ready",
+    "text": "Serve the skewers with the sauce and cucumber slices."
+  },
+  "tips": [
+    {
+      "title": "The sauce is too thick",
+      "icon": "drop",
+      "items": [
+        "Whisk in a spoonful of warm water."
+      ]
+    }
+  ],
+  "image": "skewers.svg",
+  "imageAlt": "Illustration of grilled chicken skewers"
+}

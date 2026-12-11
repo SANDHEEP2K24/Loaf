@@ -1,0 +1,209 @@
+{
+  "id": "chicken-pakora",
+  "num": 39,
+  "rev": 1,
+  "title": "Chicken pakora",
+  "category": "Sides",
+  "desc": "Bite-size chicken in a spiced gram-flour batter, deep-fried until crisp. Perfect with chai.",
+  "kicker": "Gram-flour fritters · rainy-day snack",
+  "added": "2026-12-12",
+  "tags": [
+    "pakora",
+    "pakoda",
+    "fritters",
+    "snack",
+    "fried",
+    "monsoon",
+    "gluten free",
+    "tea time",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken breast, boneless, skinless",
+      "short": "chicken",
+      "note": "cut into 3 cm pieces",
+      "amount": 400,
+      "unit": "g",
+      "protein": 22,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "gg",
+      "name": "Ginger-garlic paste",
+      "amount": 1,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.25,
+      "unit": "tsp"
+    },
+    {
+      "key": "besan",
+      "name": "Gram flour (besan)",
+      "short": "besan",
+      "amount": 60,
+      "unit": "g",
+      "protein": 22
+    },
+    {
+      "key": "ricePowder",
+      "name": "Rice flour",
+      "amount": 20,
+      "unit": "g",
+      "protein": 6
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 1,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "key": "ajwain",
+      "name": "Ajwain (carom seeds)",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "finely chopped",
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "note": "about, as needed",
+      "amount": 90,
+      "unit": "ml"
+    },
+    {
+      "key": "frying",
+      "name": "Oil, for deep frying",
+      "short": "oil",
+      "note": "enough for 4 cm depth",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "key": "chaat",
+      "name": "Chaat masala",
+      "note": "to finish",
+      "amount": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": "marinate",
+      "title": "Marinate the chicken",
+      "body": [
+        "Mix {amt:chicken} chicken with {amt:gg} ginger-garlic paste, {amt:lemon} lemon juice and {amt:salt} salt. Rest."
+      ],
+      "timer": 900,
+      "look": "Chicken seasoned and slightly wet."
+    },
+    {
+      "id": "batter",
+      "title": "Make the batter",
+      "body": [
+        "Whisk {amt:besan} besan, {amt:ricePowder} rice flour, {amt:chilliPowder} chilli powder, {amt:turmeric} turmeric, {amt:ajwain} ajwain and {amt:coriander} coriander with {amt:water} water to a thick batter that coats a spoon.",
+        "Add the chicken and fold until every piece is covered."
+      ],
+      "est": 300,
+      "look": "A thick batter that clings to the chicken."
+    },
+    {
+      "id": "fry",
+      "title": "Fry",
+      "body": [
+        "Heat {amt:frying} {nm:frying} to 170°C. Drop in pieces one by one and fry in batches, turning, until golden and crisp. Cut one piece open to check: no pink inside and the juices run clear (74°C in the middle).",
+        "Drain on paper towels."
+      ],
+      "timer": 720,
+      "range": "10–12 min in batches",
+      "look": "Crisp, golden brown.",
+      "alerts": [
+        {
+          "key": "heat",
+          "title": "Keep the heat steady",
+          "text": "Too hot and they brown before the chicken cooks.",
+          "after": 120
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "title": "Finish",
+      "body": [
+        "Sprinkle with {amt:chaat} chaat masala and serve hot."
+      ],
+      "est": 60
+    }
+  ],
+  "notes": [
+    {
+      "text": "Naturally gluten-free: besan and rice flour only."
+    }
+  ],
+  "finish": {
+    "title": "Chicken pakora is ready",
+    "text": "Serve with mint chutney or ketchup."
+  },
+  "tips": [
+    {
+      "title": "The pakoras are oily",
+      "icon": "drop",
+      "items": [
+        "The oil is too cool. Heat to 170°C and fry fewer pieces at a time."
+      ]
+    }
+  ],
+  "image": "fried-chicken.svg",
+  "imageAlt": "Illustration of crispy fried chicken pieces"
+}

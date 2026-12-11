@@ -1,0 +1,251 @@
+{
+  "id": "palak-chicken",
+  "num": 13,
+  "rev": 1,
+  "title": "Palak chicken",
+  "category": "Mains",
+  "desc": "Tender chicken in a smooth, garlicky spinach gravy. Green, nourishing and high in protein.",
+  "kicker": "Chicken in spinach gravy",
+  "added": "2026-12-12",
+  "tags": [
+    "palak",
+    "spinach",
+    "saag",
+    "green",
+    "north indian",
+    "gravy",
+    "high protein",
+    "iron",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken thigh, boneless, skinless",
+      "short": "chicken",
+      "note": "cut into 4 cm pieces",
+      "amount": 600,
+      "unit": "g",
+      "protein": 19,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "spinach",
+      "name": "Spinach leaves",
+      "short": "spinach",
+      "note": "washed",
+      "amount": 400,
+      "unit": "g",
+      "protein": 2.9
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "key": "cumin",
+      "name": "Cumin seeds (jeera)",
+      "short": "cumin seeds",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    },
+    {
+      "key": "gg",
+      "name": "Ginger-garlic paste",
+      "amount": 1.5,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "greenChilli",
+      "name": "Green chillies",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "tomato",
+      "name": "Tomatoes, medium",
+      "note": "chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "coriPowder",
+      "name": "Coriander powder",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 1,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "cream",
+      "name": "Fresh cream",
+      "short": "cream",
+      "amount": 40,
+      "unit": "ml",
+      "protein": 2,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Coconut cream",
+            "short": "coconut cream",
+            "protein": 1.5,
+            "contains": [
+              "coconut"
+            ],
+            "amount": null
+          },
+          {
+            "name": "Cashew paste",
+            "short": "cashew paste",
+            "note": "soaked cashews, blended smooth",
+            "protein": 18,
+            "contains": [
+              "nuts"
+            ],
+            "amount": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": "blanch",
+      "title": "Blanch the spinach",
+      "body": [
+        "Boil a pot of water. Drop in {amt:spinach} spinach for 1 minute, then lift it into cold water. Drain and blend with the {amt:greenChilli} green chillies to a smooth puree."
+      ],
+      "timer": 180,
+      "look": "Bright green puree. Blanching keeps the colour."
+    },
+    {
+      "id": "temper",
+      "title": "Start the base",
+      "body": [
+        "Heat {amt:oil} {nm:oil} in a wide pan. Add {amt:cumin} cumin seeds and {amt:onion} chopped onions. Cook until golden.",
+        "Add {amt:gg} ginger-garlic paste, then {amt:tomato} chopped tomatoes. Cook until soft."
+      ],
+      "timer": 720,
+      "range": "10–12 min",
+      "look": "Golden onions, soft tomatoes."
+    },
+    {
+      "id": "chicken",
+      "title": "Add the chicken",
+      "body": [
+        "Add {amt:chicken} chicken, {amt:coriPowder} coriander powder, {amt:turmeric} turmeric, {amt:chilliPowder} chilli powder and {amt:salt} salt. Cook on high until the chicken turns opaque."
+      ],
+      "timer": 360,
+      "range": "5–6 min",
+      "look": "Chicken sealed on all sides."
+    },
+    {
+      "id": "simmer",
+      "title": "Add the spinach",
+      "body": [
+        "Pour in the spinach puree with a splash of water. Cover and simmer on low until the chicken is tender. Don't boil hard or the colour dulls."
+      ],
+      "timer": 900,
+      "range": "12–15 min",
+      "look": "Tender chicken in a thick green gravy."
+    },
+    {
+      "id": "finish",
+      "title": "Finish",
+      "body": [
+        "Stir in {amt:garam} garam masala, {amt:cream} {nm:cream} and {amt:lemon} lemon juice. Warm through for 2 minutes."
+      ],
+      "est": 240
+    }
+  ],
+  "finish": {
+    "title": "Palak chicken is ready",
+    "text": "Serve with rotis, jeera rice or paratha."
+  },
+  "tips": [
+    {
+      "title": "The gravy turned dull",
+      "icon": "leaf",
+      "items": [
+        "Blanch the spinach for no more than a minute and don't boil the gravy hard."
+      ]
+    }
+  ],
+  "image": "curry-green.svg",
+  "imageAlt": "Illustration of a bowl of green chicken curry with naan"
+}

@@ -1,0 +1,232 @@
+{
+  "id": "chicken-tangdi-kebab",
+  "num": 29,
+  "rev": 1,
+  "title": "Chicken tangdi kebab",
+  "category": "Sides",
+  "desc": "Spiced, charred chicken drumsticks. A handheld party starter.",
+  "kicker": "Oven drumsticks · marinate 1 hour",
+  "added": "2026-12-12",
+  "tags": [
+    "tangdi",
+    "drumstick",
+    "kebab",
+    "oven",
+    "party",
+    "north indian",
+    "high protein",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken drumsticks",
+      "short": "chicken",
+      "note": "about 8 drumsticks, skin removed, slashed to the bone",
+      "amount": 800,
+      "unit": "g",
+      "protein": 13,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "curd",
+      "name": "Thick curd (dahi)",
+      "short": "curd",
+      "amount": 100,
+      "unit": "g",
+      "protein": 4,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Plain coconut yoghurt",
+            "short": "coconut yoghurt",
+            "note": "unsweetened",
+            "protein": 1,
+            "contains": [
+              "coconut"
+            ],
+            "amount": null
+          },
+          {
+            "name": "Lemon juice mixed with water",
+            "short": "lemon and water",
+            "note": "use half the amount of curd, as a liquid",
+            "amount": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "gg",
+      "name": "Ginger-garlic paste",
+      "amount": 1.5,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "kashmiri",
+      "name": "Kashmiri chilli powder",
+      "note": "for colour; it is mild",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 1,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "cuminPowder",
+      "name": "Cumin powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "kasuri",
+      "name": "Kasuri methi (dried fenugreek)",
+      "short": "kasuri methi",
+      "note": "crushed between your palms",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 1.5,
+      "unit": "tbsp"
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.75,
+      "unit": "tsp"
+    },
+    {
+      "key": "butter",
+      "name": "Butter",
+      "short": "butter",
+      "note": "melted, for basting",
+      "amount": 1,
+      "unit": "tbsp",
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": {
+          "name": "Oil",
+          "short": "oil",
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "chaat",
+      "name": "Chaat masala",
+      "note": "to finish",
+      "amount": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": "marinate",
+      "title": "Marinate",
+      "body": [
+        "Mix {amt:curd} {nm:curd}, {amt:gg} ginger-garlic paste, {amt:kashmiri} Kashmiri chilli, {amt:chilliPowder} chilli powder, {amt:garam} garam masala, {amt:cuminPowder} cumin powder, {amt:kasuri} kasuri methi, {amt:lemon} lemon juice, {amt:oil} oil and {amt:salt} salt.",
+        "Coat {amt:chicken} chicken, working it into the slashes. Cover and refrigerate."
+      ],
+      "timer": 3600,
+      "range": "1 hour, or overnight",
+      "look": "A thick marinade, even in the slashes."
+    },
+    {
+      "id": "roast",
+      "title": "Roast",
+      "body": [
+        "Heat the oven to 220°C. Place the drumsticks on a rack over a foil-lined tray. Roast, turning halfway, until charred and cooked through. Cut one piece open to check: no pink inside and the juices run clear (74°C in the middle)."
+      ],
+      "timer": 2100,
+      "range": "30–35 min",
+      "look": "Charred edges and juices running clear.",
+      "alerts": [
+        {
+          "key": "turn",
+          "title": "Turn and baste",
+          "text": "Flip the drumsticks and brush with melted butter.",
+          "after": 1020
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "title": "Finish",
+      "body": [
+        "Brush with {amt:butter} {nm:butter}, rest for 5 minutes and sprinkle with {amt:chaat} chaat masala."
+      ],
+      "timer": 300
+    }
+  ],
+  "notes": [
+    {
+      "text": "Bone-in chicken is weighed with the bones. Air fryer: 190°C for 22–25 minutes, turning halfway."
+    }
+  ],
+  "finish": {
+    "title": "Chicken tangdi kebab is ready",
+    "text": "Serve with mint chutney and lemon wedges."
+  },
+  "tips": [
+    {
+      "title": "The meat is raw near the bone",
+      "icon": "info",
+      "items": [
+        "Slash deeper and cook a little longer, checking the thickest part."
+      ]
+    }
+  ],
+  "image": "roast-chicken.svg",
+  "imageAlt": "Illustration of roasted chicken legs"
+}

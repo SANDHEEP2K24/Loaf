@@ -1,0 +1,262 @@
+{
+  "id": "apollo-chicken",
+  "num": 37,
+  "rev": 1,
+  "title": "Apollo chicken",
+  "category": "Sides",
+  "desc": "Crisp chicken strips tossed in a hot, tangy curd and chilli sauce with curry leaves and green chillies.",
+  "kicker": "Hyderabadi starter",
+  "added": "2026-12-12",
+  "tags": [
+    "apollo",
+    "hyderabadi",
+    "starter",
+    "spicy",
+    "tangy",
+    "fried",
+    "party",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken thigh, boneless, skinless",
+      "short": "chicken",
+      "note": "cut into thin strips",
+      "amount": 400,
+      "unit": "g",
+      "protein": 19,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "egg",
+      "name": "Egg",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "protein": 6.3,
+      "contains": [
+        "egg"
+      ]
+    },
+    {
+      "key": "cornflour",
+      "name": "Cornflour",
+      "amount": 24,
+      "unit": "g",
+      "tbsp": 8
+    },
+    {
+      "key": "chilliB",
+      "name": "Red chilli powder",
+      "note": "for the batter",
+      "amount": 1,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "ggB",
+      "name": "Ginger-garlic paste, for the batter",
+      "short": "ginger-garlic paste",
+      "amount": 1,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "frying",
+      "name": "Oil, for deep frying",
+      "short": "oil",
+      "note": "enough for 4 cm depth",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "key": "oilS",
+      "name": "Oil, for the sauce",
+      "short": "oil",
+      "amount": 1.5,
+      "unit": "tbsp"
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "finely chopped",
+      "amount": 5,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ]
+    },
+    {
+      "key": "curryLeaves",
+      "name": "Curry leaf sprigs",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "greenChilli",
+      "name": "Green chillies",
+      "note": "slit",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "curd",
+      "name": "Thick curd (dahi)",
+      "short": "curd",
+      "note": "whisked until smooth",
+      "amount": 60,
+      "unit": "g",
+      "protein": 4,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Plain coconut yoghurt",
+            "short": "coconut yoghurt",
+            "note": "unsweetened",
+            "protein": 1,
+            "contains": [
+              "coconut"
+            ],
+            "amount": null
+          },
+          {
+            "name": "Lemon juice mixed with water",
+            "short": "lemon and water",
+            "note": "use half the amount of curd, as a liquid",
+            "amount": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "chilliS",
+      "name": "Red chilli powder",
+      "note": "for the sauce",
+      "amount": 1.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 1.5,
+      "unit": "tbsp"
+    },
+    {
+      "key": "sugar",
+      "name": "Sugar",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "to finish",
+      "amount": 10,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "batter",
+      "title": "Coat the chicken",
+      "body": [
+        "Mix {amt:chicken} chicken with {amt:egg} egg, {amt:cornflour} cornflour, {amt:chilliB} chilli powder, {amt:ggB} ginger-garlic paste and {amt:salt} salt. Rest."
+      ],
+      "timer": 900,
+      "look": "A thin, even coating."
+    },
+    {
+      "id": "fry",
+      "title": "Fry the chicken",
+      "body": [
+        "Heat {amt:frying} {nm:frying} to 175°C. Fry in batches until golden and crisp. Cut one piece open to check: no pink inside and the juices run clear (74°C in the middle)."
+      ],
+      "timer": 600,
+      "range": "8–10 min in batches",
+      "look": "Crisp and golden."
+    },
+    {
+      "id": "sauce",
+      "title": "Make the sauce",
+      "body": [
+        "Heat {amt:oilS} {nm:oilS} in a wide pan. Fry {amt:garlic} garlic clove(s), {amt:curryLeaves} curry leaves and {amt:greenChilli} green chillies for 30 seconds.",
+        "Lower the heat and stir in {amt:curd} {nm:curd}, {amt:chilliS} chilli powder and {amt:sugar} sugar. Cook for 2 minutes until thick."
+      ],
+      "est": 300,
+      "look": "A thick, red-orange sauce.",
+      "alerts": [
+        {
+          "key": "heat",
+          "title": "Keep the heat low",
+          "text": "High heat will split the curd.",
+          "after": 60
+        }
+      ]
+    },
+    {
+      "id": "toss",
+      "title": "Toss",
+      "body": [
+        "Add the fried chicken and {amt:lemon} lemon juice. Toss quickly so every piece is coated, and scatter {amt:coriander} coriander. Serve at once."
+      ],
+      "est": 120,
+      "look": "Chicken coated in a thick red sauce."
+    }
+  ],
+  "finish": {
+    "title": "Apollo chicken is ready",
+    "text": "Serve immediately, while the chicken is crisp."
+  },
+  "tips": [
+    {
+      "title": "The sauce split",
+      "icon": "drop",
+      "items": [
+        "Use thick curd, whisk it smooth and keep the heat low when adding it."
+      ]
+    }
+  ],
+  "image": "fried-chicken.svg",
+  "imageAlt": "Illustration of crispy fried chicken pieces"
+}

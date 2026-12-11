@@ -1,0 +1,211 @@
+{
+  "id": "lemon-herb-roast-chicken-legs",
+  "num": 18,
+  "rev": 1,
+  "title": "Lemon-herb roast chicken legs",
+  "category": "Mains",
+  "desc": "Crisp-skinned chicken leg quarters roasted over potatoes and onions with lemon, garlic and oregano. Almost no hands-on work.",
+  "kicker": "One tray · oven",
+  "added": "2026-12-12",
+  "tags": [
+    "roast",
+    "oven",
+    "one tray",
+    "lemon",
+    "herb",
+    "western",
+    "easy",
+    "high protein",
+    "weekend",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken leg quarters",
+      "short": "chicken",
+      "note": "4 leg quarters, skin on",
+      "amount": 1200,
+      "unit": "g",
+      "protein": 12,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "potato",
+      "name": "Baby potatoes",
+      "short": "potatoes",
+      "note": "halved",
+      "amount": 600,
+      "unit": "g",
+      "protein": 2,
+      "contains": [
+        "root"
+      ]
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "cut into wedges",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "crushed",
+      "amount": 6,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ]
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "note": "or olive oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "note": "juice of 1½ lemons",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "key": "oregano",
+      "name": "Dried oregano",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "paprika",
+      "name": "Paprika",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "key": "pepper",
+      "name": "Black pepper",
+      "note": "freshly crushed",
+      "amount": 1,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "butter",
+      "name": "Butter",
+      "short": "butter",
+      "note": "for the end",
+      "amount": 1,
+      "unit": "tbsp",
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": {
+          "name": "Oil",
+          "short": "oil",
+          "amount": null
+        }
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "heat",
+      "title": "Heat the oven",
+      "body": [
+        "Heat the oven to 220°C (200°C fan). Pat the chicken completely dry with paper towels, so the skin crisps."
+      ],
+      "est": 600,
+      "look": "Dry chicken skin."
+    },
+    {
+      "id": "mix",
+      "title": "Season",
+      "body": [
+        "In a bowl, mix {amt:oil} {nm:oil}, {amt:lemon} lemon juice, {amt:garlic} crushed garlic clove(s), {amt:oregano} oregano, {amt:paprika} paprika, {amt:salt} salt and {amt:pepper} pepper.",
+        "Toss {amt:chicken} chicken, {amt:potato} potatoes and {amt:onion} onions (cut into wedges) in the mixture. Spread on a large tray, chicken skin-side up."
+      ],
+      "est": 480,
+      "look": "Everything evenly coated, nothing overcrowded."
+    },
+    {
+      "id": "roast",
+      "title": "Roast",
+      "body": [
+        "Roast until the skin is deep golden and crisp, and the chicken is cooked through."
+      ],
+      "timer": 3000,
+      "range": "45–55 min",
+      "look": "Crisp golden skin; juices run clear and a knife slides into the thickest part easily. The potatoes should be tender.",
+      "alerts": [
+        {
+          "key": "turn",
+          "title": "Turn the potatoes",
+          "text": "Stir the potatoes in the pan juices so they brown, but leave the chicken skin-side up.",
+          "after": 1500
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "title": "Finish",
+      "body": [
+        "Dot {amt:butter} {nm:butter} over the potatoes and spoon the pan juices over everything. Rest for 10 minutes."
+      ],
+      "timer": 600
+    }
+  ],
+  "finish": {
+    "title": "Lemon-herb roast chicken legs are ready",
+    "text": "Serve with a green salad and the pan juices."
+  },
+  "tips": [
+    {
+      "title": "The skin is not crisp",
+      "icon": "flame",
+      "items": [
+        "Dry the chicken very well and don't cover it. Finish under the grill for 3 minutes."
+      ]
+    }
+  ],
+  "image": "roast-chicken.svg",
+  "imageAlt": "Illustration of roasted chicken legs"
+}

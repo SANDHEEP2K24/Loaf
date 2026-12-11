@@ -1,0 +1,318 @@
+{
+  "id": "chicken-shawarma",
+  "num": 49,
+  "rev": 1,
+  "title": "Chicken shawarma",
+  "category": "Sides",
+  "desc": "Grilled, lemon-garlic chicken thighs with warm spices, wrapped in flatbread with a garlicky curd sauce.",
+  "kicker": "Garlic sauce wraps · marinate 2 hours",
+  "added": "2026-12-12",
+  "tags": [
+    "shawarma",
+    "wrap",
+    "middle eastern",
+    "arabic",
+    "snack",
+    "lunch",
+    "high protein",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken thigh, boneless, skinless",
+      "short": "chicken",
+      "note": "whole thighs or large strips",
+      "amount": 500,
+      "unit": "g",
+      "protein": 19,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "curdM",
+      "name": "Thick curd, for the marinade",
+      "short": "curd",
+      "amount": 80,
+      "unit": "g",
+      "protein": 4,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Plain coconut yoghurt",
+            "short": "coconut yoghurt",
+            "note": "unsweetened",
+            "protein": 1,
+            "contains": [
+              "coconut"
+            ],
+            "amount": null
+          },
+          {
+            "name": "Lemon juice mixed with water",
+            "short": "lemon and water",
+            "note": "use half the amount of curd, as a liquid",
+            "amount": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "lemonM",
+      "name": "Lemon juice, for the marinade",
+      "short": "lemon juice",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "crushed",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ]
+    },
+    {
+      "key": "paprika",
+      "name": "Paprika",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "cuminPowder",
+      "name": "Cumin powder",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "coriPowder",
+      "name": "Coriander powder",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "cinnamon",
+      "name": "Cinnamon powder",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "key": "pepper",
+      "name": "Black pepper",
+      "note": "freshly crushed",
+      "amount": 0.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "key": "curdS",
+      "name": "Thick curd, for the garlic sauce",
+      "short": "curd",
+      "amount": 100,
+      "unit": "g",
+      "protein": 4,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Plain coconut yoghurt",
+            "short": "coconut yoghurt",
+            "note": "unsweetened",
+            "protein": 1,
+            "contains": [
+              "coconut"
+            ],
+            "amount": null
+          },
+          {
+            "name": "Lemon juice mixed with water",
+            "short": "lemon and water",
+            "note": "use half the amount of curd, as a liquid",
+            "amount": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "garlicS",
+      "name": "Garlic clove, for the sauce",
+      "short": "garlic",
+      "note": "crushed, for the sauce",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ]
+    },
+    {
+      "key": "lemonS",
+      "name": "Lemon juice, for the sauce",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "pita",
+      "name": "Pita breads or wraps",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true,
+      "protein": 6,
+      "contains": [
+        "gluten"
+      ]
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "thinly sliced",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    },
+    {
+      "key": "tomato",
+      "name": "Tomatoes, medium",
+      "note": "sliced",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cucumber",
+      "name": "Cucumber",
+      "note": "sliced",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    }
+  ],
+  "steps": [
+    {
+      "id": "marinate",
+      "title": "Marinate",
+      "body": [
+        "Mix {amt:curdM} {nm:curdM}, {amt:lemonM} lemon juice, {amt:garlic} garlic clove(s), {amt:paprika} paprika, {amt:cuminPowder} cumin powder, {amt:coriPowder} coriander powder, {amt:turmeric} turmeric, {amt:cinnamon} cinnamon, {amt:pepper} pepper, {amt:salt} salt and {amt:oil} oil.",
+        "Coat {amt:chicken} chicken well. Cover and refrigerate."
+      ],
+      "timer": 7200,
+      "range": "2 hours, or overnight",
+      "look": "Chicken coated in a golden, spiced marinade."
+    },
+    {
+      "id": "sauce",
+      "title": "Make the garlic sauce",
+      "body": [
+        "Stir {amt:curdS} {nm:curdS}, {amt:garlicS} garlic clove(s), {amt:lemonS} lemon juice and a pinch of salt together. Chill."
+      ],
+      "est": 180,
+      "look": "A tangy, garlicky sauce."
+    },
+    {
+      "id": "cook",
+      "title": "Cook the chicken",
+      "body": [
+        "Heat a heavy pan or the oven (230°C). Cook the chicken until charred at the edges and cooked through, turning once. Cut one piece open to check: no pink inside and the juices run clear (74°C in the middle)."
+      ],
+      "timer": 1080,
+      "range": "15–18 min",
+      "look": "Charred edges, juices clear.",
+      "alerts": [
+        {
+          "key": "turn",
+          "title": "Turn the chicken",
+          "text": "Flip once so both sides char.",
+          "after": 540
+        }
+      ]
+    },
+    {
+      "id": "slice",
+      "title": "Rest and slice",
+      "body": [
+        "Rest the chicken for 5 minutes, then slice it thinly across the grain."
+      ],
+      "timer": 300,
+      "look": "Juicy slices."
+    },
+    {
+      "id": "assemble",
+      "title": "Assemble",
+      "body": [
+        "Warm the {amt:pita} pitas. Spread each with garlic sauce, add the chicken, {amt:onion} onion, {amt:tomato} tomato and {amt:cucumber} cucumber, and roll."
+      ],
+      "est": 360
+    }
+  ],
+  "notes": [
+    {
+      "text": "Pan option: sear thinly sliced chicken in a hot pan for 6–8 minutes, turning once."
+    }
+  ],
+  "finish": {
+    "title": "Chicken shawarma is ready",
+    "text": "Serve warm with extra garlic sauce."
+  },
+  "tips": [
+    {
+      "title": "The chicken is dry",
+      "icon": "info",
+      "items": [
+        "Use thigh meat and don't cook past 74°C inside. Slice against the grain."
+      ]
+    }
+  ],
+  "image": "wraps.svg",
+  "imageAlt": "Illustration of chicken rolls"
+}

@@ -1,0 +1,212 @@
+{
+  "id": "clear-chicken-soup",
+  "num": 50,
+  "rev": 1,
+  "title": "Clear chicken soup",
+  "category": "Sides",
+  "desc": "A light, peppery chicken broth with vegetables and shredded meat. Gentle and warming.",
+  "kicker": "Light, home-style broth",
+  "added": "2026-12-12",
+  "tags": [
+    "soup",
+    "chicken soup",
+    "broth",
+    "light",
+    "comfort",
+    "winter",
+    "high protein",
+    "easy",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken, bone-in curry cut",
+      "short": "chicken",
+      "note": "with bones, skinned",
+      "amount": 500,
+      "unit": "g",
+      "protein": 12,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "amount": 1200,
+      "unit": "ml"
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "halved",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    },
+    {
+      "key": "carrot",
+      "name": "Carrot",
+      "note": "cut into chunks",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "celery",
+      "name": "Celery stalk",
+      "note": "cut into chunks",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "celery"
+      ]
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "crushed",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ]
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "note": "sliced",
+      "amount": 15,
+      "unit": "g",
+      "contains": [
+        "root"
+      ]
+    },
+    {
+      "key": "peppercorns",
+      "name": "Black peppercorns",
+      "amount": 8,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "bay",
+      "name": "Bay leaf",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "pepper",
+      "name": "Black pepper",
+      "note": "freshly ground, to finish",
+      "amount": 0.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "to finish",
+      "amount": 10,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "simmer",
+      "title": "Simmer the broth",
+      "body": [
+        "Put {amt:chicken} chicken, {amt:water} water, {amt:onion} onion, {amt:carrot} carrot, {amt:celery} celery, {amt:garlic} garlic clove(s), {amt:ginger} ginger, {amt:peppercorns} peppercorns, {amt:bay} bay leaf and {amt:salt} salt in a pot.",
+        "Bring to a boil, then lower to a gentle simmer. Skim off any foam. Cover with the lid slightly ajar."
+      ],
+      "timer": 2700,
+      "range": "40–45 min",
+      "look": "A clear, golden broth and tender chicken.",
+      "alerts": [
+        {
+          "key": "skim",
+          "title": "Skim the foam",
+          "text": "Take off the foam during the first few minutes so the broth stays clear.",
+          "after": 300
+        }
+      ]
+    },
+    {
+      "id": "strain",
+      "title": "Strain and shred",
+      "body": [
+        "Lift out the chicken. Strain the broth, keeping the carrot if you like it. Discard the bones and shred the meat."
+      ],
+      "est": 480,
+      "look": "Clear broth and neatly shredded chicken."
+    },
+    {
+      "id": "finish",
+      "title": "Finish",
+      "body": [
+        "Return the shredded chicken (and carrot) to the broth. Reheat gently. Finish with {amt:pepper} pepper, {amt:lemon} lemon juice and {amt:coriander} coriander."
+      ],
+      "est": 180
+    }
+  ],
+  "notes": [
+    {
+      "text": "Bone-in chicken is weighed with the bones."
+    }
+  ],
+  "finish": {
+    "title": "Clear chicken soup is ready",
+    "text": "Serve hot. The broth freezes well."
+  },
+  "tips": [
+    {
+      "title": "The broth is cloudy",
+      "icon": "drop",
+      "items": [
+        "It boiled hard. Keep it at a gentle simmer and skim the foam early."
+      ]
+    }
+  ],
+  "image": "soup-clear.svg",
+  "imageAlt": "Illustration of a bowl of chicken soup"
+}

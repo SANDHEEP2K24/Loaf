@@ -1,0 +1,231 @@
+{
+  "id": "chicken-lollipop",
+  "num": 31,
+  "rev": 1,
+  "title": "Chicken lollipop",
+  "category": "Sides",
+  "desc": "Frenched chicken wing drumettes, battered and deep-fried until crisp. Great as party food.",
+  "kicker": "Crispy fried wings · party starter",
+  "added": "2026-12-12",
+  "tags": [
+    "lollipop",
+    "wings",
+    "fried",
+    "crispy",
+    "party",
+    "indo-chinese",
+    "starter",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken wing drumettes",
+      "short": "chicken",
+      "note": "about 12, frenched if you can",
+      "amount": 700,
+      "unit": "g",
+      "protein": 12,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "gg",
+      "name": "Ginger-garlic paste",
+      "amount": 1,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 1.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "kashmiri",
+      "name": "Kashmiri chilli powder",
+      "note": "for colour; it is mild",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "soy",
+      "name": "Soy sauce",
+      "short": "soy sauce",
+      "amount": 1,
+      "unit": "tbsp",
+      "contains": [
+        "soy",
+        "gluten"
+      ],
+      "swap": {
+        "gluten": {
+          "name": "Tamari",
+          "short": "tamari",
+          "contains": [
+            "soy"
+          ],
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "vinegar",
+      "name": "White vinegar",
+      "short": "vinegar",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "egg",
+      "name": "Egg",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "protein": 6.3,
+      "contains": [
+        "egg"
+      ]
+    },
+    {
+      "key": "cornflour",
+      "name": "Cornflour",
+      "amount": 24,
+      "unit": "g",
+      "tbsp": 8
+    },
+    {
+      "key": "maida",
+      "name": "Plain flour (maida)",
+      "short": "plain flour",
+      "amount": 16,
+      "unit": "g",
+      "protein": 10,
+      "contains": [
+        "gluten"
+      ],
+      "swap": {
+        "gluten": {
+          "name": "Rice flour",
+          "short": "rice flour",
+          "protein": 6,
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "frying",
+      "name": "Oil, for deep frying",
+      "short": "oil",
+      "note": "enough for 4 cm depth",
+      "amount": 500,
+      "unit": "ml"
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "note": "to loosen the batter, as needed",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "id": "marinate",
+      "title": "Marinate",
+      "body": [
+        "Mix {amt:chicken} drumettes with {amt:gg} ginger-garlic paste, {amt:chilliPowder} chilli powder, {amt:kashmiri} Kashmiri chilli, {amt:soy} {nm:soy}, {amt:vinegar} vinegar and {amt:salt} salt. Rest."
+      ],
+      "timer": 1800,
+      "range": "30 min to 2 hours",
+      "look": "Evenly coated, red-brown."
+    },
+    {
+      "id": "batter",
+      "title": "Add the batter",
+      "body": [
+        "Add {amt:egg} egg, {amt:cornflour} cornflour and {amt:maida} {nm:maida}. Mix until each piece has a thick coating. Add up to {amt:water} water, a spoonful at a time, only if it is stiff."
+      ],
+      "est": 300,
+      "look": "A thick batter that clings to the chicken."
+    },
+    {
+      "id": "fry",
+      "title": "Fry",
+      "body": [
+        "Heat {amt:frying} {nm:frying} to 170°C. Fry in batches, turning, until golden and cooked through. Cut one piece open to check: no pink inside and the juices run clear (74°C in the middle).",
+        "Drain on paper towels."
+      ],
+      "timer": 840,
+      "range": "12–15 min in batches",
+      "look": "Crisp and golden with the meat cooked to the bone.",
+      "alerts": [
+        {
+          "key": "heat",
+          "title": "Keep the heat steady",
+          "text": "Fry at about 170°C so the outside doesn't brown before the inside is cooked.",
+          "after": 120
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "Air fryer: spray with oil and cook at 190°C for 22–25 minutes, turning halfway."
+    }
+  ],
+  "finish": {
+    "title": "Chicken lollipop is ready",
+    "text": "Serve hot with schezwan sauce or ketchup."
+  },
+  "tips": [
+    {
+      "title": "The batter is soggy",
+      "icon": "drop",
+      "items": [
+        "Fry in small batches at 170°C and drain on a rack, not a plate."
+      ]
+    },
+    {
+      "title": "It is raw at the bone",
+      "icon": "info",
+      "items": [
+        "Lower the heat and fry a little longer. Thick pieces need 12–14 minutes."
+      ]
+    }
+  ],
+  "image": "wings-red.svg",
+  "imageAlt": "Illustration of chicken wings in a red sauce"
+}

@@ -1,0 +1,254 @@
+{
+  "id": "chicken-keema-matar",
+  "num": 17,
+  "rev": 1,
+  "title": "Chicken keema matar",
+  "category": "Mains",
+  "desc": "Quick, spicy minced chicken cooked with peas. Everyday weeknight food that goes with roti, pav or rice.",
+  "kicker": "Minced chicken with peas",
+  "added": "2026-12-12",
+  "tags": [
+    "keema",
+    "mince",
+    "matar",
+    "peas",
+    "quick",
+    "north indian",
+    "high protein",
+    "weeknight",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken mince",
+      "short": "chicken",
+      "note": "fresh chicken mince",
+      "amount": 500,
+      "unit": "g",
+      "protein": 19,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "peas",
+      "name": "Green peas",
+      "short": "peas",
+      "note": "fresh or frozen",
+      "amount": 150,
+      "unit": "g",
+      "protein": 5
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "key": "cumin",
+      "name": "Cumin seeds (jeera)",
+      "short": "cumin seeds",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "bay",
+      "name": "Bay leaf",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "finely chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    },
+    {
+      "key": "gg",
+      "name": "Ginger-garlic paste",
+      "amount": 1.5,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "greenChilli",
+      "name": "Green chillies",
+      "note": "chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "tomato",
+      "name": "Tomatoes, medium",
+      "note": "chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "coriPowder",
+      "name": "Coriander powder",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 1,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "to finish",
+      "amount": 10,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "base",
+      "title": "Start the base",
+      "body": [
+        "Heat {amt:oil} {nm:oil} in a wide pan. Add {amt:cumin} cumin seeds and {amt:bay} bay leaf, then {amt:onion} chopped onions. Cook until golden.",
+        "Add {amt:gg} ginger-garlic paste and {amt:greenChilli} green chillies for a minute."
+      ],
+      "timer": 600,
+      "range": "8–10 min",
+      "look": "Golden onions, raw-garlic smell gone."
+    },
+    {
+      "id": "tomato",
+      "title": "Add the tomatoes and spices",
+      "body": [
+        "Add {amt:tomato} chopped tomatoes, {amt:coriPowder} coriander powder, {amt:chilliPowder} chilli powder, {amt:turmeric} turmeric and {amt:salt} salt. Cook until soft and the oil separates."
+      ],
+      "timer": 480,
+      "range": "6–8 min",
+      "look": "A thick, jammy masala."
+    },
+    {
+      "id": "mince",
+      "title": "Cook the mince",
+      "body": [
+        "Add {amt:chicken} chicken mince. Break up the lumps with a spoon and cook on high until it turns white and any liquid has evaporated."
+      ],
+      "timer": 480,
+      "range": "6–8 min",
+      "look": "Fine, separate crumbles with no pink.",
+      "alerts": [
+        {
+          "key": "break",
+          "title": "Break up the lumps",
+          "text": "Keep pressing the mince with the back of a spoon so it cooks in fine crumbles.",
+          "after": 180
+        }
+      ]
+    },
+    {
+      "id": "peas",
+      "title": "Add the peas",
+      "body": [
+        "Add {amt:peas} peas and {amt:water} water. Cover and cook until the peas are tender and the keema is moist but not wet."
+      ],
+      "timer": 480,
+      "range": "6–8 min",
+      "look": "Tender peas and a moist, thick keema."
+    },
+    {
+      "id": "finish",
+      "title": "Finish",
+      "body": [
+        "Stir in {amt:garam} garam masala and {amt:lemon} lemon juice. Scatter {amt:coriander} coriander."
+      ],
+      "est": 180
+    }
+  ],
+  "finish": {
+    "title": "Chicken keema matar is ready",
+    "text": "Serve with pav, rotis or rice. Also makes a good filling for rolls."
+  },
+  "tips": [
+    {
+      "title": "The keema is dry",
+      "icon": "drop",
+      "items": [
+        "Add a splash of water and cook for 2 more minutes, covered."
+      ]
+    },
+    {
+      "title": "The mince is clumpy",
+      "icon": "check",
+      "items": [
+        "Break it up as soon as it goes into the pan and keep stirring for the first few minutes."
+      ]
+    }
+  ],
+  "image": "curry-red.svg",
+  "imageAlt": "Illustration of a bowl of red chicken curry with naan"
+}

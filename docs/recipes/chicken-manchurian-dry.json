@@ -1,0 +1,265 @@
+{
+  "id": "chicken-manchurian-dry",
+  "num": 32,
+  "rev": 1,
+  "title": "Chicken Manchurian (dry)",
+  "category": "Sides",
+  "desc": "Fried chicken tossed in a hot, tangy soy and garlic sauce with spring onion and capsicum.",
+  "kicker": "Indo-Chinese starter",
+  "added": "2026-12-12",
+  "tags": [
+    "manchurian",
+    "indo-chinese",
+    "starter",
+    "fried",
+    "dry",
+    "party",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken thigh, boneless, skinless",
+      "short": "chicken",
+      "note": "cut into 3 cm pieces",
+      "amount": 400,
+      "unit": "g",
+      "protein": 19,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "egg",
+      "name": "Egg",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "protein": 6.3,
+      "contains": [
+        "egg"
+      ]
+    },
+    {
+      "key": "cornflour",
+      "name": "Cornflour",
+      "amount": 24,
+      "unit": "g",
+      "tbsp": 8
+    },
+    {
+      "key": "maida",
+      "name": "Plain flour (maida)",
+      "short": "plain flour",
+      "amount": 16,
+      "unit": "g",
+      "protein": 10,
+      "contains": [
+        "gluten"
+      ],
+      "swap": {
+        "gluten": {
+          "name": "Rice flour",
+          "short": "rice flour",
+          "protein": 6,
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 0.75,
+      "unit": "tsp"
+    },
+    {
+      "key": "pepper",
+      "name": "Black pepper",
+      "note": "freshly crushed",
+      "amount": 0.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "frying",
+      "name": "Oil, for deep frying",
+      "short": "oil",
+      "note": "enough for 4 cm depth",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "key": "oilS",
+      "name": "Oil, for the sauce",
+      "short": "oil",
+      "amount": 1.5,
+      "unit": "tbsp"
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "finely chopped",
+      "amount": 6,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ]
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "note": "finely chopped",
+      "amount": 10,
+      "unit": "g",
+      "contains": [
+        "root"
+      ]
+    },
+    {
+      "key": "greenChilli",
+      "name": "Green chillies",
+      "note": "chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "springOnion",
+      "name": "Spring onions",
+      "note": "whites and greens chopped separately",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    },
+    {
+      "key": "capsicum",
+      "name": "Capsicum (bell pepper)",
+      "note": "cut into small squares",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "soy",
+      "name": "Soy sauce",
+      "short": "soy sauce",
+      "amount": 2,
+      "unit": "tbsp",
+      "contains": [
+        "soy",
+        "gluten"
+      ],
+      "swap": {
+        "gluten": {
+          "name": "Tamari",
+          "short": "tamari",
+          "contains": [
+            "soy"
+          ],
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "vinegar",
+      "name": "White vinegar",
+      "short": "vinegar",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "ketchup",
+      "name": "Tomato ketchup",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "note": "mixed with 1 tsp cornflour",
+      "amount": 60,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "id": "batter",
+      "title": "Coat the chicken",
+      "body": [
+        "Mix {amt:chicken} chicken with {amt:egg} egg, {amt:cornflour} cornflour, {amt:maida} {nm:maida}, {amt:salt} salt and {amt:pepper} pepper until coated. Rest for 15 minutes."
+      ],
+      "timer": 900,
+      "look": "A thin, even batter on the chicken."
+    },
+    {
+      "id": "fry",
+      "title": "Fry the chicken",
+      "body": [
+        "Heat {amt:frying} {nm:frying} to 175°C. Fry in batches until golden and crisp. Cut one piece open to check: no pink inside and the juices run clear (74°C in the middle).",
+        "Drain on paper towels."
+      ],
+      "timer": 600,
+      "range": "8–10 min in batches",
+      "look": "Golden and crisp."
+    },
+    {
+      "id": "sauce",
+      "title": "Make the sauce",
+      "body": [
+        "Heat {amt:oilS} {nm:oilS} in a wok on high. Fry {amt:garlic} garlic clove(s), {amt:ginger} ginger, {amt:greenChilli} green chillies and the white parts of the {amt:springOnion} spring onions for 30 seconds. Add {amt:capsicum} capsicum and stir-fry for a minute.",
+        "Add {amt:soy} {nm:soy}, {amt:vinegar} vinegar and {amt:ketchup} ketchup, then {amt:water} cornflour water and stir until the sauce thickens."
+      ],
+      "est": 360,
+      "look": "A glossy sauce that coats a spoon."
+    },
+    {
+      "id": "toss",
+      "title": "Toss",
+      "body": [
+        "Add the fried chicken and toss for 30 seconds so every piece is coated. Top with the spring onion greens and serve at once."
+      ],
+      "est": 120,
+      "look": "Chicken coated in a dark glossy sauce."
+    }
+  ],
+  "finish": {
+    "title": "Chicken Manchurian (dry) is ready",
+    "text": "Serve immediately."
+  },
+  "tips": [
+    {
+      "title": "The coating went soft",
+      "icon": "drop",
+      "items": [
+        "Fry until properly crisp and toss in the sauce just before serving."
+      ]
+    }
+  ],
+  "image": "fried-chicken.svg",
+  "imageAlt": "Illustration of crispy fried chicken pieces"
+}

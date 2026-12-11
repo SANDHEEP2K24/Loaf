@@ -300,7 +300,7 @@ nav.tabs .pill{width:52px}
 <script>
 "use strict";
 var IS_APP = !!window.Android;
-var APP_BUILD = "39e33d5d";
+var APP_BUILD = "2c8499ae";
 var SITE = "https://sandheep2k24.github.io/Loaf/";
 var REMOTE = IS_APP ? SITE + "recipes/all.json" : "recipes/all.json";
 
@@ -794,6 +794,7 @@ var CAT_ART = {
   Breakfast:'<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="21" cy="25" r="15" fill="currentColor" opacity=".9"/><path d="M34 21l9.5-6" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><ellipse cx="21" cy="25" rx="9" ry="8" fill="var(--card)"/><circle cx="22" cy="25" r="4.2" fill="#F2B233"/></svg>',
   Drinks:'<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M9 17h25v12a11 11 0 0 1-11 11h-3A11 11 0 0 1 9 29Z" fill="currentColor" opacity=".9"/><path d="M34 20h3a5 5 0 0 1 0 10h-3" stroke="currentColor" stroke-width="3.2"/><path d="M17 5c-2 3 2 5 0 8M24 5c-2 3 2 5 0 8" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" opacity=".6"/></svg>',
   Mains:'<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M6 22h36v4a16 16 0 0 1-16 16h-4A16 16 0 0 1 6 26Z" fill="currentColor" opacity=".9"/><path d="M4 22h40" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><path d="M18 9c-2 3 2 5 0 8M26 9c-2 3 2 5 0 8M34 11c-1.5 2 1.5 3.5 0 6" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" opacity=".6"/></svg>',
+  Sides:'<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M6 42L42 6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><rect x="-6.5" y="-6.5" width="13" height="13" rx="4.5" transform="translate(13 35) rotate(-45)" fill="currentColor" opacity=".9"/><rect x="-6.5" y="-6.5" width="13" height="13" rx="4.5" transform="translate(24 24) rotate(-45)" fill="currentColor" opacity=".55"/><rect x="-6.5" y="-6.5" width="13" height="13" rx="4.5" transform="translate(35 13) rotate(-45)" fill="currentColor" opacity=".9"/></svg>',
   Desserts:'<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M9 24h30l-3 16H12Z" fill="currentColor" opacity=".9"/><circle cx="24" cy="17" r="8" fill="currentColor" opacity=".55"/><circle cx="24" cy="8" r="3" fill="currentColor"/></svg>'
 };
 function catArt(c){ return CAT_ART[c] || CAT_ART.Mains; }

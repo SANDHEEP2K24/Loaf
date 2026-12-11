@@ -35,7 +35,7 @@ GitHub Pages republishes within a minute or two. The web app and the Android app
 
 ### Pictures
 
-Put one picture per recipe in `docs/recipes/images/` and name it after the recipe, for example `masala-chai.jpg`. Run `python3 tools/build.py`; it finds the file and rejects anything over 400 KB. About 1000 px wide at JPEG quality 80 is plenty, and the picture is shown at 16:10, so keep the dish in the middle.
+Several recipes can point `image` at the same file (the chicken recipes share illustrations by dish type). To give a recipe its own picture, put one in `docs/recipes/images/` and name it after the recipe, for example `masala-chai.jpg`. Run `python3 tools/build.py`; it finds the file and rejects anything over 400 KB. About 1000 px wide at JPEG quality 80 is plenty, and the picture is shown at 16:10, so keep the dish in the middle.
 
 The Android app bundles the pictures it was built with and downloads the rest from the website the first time they are shown. If a picture can't be loaded, the recipe shows its usual category icon. To change a picture that is already published, save it under a new name and set `image` to it, because phones keep the old copy.
 

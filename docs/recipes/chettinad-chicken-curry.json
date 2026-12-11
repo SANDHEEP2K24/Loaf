@@ -1,0 +1,276 @@
+{
+  "id": "chettinad-chicken-curry",
+  "num": 9,
+  "rev": 1,
+  "title": "Chettinad chicken curry",
+  "category": "Mains",
+  "desc": "A fiery, aromatic curry from Tamil Nadu: freshly roasted pepper, fennel and coriander with coconut and curry leaves.",
+  "kicker": "Pepper-forward Tamil curry",
+  "added": "2026-12-12",
+  "tags": [
+    "chettinad",
+    "tamil nadu",
+    "south indian",
+    "pepper",
+    "spicy",
+    "coconut",
+    "gravy",
+    "high protein",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken, bone-in curry cut",
+      "short": "chicken",
+      "note": "curry cut, skinned",
+      "amount": 800,
+      "unit": "g",
+      "protein": 12,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "key": "curryLeaves",
+      "name": "Curry leaf sprigs",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "starAnise",
+      "name": "Star anise",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cinnamon",
+      "name": "Cinnamon stick",
+      "note": "about 5 cm",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cloves",
+      "name": "Cloves",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "finely chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    },
+    {
+      "key": "gg",
+      "name": "Ginger-garlic paste",
+      "amount": 1.5,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "tomato",
+      "name": "Tomatoes, medium",
+      "note": "chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "amount": 250,
+      "unit": "ml"
+    },
+    {
+      "key": "corSeeds",
+      "name": "Coriander seeds",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "key": "fennel",
+      "name": "Fennel seeds",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "cumin",
+      "name": "Cumin seeds (jeera)",
+      "short": "cumin seeds",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "peppercorns",
+      "name": "Black peppercorns",
+      "amount": 1.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "dryRed",
+      "name": "Dried red chillies",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "coconut",
+      "name": "Grated coconut",
+      "note": "fresh or frozen",
+      "amount": 40,
+      "unit": "g",
+      "contains": [
+        "coconut"
+      ]
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "to finish",
+      "amount": 10,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "roast",
+      "title": "Roast and grind the masala",
+      "body": [
+        "Dry-roast {amt:corSeeds} coriander seeds, {amt:fennel} fennel seeds, {amt:cumin} cumin seeds, {amt:peppercorns} peppercorns and {amt:dryRed} dried red chillies on low until fragrant.",
+        "Add {amt:coconut} grated coconut for the last minute. Cool, then grind to a coarse paste with a splash of water."
+      ],
+      "est": 600,
+      "look": "A fragrant, coarse brown paste."
+    },
+    {
+      "id": "temper",
+      "title": "Start the curry",
+      "body": [
+        "Heat {amt:oil} {nm:oil} in a heavy pot. Add {amt:starAnise} star anise, {amt:cinnamon} cinnamon, {amt:cloves} cloves and {amt:curryLeaves} curry leaves. Let them sizzle for 20 seconds.",
+        "Add {amt:onion} chopped onions and cook until golden."
+      ],
+      "timer": 600,
+      "range": "8–10 min",
+      "look": "Soft golden onions, aromatic spices."
+    },
+    {
+      "id": "paste",
+      "title": "Add paste and tomato",
+      "body": [
+        "Stir in {amt:gg} ginger-garlic paste for a minute, then {amt:tomato} chopped tomatoes, {amt:turmeric} turmeric and {amt:salt} salt.",
+        "Cook until the tomatoes break down and the oil starts to separate."
+      ],
+      "timer": 480,
+      "range": "6–8 min",
+      "look": "A thick, jammy base."
+    },
+    {
+      "id": "chicken",
+      "title": "Cook the chicken",
+      "body": [
+        "Add {amt:chicken} chicken and cook on high for 3 minutes so it picks up the masala.",
+        "Stir in the ground masala and {amt:water} water. Cover and cook on medium-low until the chicken is tender."
+      ],
+      "timer": 1800,
+      "range": "25–30 min",
+      "look": "Chicken tender and falling off the bone, gravy thick and dark.",
+      "alerts": [
+        {
+          "key": "stir",
+          "title": "Stir and check",
+          "text": "Add a splash of water if the gravy is getting dry.",
+          "after": 900
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "title": "Finish",
+      "body": [
+        "Uncover and simmer for a few minutes to thicken the gravy. Scatter {amt:coriander} coriander and rest for 5 minutes."
+      ],
+      "timer": 300
+    }
+  ],
+  "notes": [
+    {
+      "text": "Peppercorns give most of the heat. Use less for a milder curry."
+    }
+  ],
+  "finish": {
+    "title": "Chettinad chicken curry is ready",
+    "text": "Serve with rice, parotta or dosa."
+  },
+  "tips": [
+    {
+      "title": "Too hot",
+      "icon": "flame",
+      "items": [
+        "Add a spoon of coconut milk or a squeeze of lemon, and serve with rice or curd rice."
+      ]
+    },
+    {
+      "title": "The gravy is thin",
+      "icon": "drop",
+      "items": [
+        "Simmer uncovered for 5 minutes, mashing a piece of tomato into it."
+      ]
+    }
+  ],
+  "image": "curry-red.svg",
+  "imageAlt": "Illustration of a bowl of red chicken curry with naan"
+}

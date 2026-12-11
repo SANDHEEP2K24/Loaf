@@ -1,0 +1,234 @@
+{
+  "id": "baked-chicken-nuggets",
+  "num": 45,
+  "rev": 1,
+  "title": "Baked chicken nuggets",
+  "category": "Sides",
+  "desc": "Homemade chicken nuggets with a crisp, golden crumb coating, baked on a tray. Good for kids and quick to make.",
+  "kicker": "Crunchy, no deep-fry",
+  "added": "2026-12-12",
+  "tags": [
+    "nuggets",
+    "baked",
+    "oven",
+    "kids",
+    "snack",
+    "crispy",
+    "high protein",
+    "lunchbox",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken breast, boneless, skinless",
+      "short": "chicken",
+      "note": "cut into 3–4 cm nugget-size pieces",
+      "amount": 500,
+      "unit": "g",
+      "protein": 22,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "curd",
+      "name": "Thick curd (dahi)",
+      "short": "curd",
+      "note": "whisked, for tenderising",
+      "amount": 60,
+      "unit": "g",
+      "protein": 4,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Plain coconut yoghurt",
+            "short": "coconut yoghurt",
+            "note": "unsweetened",
+            "protein": 1,
+            "contains": [
+              "coconut"
+            ],
+            "amount": null
+          },
+          {
+            "name": "Lemon juice mixed with water",
+            "short": "lemon and water",
+            "note": "use half the amount of curd, as a liquid",
+            "amount": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.25,
+      "unit": "tsp"
+    },
+    {
+      "key": "pepper",
+      "name": "Black pepper",
+      "note": "freshly crushed",
+      "amount": 0.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "garlicPowder",
+      "name": "Garlic powder",
+      "amount": 1,
+      "unit": "tsp",
+      "contains": [
+        "garlic"
+      ]
+    },
+    {
+      "key": "paprika",
+      "name": "Paprika",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "maida",
+      "name": "Plain flour (maida)",
+      "short": "plain flour",
+      "note": "for dusting",
+      "amount": 30,
+      "unit": "g",
+      "protein": 10,
+      "contains": [
+        "gluten"
+      ],
+      "swap": {
+        "gluten": {
+          "name": "Rice flour",
+          "short": "rice flour",
+          "protein": 6,
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "egg",
+      "name": "Egg",
+      "note": "beaten",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "protein": 6.3,
+      "contains": [
+        "egg"
+      ]
+    },
+    {
+      "key": "breadcrumbs",
+      "name": "Breadcrumbs",
+      "amount": 90,
+      "unit": "g",
+      "protein": 13,
+      "contains": [
+        "gluten"
+      ],
+      "swap": {
+        "gluten": {
+          "name": "Crushed cornflakes",
+          "short": "crushed cornflakes",
+          "note": "check the label is gluten-free",
+          "protein": 7,
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "note": "to drizzle",
+      "amount": 3,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": "marinate",
+      "title": "Marinate",
+      "body": [
+        "Toss {amt:chicken} chicken with {amt:curd} {nm:curd}, {amt:salt} salt, {amt:pepper} pepper, {amt:garlicPowder} garlic powder and {amt:paprika} paprika. Rest."
+      ],
+      "timer": 1200,
+      "range": "20 min to 2 hours",
+      "look": "Chicken coated in a thin marinade."
+    },
+    {
+      "id": "coat",
+      "title": "Crumb-coat",
+      "body": [
+        "Heat the oven to 220°C and line a tray with baking paper.",
+        "Dust each piece lightly in {amt:maida} {nm:maida}, dip in {amt:egg} beaten egg and press into {amt:breadcrumbs} {nm:breadcrumbs}. Place on the tray, spaced apart."
+      ],
+      "est": 720,
+      "look": "Each piece fully covered in crumbs."
+    },
+    {
+      "id": "bake",
+      "title": "Bake",
+      "body": [
+        "Drizzle with {amt:oil} {nm:oil}. Bake, turning once, until golden and crisp and cooked through. Cut one piece open to check: no pink inside and the juices run clear (74°C in the middle)."
+      ],
+      "timer": 1080,
+      "range": "15–18 min",
+      "look": "Crisp golden crumb.",
+      "alerts": [
+        {
+          "key": "turn",
+          "title": "Turn the nuggets",
+          "text": "Flip them for even browning.",
+          "after": 540
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "Air fryer: 190°C for 10–12 minutes, turning once."
+    }
+  ],
+  "finish": {
+    "title": "Baked chicken nuggets are ready",
+    "text": "Serve with ketchup or a curd dip. Cooked nuggets freeze well."
+  },
+  "tips": [
+    {
+      "title": "They are pale",
+      "icon": "flame",
+      "items": [
+        "Drizzle with a little more oil and bake the last 3 minutes on the top rack."
+      ]
+    }
+  ],
+  "image": "patties.svg",
+  "imageAlt": "Illustration of golden chicken patties"
+}

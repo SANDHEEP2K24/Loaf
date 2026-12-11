@@ -1,0 +1,251 @@
+{
+  "id": "chicken-tikka",
+  "num": 22,
+  "rev": 1,
+  "title": "Chicken tikka",
+  "category": "Sides",
+  "desc": "Juicy cubes of chicken in a yoghurt and spice marinade, grilled until charred at the edges.",
+  "kicker": "Oven starter · marinate 30 min",
+  "added": "2026-12-12",
+  "tags": [
+    "tikka",
+    "starter",
+    "snack",
+    "oven",
+    "grill",
+    "north indian",
+    "high protein",
+    "party",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken thigh, boneless, skinless",
+      "short": "chicken",
+      "note": "cut into 4 cm pieces",
+      "amount": 500,
+      "unit": "g",
+      "protein": 19,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "curd",
+      "name": "Thick curd (dahi)",
+      "short": "curd",
+      "note": "thick, hung if you can",
+      "amount": 100,
+      "unit": "g",
+      "protein": 4,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Plain coconut yoghurt",
+            "short": "coconut yoghurt",
+            "note": "unsweetened",
+            "protein": 1,
+            "contains": [
+              "coconut"
+            ],
+            "amount": null
+          },
+          {
+            "name": "Lemon juice mixed with water",
+            "short": "lemon and water",
+            "note": "use half the amount of curd, as a liquid",
+            "amount": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "gg",
+      "name": "Ginger-garlic paste",
+      "amount": 1,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "kashmiri",
+      "name": "Kashmiri chilli powder",
+      "note": "for colour; it is mild",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 0.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "cuminPowder",
+      "name": "Cumin powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "amount": 1.5,
+      "unit": "tbsp"
+    },
+    {
+      "key": "kasuri",
+      "name": "Kasuri methi (dried fenugreek)",
+      "short": "kasuri methi",
+      "note": "crushed between your palms",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "cut into chunks, to thread between the chicken",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    },
+    {
+      "key": "capsicum",
+      "name": "Capsicum (bell pepper)",
+      "note": "cut into chunks",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "chaat",
+      "name": "Chaat masala",
+      "note": "to finish",
+      "amount": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": "marinate",
+      "title": "Marinate",
+      "body": [
+        "Mix {amt:curd} {nm:curd}, {amt:gg} ginger-garlic paste, {amt:kashmiri} Kashmiri chilli, {amt:chilliPowder} chilli powder, {amt:garam} garam masala, {amt:cuminPowder} cumin powder, {amt:lemon} lemon juice, {amt:salt} salt, {amt:oil} oil and {amt:kasuri} kasuri methi.",
+        "Coat {amt:chicken} chicken well. Cover and refrigerate."
+      ],
+      "timer": 1800,
+      "range": "30 min, or up to 12 hours",
+      "look": "A thick marinade clinging to every piece."
+    },
+    {
+      "id": "skewer",
+      "title": "Heat the oven and skewer",
+      "body": [
+        "Heat the oven to 230°C with the top grill on. Thread the chicken, {amt:onion} onion and {amt:capsicum} capsicum onto skewers (soak wooden ones in water for 20 minutes first)."
+      ],
+      "est": 600,
+      "look": "Pieces not touching, so they char instead of steam."
+    },
+    {
+      "id": "grill",
+      "title": "Grill",
+      "body": [
+        "Lay the skewers across a tray lined with foil, on the upper rack. Grill, turning once, until charred at the edges and cooked through. Cut one piece open to check: no pink inside and the juices run clear (74°C in the middle)."
+      ],
+      "timer": 960,
+      "range": "14–18 min",
+      "look": "Charred edges, juices clear.",
+      "alerts": [
+        {
+          "key": "turn",
+          "title": "Turn the skewers",
+          "text": "Flip them so both sides char evenly.",
+          "after": 480
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "title": "Finish",
+      "body": [
+        "Rest for 3 minutes, then sprinkle with {amt:chaat} chaat masala and a squeeze of lemon."
+      ],
+      "timer": 180
+    }
+  ],
+  "notes": [
+    {
+      "text": "Pan option: cook in a hot, lightly oiled pan for 4–5 minutes a side. Air fryer: 200°C for 12–14 minutes."
+    }
+  ],
+  "finish": {
+    "title": "Chicken tikka is ready",
+    "text": "Serve with mint chutney and onion rings."
+  },
+  "tips": [
+    {
+      "title": "The chicken is dry",
+      "icon": "info",
+      "items": [
+        "Don't grill past 74°C inside, and use thigh meat or cook breast a few minutes less."
+      ]
+    },
+    {
+      "title": "No char",
+      "icon": "flame",
+      "items": [
+        "Move the rack closer to the grill and use the highest setting."
+      ]
+    }
+  ],
+  "image": "skewers.svg",
+  "imageAlt": "Illustration of grilled chicken skewers"
+}

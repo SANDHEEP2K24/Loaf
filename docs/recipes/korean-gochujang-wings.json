@@ -1,0 +1,254 @@
+{
+  "id": "korean-gochujang-wings",
+  "num": 54,
+  "rev": 1,
+  "title": "Korean gochujang wings",
+  "category": "Sides",
+  "desc": "Crisp baked wings in a sticky sauce of gochujang, soy, honey and garlic, finished with sesame.",
+  "kicker": "Sweet, hot and sticky",
+  "added": "2026-12-12",
+  "tags": [
+    "korean",
+    "gochujang",
+    "wings",
+    "baked",
+    "oven",
+    "sticky",
+    "spicy",
+    "party",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken wings",
+      "short": "chicken",
+      "note": "wings split at the joint, tips removed",
+      "amount": 800,
+      "unit": "g",
+      "protein": 10,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "bakingPowder",
+      "name": "Baking powder",
+      "note": "not baking soda",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "gochujang",
+      "name": "Gochujang (Korean chilli paste)",
+      "short": "gochujang",
+      "note": "from large supermarkets or online; check the label",
+      "amount": 3,
+      "unit": "tbsp",
+      "contains": [
+        "soy",
+        "gluten"
+      ],
+      "spice": true
+    },
+    {
+      "key": "soy",
+      "name": "Soy sauce",
+      "short": "soy sauce",
+      "amount": 1,
+      "unit": "tbsp",
+      "contains": [
+        "soy",
+        "gluten"
+      ],
+      "swap": {
+        "gluten": {
+          "name": "Tamari",
+          "short": "tamari",
+          "contains": [
+            "soy"
+          ],
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "honey",
+      "name": "Honey",
+      "short": "honey",
+      "amount": 2,
+      "unit": "tbsp",
+      "contains": [
+        "honey"
+      ],
+      "swap": {
+        "honey": {
+          "name": "Jaggery or sugar",
+          "short": "jaggery",
+          "note": "grated or powdered",
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "vinegar",
+      "name": "White vinegar",
+      "short": "vinegar",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "minced",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ]
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "note": "grated",
+      "amount": 10,
+      "unit": "g",
+      "contains": [
+        "root"
+      ]
+    },
+    {
+      "key": "sesameOil",
+      "name": "Sesame oil",
+      "short": "sesame oil",
+      "amount": 1,
+      "unit": "tsp",
+      "contains": [
+        "sesame"
+      ]
+    },
+    {
+      "key": "sesame",
+      "name": "Sesame seeds",
+      "short": "sesame seeds",
+      "note": "toasted, to finish",
+      "amount": 1,
+      "unit": "tsp",
+      "contains": [
+        "sesame"
+      ]
+    },
+    {
+      "key": "springOnion",
+      "name": "Spring onion greens",
+      "note": "sliced",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "season",
+      "title": "Dry and season",
+      "body": [
+        "Heat the oven to 220°C and set a rack on a foil-lined tray. Pat {amt:chicken} wings dry and toss with {amt:bakingPowder} baking powder and {amt:salt} salt."
+      ],
+      "est": 480,
+      "look": "Dry wings with a fine dusting."
+    },
+    {
+      "id": "bake",
+      "title": "Bake",
+      "body": [
+        "Bake the wings on the rack, turning once, until crisp and golden. Cut one piece open to check: no pink inside and the juices run clear (74°C in the middle)."
+      ],
+      "timer": 2700,
+      "range": "40–45 min",
+      "look": "Blistered, crisp skin.",
+      "alerts": [
+        {
+          "key": "turn",
+          "title": "Turn the wings",
+          "text": "Flip so both sides crisp.",
+          "after": 1320
+        }
+      ]
+    },
+    {
+      "id": "sauce",
+      "title": "Make the sauce",
+      "body": [
+        "Simmer {amt:gochujang} gochujang, {amt:soy} {nm:soy}, {amt:honey} {nm:honey}, {amt:vinegar} vinegar, {amt:garlic} garlic clove(s), {amt:ginger} ginger and {amt:sesameOil} sesame oil in a small pan on low for 3–4 minutes until glossy."
+      ],
+      "timer": 240,
+      "look": "A thick, glossy red sauce.",
+      "alerts": [
+        {
+          "key": "watch",
+          "title": "Watch the sauce",
+          "text": "The sugars catch easily. Stir and keep the heat low.",
+          "after": 120
+        }
+      ]
+    },
+    {
+      "id": "toss",
+      "title": "Toss",
+      "body": [
+        "Toss the hot wings in the sauce. Top with {amt:sesame} sesame seeds and {amt:springOnion} spring onion."
+      ],
+      "est": 180
+    }
+  ],
+  "notes": [
+    {
+      "text": "Air fryer: 200°C for 22–25 minutes, then toss in the sauce."
+    }
+  ],
+  "finish": {
+    "title": "Korean gochujang wings are ready",
+    "text": "Serve immediately with napkins."
+  },
+  "tips": [
+    {
+      "title": "The sauce is too thick",
+      "icon": "drop",
+      "items": [
+        "Whisk in a spoonful of hot water."
+      ]
+    }
+  ],
+  "image": "wings-glazed.svg",
+  "imageAlt": "Illustration of glazed chicken wings"
+}

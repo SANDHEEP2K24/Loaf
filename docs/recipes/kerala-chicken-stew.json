@@ -1,0 +1,243 @@
+{
+  "id": "kerala-chicken-stew",
+  "num": 16,
+  "rev": 1,
+  "title": "Kerala chicken stew",
+  "category": "Mains",
+  "desc": "A gentle, fragrant stew of chicken and vegetables in coconut milk, with whole spices and pepper. Mild and comforting.",
+  "kicker": "Mild coconut-milk stew",
+  "added": "2026-12-12",
+  "tags": [
+    "stew",
+    "kerala",
+    "coconut milk",
+    "mild",
+    "south indian",
+    "appam",
+    "high protein",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken, bone-in curry cut",
+      "short": "chicken",
+      "note": "curry cut, skinned",
+      "amount": 800,
+      "unit": "g",
+      "protein": 12,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "potato",
+      "name": "Potatoes, medium",
+      "note": "peeled and cut into chunks",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "root"
+      ]
+    },
+    {
+      "key": "carrot",
+      "name": "Carrot",
+      "note": "cut into chunks",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "note": "coconut oil is traditional",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "key": "cardamom",
+      "name": "Green cardamom pods",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cloves",
+      "name": "Cloves",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cinnamon",
+      "name": "Cinnamon stick",
+      "note": "about 5 cm",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "sliced",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "note": "julienned",
+      "amount": 20,
+      "unit": "g",
+      "contains": [
+        "root"
+      ]
+    },
+    {
+      "key": "greenChilli",
+      "name": "Green chillies",
+      "note": "slit",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "curryLeaves",
+      "name": "Curry leaf sprigs",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "pepper",
+      "name": "Black pepper",
+      "note": "freshly crushed",
+      "amount": 1,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "key": "coconutMilk",
+      "name": "Coconut milk",
+      "short": "coconut milk",
+      "note": "one can, stirred well",
+      "amount": 400,
+      "unit": "ml",
+      "protein": 2,
+      "contains": [
+        "coconut"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "spices",
+      "title": "Start the stew",
+      "body": [
+        "Heat {amt:oil} {nm:oil} in a heavy pot on low. Add {amt:cardamom} cardamom, {amt:cloves} cloves, {amt:cinnamon} cinnamon and {amt:curryLeaves} curry leaves. Let them sizzle for 20 seconds.",
+        "Add {amt:onion} sliced onions, {amt:ginger} ginger and {amt:greenChilli} green chillies. Cook gently until the onions are soft but not coloured."
+      ],
+      "timer": 480,
+      "range": "6–8 min",
+      "look": "Soft, translucent onions with no browning."
+    },
+    {
+      "id": "chicken",
+      "title": "Add the chicken and vegetables",
+      "body": [
+        "Add {amt:chicken} chicken, {amt:potato} potatoes, {amt:carrot} carrot, {amt:pepper} black pepper and {amt:salt} salt. Pour in {amt:water} water."
+      ],
+      "est": 240
+    },
+    {
+      "id": "simmer",
+      "title": "Simmer",
+      "body": [
+        "Cover and simmer on low until the chicken and vegetables are tender."
+      ],
+      "timer": 1500,
+      "range": "20–25 min",
+      "look": "A fork slides easily into the potato and the chicken is tender.",
+      "alerts": [
+        {
+          "key": "stir",
+          "title": "Check the pot",
+          "text": "Stir gently and add a splash of water if it gets low.",
+          "after": 720
+        }
+      ]
+    },
+    {
+      "id": "coconut",
+      "title": "Add the coconut milk",
+      "body": [
+        "Pour in {amt:coconutMilk} coconut milk. Heat gently for 5–6 minutes. Don't let it boil hard or it can split."
+      ],
+      "timer": 360,
+      "range": "5–6 min",
+      "look": "A pale, creamy stew."
+    },
+    {
+      "id": "rest",
+      "title": "Rest",
+      "body": [
+        "Let the stew sit for 5 minutes. Taste and adjust the salt and pepper."
+      ],
+      "est": 300
+    }
+  ],
+  "finish": {
+    "title": "Kerala chicken stew is ready",
+    "text": "Serve with appam, idiyappam or bread."
+  },
+  "tips": [
+    {
+      "title": "The coconut milk split",
+      "icon": "drop",
+      "items": [
+        "Add it at the end and keep the heat low. Stir gently."
+      ]
+    }
+  ],
+  "image": "curry-cream.svg",
+  "imageAlt": "Illustration of a bowl of creamy chicken curry with naan"
+}

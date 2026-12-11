@@ -1,0 +1,235 @@
+{
+  "id": "dhaba-chicken-curry",
+  "num": 12,
+  "rev": 1,
+  "title": "Dhaba-style chicken curry",
+  "category": "Mains",
+  "desc": "A hearty North Indian curry with plenty of onion, tomato and ghee. The kind that comes in a steel bowl with a stack of rotis.",
+  "kicker": "Everyday Punjabi roadside curry",
+  "added": "2026-12-12",
+  "tags": [
+    "dhaba",
+    "punjabi",
+    "north indian",
+    "gravy",
+    "everyday",
+    "high protein",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken, bone-in curry cut",
+      "short": "chicken",
+      "note": "curry cut, skinned",
+      "amount": 800,
+      "unit": "g",
+      "protein": 12,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "amount": 4,
+      "unit": "tbsp"
+    },
+    {
+      "key": "cumin",
+      "name": "Cumin seeds (jeera)",
+      "short": "cumin seeds",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "bay",
+      "name": "Bay leaves",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cardamom",
+      "name": "Green cardamom pods",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "finely chopped",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    },
+    {
+      "key": "gg",
+      "name": "Ginger-garlic paste",
+      "amount": 2,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "tomato",
+      "name": "Tomatoes, medium",
+      "note": "pureed",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 1.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "coriPowder",
+      "name": "Coriander powder",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "kasuri",
+      "name": "Kasuri methi (dried fenugreek)",
+      "short": "kasuri methi",
+      "note": "crushed between your palms",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "to finish",
+      "amount": 10,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "temper",
+      "title": "Start the pot",
+      "body": [
+        "Heat {amt:oil} {nm:oil} in a heavy pot. Add {amt:cumin} cumin seeds, {amt:bay} bay leaves and {amt:cardamom} cardamom.",
+        "Add {amt:onion} chopped onions and cook until deep golden brown."
+      ],
+      "timer": 900,
+      "range": "12–15 min",
+      "look": "Rich golden-brown onions."
+    },
+    {
+      "id": "paste",
+      "title": "Add ginger-garlic and tomato",
+      "body": [
+        "Add {amt:gg} ginger-garlic paste and cook for a minute. Add the {amt:tomato} tomatoes, pureed.",
+        "Add {amt:chilliPowder} chilli powder, {amt:coriPowder} coriander powder, {amt:turmeric} turmeric and {amt:salt} salt. Cook until the oil leaves the sides."
+      ],
+      "timer": 600,
+      "range": "8–10 min",
+      "look": "A thick masala with a shine of oil."
+    },
+    {
+      "id": "chicken",
+      "title": "Cook the chicken",
+      "body": [
+        "Add {amt:chicken} chicken and stir on high for 5 minutes to coat it. Pour in {amt:water} water."
+      ],
+      "timer": 300,
+      "look": "Chicken coated in masala."
+    },
+    {
+      "id": "simmer",
+      "title": "Simmer",
+      "body": [
+        "Cover and cook on medium-low until the chicken is tender and the gravy is thick."
+      ],
+      "timer": 1500,
+      "range": "20–25 min",
+      "look": "Tender chicken, thick red-brown gravy.",
+      "alerts": [
+        {
+          "key": "check",
+          "title": "Check the gravy",
+          "text": "Add a splash of water if it is drying out.",
+          "after": 720
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "title": "Finish",
+      "body": [
+        "Stir in {amt:garam} garam masala and crush {amt:kasuri} kasuri methi over the top. Scatter {amt:coriander} coriander and rest for 5 minutes."
+      ],
+      "est": 360
+    }
+  ],
+  "finish": {
+    "title": "Dhaba-style chicken curry is ready",
+    "text": "Serve with tandoori roti, jeera rice or onion rings."
+  },
+  "tips": [
+    {
+      "title": "The gravy is too thin",
+      "icon": "drop",
+      "items": [
+        "Simmer without the lid for 5–10 minutes."
+      ]
+    }
+  ],
+  "image": "curry-red.svg",
+  "imageAlt": "Illustration of a bowl of red chicken curry with naan"
+}

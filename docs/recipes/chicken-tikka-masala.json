@@ -1,0 +1,346 @@
+{
+  "id": "chicken-tikka-masala",
+  "num": 7,
+  "rev": 1,
+  "title": "Chicken tikka masala",
+  "category": "Mains",
+  "desc": "Smoky grilled chicken tikka in a spiced onion and tomato gravy. Bolder and tangier than butter chicken.",
+  "kicker": "Grilled chicken in spiced gravy · marinate ahead",
+  "added": "2026-12-12",
+  "tags": [
+    "tikka masala",
+    "gravy",
+    "restaurant style",
+    "grilled",
+    "north indian",
+    "high protein",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken thigh, boneless, skinless",
+      "short": "chicken",
+      "note": "cut into 4 cm pieces",
+      "amount": 600,
+      "unit": "g",
+      "protein": 19,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "curd",
+      "name": "Thick curd (dahi)",
+      "short": "curd",
+      "amount": 100,
+      "unit": "g",
+      "protein": 4,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Plain coconut yoghurt",
+            "short": "coconut yoghurt",
+            "note": "unsweetened",
+            "protein": 1,
+            "contains": [
+              "coconut"
+            ],
+            "amount": null
+          },
+          {
+            "name": "Lemon juice mixed with water",
+            "short": "lemon and water",
+            "note": "use half the amount of curd, as a liquid",
+            "amount": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "ggM",
+      "name": "Ginger-garlic paste, for the marinade",
+      "short": "ginger-garlic paste",
+      "amount": 1,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "kashM",
+      "name": "Kashmiri chilli powder",
+      "note": "for colour; it is mild",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "chilliM",
+      "name": "Red chilli powder",
+      "note": "for the marinade",
+      "amount": 1,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "garamM",
+      "name": "Garam masala",
+      "note": "for the marinade",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "saltM",
+      "name": "Salt, for the marinade",
+      "short": "salt",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "oilM",
+      "name": "Oil, for the chicken",
+      "short": "oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "oilG",
+      "name": "Oil, for the gravy",
+      "short": "oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "finely chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    },
+    {
+      "key": "ggG",
+      "name": "Ginger-garlic paste, for the gravy",
+      "short": "ginger-garlic paste",
+      "amount": 1,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "tomato",
+      "name": "Tomatoes, medium",
+      "note": "pureed",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "coriPowder",
+      "name": "Coriander powder",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "cuminPowder",
+      "name": "Cumin powder",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "garamG",
+      "name": "Garam masala",
+      "note": "for the gravy",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "saltG",
+      "name": "Salt, for the gravy",
+      "short": "salt",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "cream",
+      "name": "Fresh cream",
+      "short": "cream",
+      "amount": 60,
+      "unit": "ml",
+      "protein": 2,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Coconut cream",
+            "short": "coconut cream",
+            "protein": 1.5,
+            "contains": [
+              "coconut"
+            ],
+            "amount": null
+          },
+          {
+            "name": "Cashew paste",
+            "short": "cashew paste",
+            "note": "soaked cashews, blended smooth",
+            "protein": 18,
+            "contains": [
+              "nuts"
+            ],
+            "amount": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "kasuri",
+      "name": "Kasuri methi (dried fenugreek)",
+      "short": "kasuri methi",
+      "note": "crushed between your palms",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "to finish",
+      "amount": 10,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "marinate",
+      "title": "Marinate the chicken",
+      "body": [
+        "Mix {amt:curd} {nm:curd}, {amt:ggM} ginger-garlic paste, {amt:kashM} Kashmiri chilli, {amt:chilliM} chilli powder, {amt:garamM} garam masala, {amt:lemon} lemon juice, {amt:saltM} salt and {amt:oilM} oil.",
+        "Coat {amt:chicken} chicken well. Cover and rest."
+      ],
+      "timer": 1800,
+      "range": "30 min, or up to 12 hours in the fridge",
+      "look": "A thick marinade clinging to every piece."
+    },
+    {
+      "id": "grill",
+      "title": "Grill the chicken",
+      "body": [
+        "Heat the oven grill to its highest, or a heavy pan on high. Thread the chicken onto skewers or lay it on a rack.",
+        "Cook, turning once, until charred at the edges and cooked through. Set aside."
+      ],
+      "timer": 900,
+      "range": "12–15 min",
+      "look": "Blackened edges and juices that run clear.",
+      "alerts": [
+        {
+          "key": "flip",
+          "title": "Turn the chicken",
+          "text": "Flip every piece so both sides char evenly.",
+          "after": 420
+        }
+      ]
+    },
+    {
+      "id": "onions",
+      "title": "Brown the onions",
+      "body": [
+        "Heat {amt:oilG} {nm:oilG} in a wide pan on medium. Cook {amt:onion} chopped onions until deep golden.",
+        "Add {amt:ggG} ginger-garlic paste and stir for a minute."
+      ],
+      "timer": 720,
+      "range": "10–12 min",
+      "look": "Onions a rich golden brown, not burnt."
+    },
+    {
+      "id": "masala",
+      "title": "Cook the masala",
+      "body": [
+        "Add the {amt:tomato} tomatoes, pureed, with {amt:coriPowder} coriander powder, {amt:cuminPowder} cumin powder, {amt:garamG} garam masala and {amt:saltG} salt.",
+        "Cook on medium, stirring often, until the oil separates from the sides."
+      ],
+      "timer": 720,
+      "range": "10–12 min",
+      "look": "Thick paste with oil shining at the edges."
+    },
+    {
+      "id": "simmer",
+      "title": "Simmer with the chicken",
+      "body": [
+        "Add a splash of water to loosen the gravy, then add the grilled chicken. Simmer gently so the chicken soaks up the flavour."
+      ],
+      "timer": 480,
+      "range": "6–8 min",
+      "look": "Gravy the thickness of single cream, chicken tender."
+    },
+    {
+      "id": "finish",
+      "title": "Finish",
+      "body": [
+        "Stir in {amt:cream} {nm:cream} and crush {amt:kasuri} kasuri methi over the pan. Warm through for 2 minutes.",
+        "Scatter {amt:coriander} coriander leaves on top."
+      ],
+      "est": 240,
+      "look": "Glossy orange gravy."
+    }
+  ],
+  "finish": {
+    "title": "Chicken tikka masala is ready",
+    "text": "Serve with naan, laccha paratha or basmati rice."
+  },
+  "tips": [
+    {
+      "title": "The gravy is too thin",
+      "icon": "drop",
+      "items": [
+        "Simmer without the lid for 5 more minutes before adding the cream."
+      ]
+    },
+    {
+      "title": "It tastes flat",
+      "icon": "check",
+      "items": [
+        "A squeeze of lemon and a pinch more salt at the end lifts it."
+      ]
+    }
+  ],
+  "image": "curry-red.svg",
+  "imageAlt": "Illustration of a bowl of red chicken curry with naan"
+}

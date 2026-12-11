@@ -1,0 +1,272 @@
+{
+  "id": "chicken-65",
+  "num": 21,
+  "rev": 1,
+  "title": "Chicken 65",
+  "category": "Sides",
+  "desc": "Crisp, red-spiced fried chicken tossed with curry leaves, green chillies and garlic. A South Indian bar-snack classic.",
+  "kicker": "Spicy fried starter · marinate 30 min",
+  "added": "2026-12-12",
+  "tags": [
+    "chicken 65",
+    "starter",
+    "snack",
+    "fried",
+    "crispy",
+    "south indian",
+    "spicy",
+    "party",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken thigh, boneless, skinless",
+      "short": "chicken",
+      "note": "cut into 3 cm pieces",
+      "amount": 500,
+      "unit": "g",
+      "protein": 19,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "gg",
+      "name": "Ginger-garlic paste",
+      "amount": 1,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 1.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "kashmiri",
+      "name": "Kashmiri chilli powder",
+      "note": "for colour; it is mild",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.25,
+      "unit": "tsp"
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "curd",
+      "name": "Thick curd (dahi)",
+      "short": "curd",
+      "amount": 50,
+      "unit": "g",
+      "protein": 4,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Plain coconut yoghurt",
+            "short": "coconut yoghurt",
+            "note": "unsweetened",
+            "protein": 1,
+            "contains": [
+              "coconut"
+            ],
+            "amount": null
+          },
+          {
+            "name": "Lemon juice mixed with water",
+            "short": "lemon and water",
+            "note": "use half the amount of curd, as a liquid",
+            "amount": null
+          }
+        ]
+      }
+    },
+    {
+      "key": "egg",
+      "name": "Egg",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "protein": 6.3,
+      "contains": [
+        "egg"
+      ]
+    },
+    {
+      "key": "cornflour",
+      "name": "Cornflour",
+      "amount": 16,
+      "unit": "g",
+      "tbsp": 8
+    },
+    {
+      "key": "ricePowder",
+      "name": "Rice flour",
+      "note": "for crunch",
+      "amount": 16,
+      "unit": "g",
+      "protein": 6
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "frying",
+      "name": "Oil, for deep frying",
+      "short": "oil",
+      "note": "enough for 4 cm depth",
+      "amount": 500,
+      "unit": "ml"
+    },
+    {
+      "key": "curryLeaves",
+      "name": "Curry leaf sprigs",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "greenChilli",
+      "name": "Green chillies",
+      "note": "slit",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "finely chopped",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "marinate",
+      "title": "Marinate",
+      "body": [
+        "Mix {amt:chicken} chicken with {amt:gg} ginger-garlic paste, {amt:chilliPowder} chilli powder, {amt:kashmiri} Kashmiri chilli, {amt:turmeric} turmeric, {amt:salt} salt, {amt:lemon} lemon juice, {amt:curd} {nm:curd}, {amt:garam} garam masala and {amt:egg} egg.",
+        "Add {amt:cornflour} cornflour and {amt:ricePowder} rice flour and mix to a thick coating. Rest."
+      ],
+      "timer": 1800,
+      "range": "30 min to 2 hours",
+      "look": "A thick, red coating on each piece."
+    },
+    {
+      "id": "heat",
+      "title": "Heat the oil",
+      "body": [
+        "Heat {amt:frying} {nm:frying} in a deep pan to about 175°C. A drop of batter should rise and sizzle right away."
+      ],
+      "est": 480,
+      "look": "Steady sizzle, no smoking."
+    },
+    {
+      "id": "fry",
+      "title": "Fry the chicken",
+      "body": [
+        "Fry in batches without crowding, turning, until deep golden and cooked through. Drain on paper towels. Cut one piece open to check: no pink inside and the juices run clear (74°C in the middle)."
+      ],
+      "timer": 600,
+      "range": "8–10 min in batches",
+      "look": "Crisp and deep red-gold.",
+      "alerts": [
+        {
+          "key": "batch",
+          "title": "Fry in batches",
+          "text": "Don't crowd the pan, or the oil cools and the chicken turns soggy.",
+          "after": 180
+        }
+      ]
+    },
+    {
+      "id": "temper",
+      "title": "Toss with the aromatics",
+      "body": [
+        "Keep about 1 tablespoon of the hot oil. Fry {amt:curryLeaves} curry leaves, {amt:greenChilli} green chillies and {amt:garlic} garlic clove(s) for 30 seconds, then toss in the fried chicken."
+      ],
+      "est": 180,
+      "look": "Fragrant, crisp curry leaves coating the chicken."
+    }
+  ],
+  "notes": [
+    {
+      "text": "Air fryer: spray with oil and cook at 200°C for 12–14 minutes, shaking halfway."
+    }
+  ],
+  "finish": {
+    "title": "Chicken 65 is ready",
+    "text": "Serve hot with lemon wedges and sliced onion. Best eaten the same day."
+  },
+  "tips": [
+    {
+      "title": "The coating is soggy",
+      "icon": "drop",
+      "items": [
+        "Fry at 175°C in small batches. A second quick fry for 1 minute re-crisps it."
+      ]
+    },
+    {
+      "title": "The chicken is dry",
+      "icon": "info",
+      "items": [
+        "Use thigh meat and don't fry past golden."
+      ]
+    }
+  ],
+  "image": "fried-chicken.svg",
+  "imageAlt": "Illustration of crispy fried chicken pieces"
+}

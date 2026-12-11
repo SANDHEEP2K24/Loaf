@@ -1,0 +1,204 @@
+{
+  "id": "chicken-karaage",
+  "num": 55,
+  "rev": 1,
+  "title": "Chicken karaage",
+  "category": "Sides",
+  "desc": "Juicy chicken thigh marinated in soy, ginger and garlic, coated in starch and double-fried until shatteringly crisp.",
+  "kicker": "Japanese fried chicken",
+  "added": "2026-12-12",
+  "tags": [
+    "karaage",
+    "japanese",
+    "fried",
+    "crispy",
+    "izakaya",
+    "party",
+    "high protein",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken thigh, boneless, skinless",
+      "short": "chicken",
+      "note": "cut into 4 cm pieces, skin on if you like",
+      "amount": 500,
+      "unit": "g",
+      "protein": 19,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "soy",
+      "name": "Soy sauce",
+      "short": "soy sauce",
+      "amount": 2,
+      "unit": "tbsp",
+      "contains": [
+        "soy",
+        "gluten"
+      ],
+      "swap": {
+        "gluten": {
+          "name": "Tamari",
+          "short": "tamari",
+          "contains": [
+            "soy"
+          ],
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "note": "grated",
+      "amount": 15,
+      "unit": "g",
+      "contains": [
+        "root"
+      ]
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "grated",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ]
+    },
+    {
+      "key": "sugar",
+      "name": "Sugar",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "pepper",
+      "name": "Black pepper",
+      "note": "freshly crushed",
+      "amount": 0.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "cornflour",
+      "name": "Cornflour",
+      "note": "or potato starch",
+      "amount": 60,
+      "unit": "g",
+      "tbsp": 8
+    },
+    {
+      "key": "frying",
+      "name": "Oil, for deep frying",
+      "short": "oil",
+      "note": "enough for 5 cm depth",
+      "amount": 600,
+      "unit": "ml"
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon",
+      "note": "cut into wedges, to serve",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    }
+  ],
+  "steps": [
+    {
+      "id": "marinate",
+      "title": "Marinate",
+      "body": [
+        "Mix {amt:soy} {nm:soy}, {amt:ginger} ginger, {amt:garlic} garlic clove(s), {amt:sugar} sugar and {amt:pepper} pepper. Add {amt:chicken} chicken and rub in. Rest."
+      ],
+      "timer": 1800,
+      "range": "30 min to 2 hours",
+      "look": "Chicken tinted brown with the marinade."
+    },
+    {
+      "id": "coat",
+      "title": "Coat",
+      "body": [
+        "Drain the chicken lightly. Toss in {amt:cornflour} cornflour right before frying, pressing it on so each piece is coated."
+      ],
+      "est": 300,
+      "look": "A thin, dry-looking white coating."
+    },
+    {
+      "id": "fry1",
+      "title": "First fry",
+      "body": [
+        "Heat {amt:frying} {nm:frying} to 170°C. Fry in batches for about 4 minutes until light golden. Lift out onto a rack and rest."
+      ],
+      "timer": 240,
+      "look": "Pale gold, not yet crisp."
+    },
+    {
+      "id": "rest",
+      "title": "Rest",
+      "body": [
+        "Let the chicken rest for 3–5 minutes. The heat finishes cooking it through."
+      ],
+      "timer": 240
+    },
+    {
+      "id": "fry2",
+      "title": "Second fry",
+      "body": [
+        "Raise the oil to 190°C. Fry the chicken again for 1–2 minutes until deep golden and crisp. Cut one piece open to check: no pink inside and the juices run clear (74°C in the middle).",
+        "Drain on a rack and serve with {amt:lemon} lemon, cut into wedges."
+      ],
+      "timer": 120,
+      "look": "Deep golden and crunchy."
+    }
+  ],
+  "finish": {
+    "title": "Chicken karaage is ready",
+    "text": "Eat within 20 minutes of frying, with lemon."
+  },
+  "tips": [
+    {
+      "title": "It is not crispy",
+      "icon": "flame",
+      "items": [
+        "Double-fry: the second, hotter fry drives out moisture. Don't skip it."
+      ]
+    },
+    {
+      "title": "It is raw inside",
+      "icon": "info",
+      "items": [
+        "Cut the pieces smaller and let the first fry run a full 4 minutes."
+      ]
+    }
+  ],
+  "image": "fried-chicken.svg",
+  "imageAlt": "Illustration of crispy fried chicken pieces"
+}

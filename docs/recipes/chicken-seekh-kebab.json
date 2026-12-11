@@ -1,0 +1,238 @@
+{
+  "id": "chicken-seekh-kebab",
+  "num": 27,
+  "rev": 1,
+  "title": "Chicken seekh kebab",
+  "category": "Sides",
+  "desc": "Soft, spiced minced chicken shaped on skewers and grilled. Juicy inside, charred outside.",
+  "kicker": "Minced kebab · oven or pan",
+  "added": "2026-12-12",
+  "tags": [
+    "seekh kebab",
+    "kebab",
+    "mince",
+    "starter",
+    "oven",
+    "north indian",
+    "high protein",
+    "party",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken mince",
+      "short": "chicken",
+      "note": "fresh chicken mince",
+      "amount": 500,
+      "unit": "g",
+      "protein": 19,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "onion",
+      "name": "Onion, small",
+      "short": "onion",
+      "note": "very finely chopped, squeezed dry",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    },
+    {
+      "key": "gg",
+      "name": "Ginger-garlic paste",
+      "amount": 1,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "greenChilli",
+      "name": "Green chillies",
+      "note": "finely chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "finely chopped",
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "key": "mint",
+      "name": "Mint leaves",
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 1,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "coriPowder",
+      "name": "Coriander powder",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.25,
+      "unit": "tsp"
+    },
+    {
+      "key": "besan",
+      "name": "Gram flour (besan)",
+      "short": "besan",
+      "note": "dry-roasted for a minute, to bind",
+      "amount": 16,
+      "unit": "g",
+      "protein": 22
+    },
+    {
+      "key": "oilM",
+      "name": "Oil, for the mixture",
+      "short": "oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "oilB",
+      "name": "Oil, for brushing",
+      "short": "oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "chaat",
+      "name": "Chaat masala",
+      "note": "to finish",
+      "amount": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": "mix",
+      "title": "Mix the kebab mixture",
+      "body": [
+        "Combine {amt:chicken} chicken mince, {amt:onion} onion, {amt:gg} ginger-garlic paste, {amt:greenChilli} green chillies, {amt:coriander} coriander, {amt:mint} mint, {amt:garam} garam masala, {amt:chilliPowder} chilli powder, {amt:coriPowder} coriander powder, {amt:salt} salt, {amt:besan} besan and {amt:oilM} oil.",
+        "Knead with your hands for 3 minutes until the mixture is sticky and well combined."
+      ],
+      "est": 480,
+      "look": "A sticky, uniform mixture that holds together when squeezed."
+    },
+    {
+      "id": "chill",
+      "title": "Chill",
+      "body": [
+        "Cover and chill the mixture so it firms up and is easier to shape."
+      ],
+      "timer": 1800,
+      "range": "30 min",
+      "look": "Firmer and not sticky."
+    },
+    {
+      "id": "shape",
+      "title": "Shape on skewers",
+      "body": [
+        "Wet your hands. Mould a quarter of the mixture around each flat skewer into a long, even sausage about 2 cm thick. Heat the oven to 220°C with the grill on."
+      ],
+      "est": 600,
+      "look": "Even kebabs pressed firmly onto the skewers."
+    },
+    {
+      "id": "cook",
+      "title": "Grill",
+      "body": [
+        "Brush with {amt:oilB} {nm:oilB}. Lay across a tray and grill, turning every 4 minutes, until browned and cooked through. Cut one piece open to check: no pink inside and the juices run clear (74°C in the middle)."
+      ],
+      "timer": 840,
+      "range": "12–15 min",
+      "look": "Browned with dark flecks.",
+      "alerts": [
+        {
+          "key": "turn",
+          "title": "Turn the kebabs",
+          "text": "Roll them a quarter turn so they brown evenly.",
+          "after": 240
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "title": "Finish",
+      "body": [
+        "Rest for 3 minutes. Sprinkle with {amt:chaat} chaat masala and serve."
+      ],
+      "timer": 180
+    }
+  ],
+  "notes": [
+    {
+      "text": "Pan option: shape into patties and cook in a lightly oiled pan for 4 minutes a side."
+    }
+  ],
+  "finish": {
+    "title": "Chicken seekh kebab is ready",
+    "text": "Serve in rolls with mint chutney, or on a platter with onions."
+  },
+  "tips": [
+    {
+      "title": "The kebabs fall apart",
+      "icon": "drop",
+      "items": [
+        "Knead the mixture longer, add a little more besan, and chill it before shaping."
+      ]
+    },
+    {
+      "title": "The kebabs are dry",
+      "icon": "info",
+      "items": [
+        "Don't use very lean mince, and don't cook past 74°C."
+      ]
+    }
+  ],
+  "image": "skewers.svg",
+  "imageAlt": "Illustration of grilled chicken skewers"
+}

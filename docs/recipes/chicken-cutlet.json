@@ -1,0 +1,245 @@
+{
+  "id": "chicken-cutlet",
+  "num": 44,
+  "rev": 1,
+  "title": "Chicken cutlet",
+  "category": "Sides",
+  "desc": "Crumb-coated patties of shredded chicken and mashed potato with green chilli and coriander. A tea-time favourite.",
+  "kicker": "Crisp potato-chicken patties",
+  "added": "2026-12-12",
+  "tags": [
+    "cutlet",
+    "patties",
+    "snack",
+    "tea time",
+    "kids",
+    "high protein",
+    "crumb coated",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken breast, boneless, skinless",
+      "short": "chicken",
+      "note": "whole breasts",
+      "amount": 400,
+      "unit": "g",
+      "protein": 22,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "potato",
+      "name": "Potatoes, medium",
+      "note": "boiled, peeled and mashed",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "root"
+      ]
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "finely chopped",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    },
+    {
+      "key": "greenChilli",
+      "name": "Green chillies",
+      "note": "finely chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "gg",
+      "name": "Ginger-garlic paste",
+      "amount": 1,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 0.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "finely chopped",
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "egg",
+      "name": "Egg",
+      "note": "beaten, for the coating",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "protein": 6.3,
+      "contains": [
+        "egg"
+      ]
+    },
+    {
+      "key": "breadcrumbs",
+      "name": "Breadcrumbs",
+      "amount": 80,
+      "unit": "g",
+      "protein": 13,
+      "contains": [
+        "gluten"
+      ],
+      "swap": {
+        "gluten": {
+          "name": "Crushed cornflakes",
+          "short": "crushed cornflakes",
+          "note": "check the label is gluten-free",
+          "protein": 7,
+          "amount": null
+        }
+      }
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "note": "for shallow frying",
+      "amount": 4,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": "poach",
+      "title": "Poach the chicken",
+      "body": [
+        "Put {amt:chicken} chicken breast in a pot with enough water to cover and a pinch of salt. Simmer gently until cooked through, then lift out and cool.",
+        "Shred the chicken finely."
+      ],
+      "timer": 1200,
+      "range": "15–20 min",
+      "look": "Cooked white throughout. Shred finely with two forks."
+    },
+    {
+      "id": "mix",
+      "title": "Mix",
+      "body": [
+        "In a bowl, mix the shredded chicken, mashed {amt:potato} potatoes, {amt:onion} onion, {amt:greenChilli} green chillies, {amt:gg} ginger-garlic paste, {amt:garam} garam masala, {amt:chilliPowder} chilli powder, {amt:salt} salt, {amt:coriander} coriander and {amt:lemon} lemon juice.",
+        "Shape into 8 flat patties."
+      ],
+      "est": 720,
+      "look": "A firm mixture that holds a shape."
+    },
+    {
+      "id": "chill",
+      "title": "Chill",
+      "body": [
+        "Refrigerate the patties so they firm up before coating."
+      ],
+      "timer": 1200,
+      "look": "Firm and cold."
+    },
+    {
+      "id": "coat",
+      "title": "Coat",
+      "body": [
+        "Dip each patty in {amt:egg} beaten egg, then press into {amt:breadcrumbs} {nm:breadcrumbs}."
+      ],
+      "est": 480,
+      "look": "A thick, even crumb coating."
+    },
+    {
+      "id": "fry",
+      "title": "Shallow-fry",
+      "body": [
+        "Heat {amt:oil} {nm:oil} in a flat pan on medium. Fry the patties until golden brown on both sides and hot through."
+      ],
+      "timer": 600,
+      "range": "8–10 min",
+      "look": "Crisp, golden crust.",
+      "alerts": [
+        {
+          "key": "flip",
+          "title": "Flip gently",
+          "text": "Turn only once so the crust stays whole.",
+          "after": 240
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "Air fryer: spray with oil and cook at 190°C for 12–14 minutes, turning once."
+    }
+  ],
+  "finish": {
+    "title": "Chicken cutlet is ready",
+    "text": "Serve with ketchup or green chutney."
+  },
+  "tips": [
+    {
+      "title": "The cutlets break",
+      "icon": "drop",
+      "items": [
+        "The mixture is too wet. Squeeze the potato dry, add a spoon of breadcrumbs and chill before coating."
+      ]
+    }
+  ],
+  "image": "patties.svg",
+  "imageAlt": "Illustration of golden chicken patties"
+}

@@ -1,0 +1,201 @@
+{
+  "id": "thai-green-chicken-curry",
+  "num": 19,
+  "rev": 1,
+  "title": "Thai green chicken curry",
+  "category": "Mains",
+  "desc": "Chicken and vegetables simmered in coconut milk with green curry paste, fish sauce and basil. Fragrant and ready in half an hour.",
+  "kicker": "Coconut curry · 30 minutes",
+  "added": "2026-12-12",
+  "tags": [
+    "thai",
+    "green curry",
+    "coconut",
+    "quick",
+    "weeknight",
+    "asian",
+    "high protein",
+    "chicken",
+    "non veg"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "chicken",
+      "name": "Chicken thigh, boneless, skinless",
+      "short": "chicken",
+      "note": "sliced into thin strips",
+      "amount": 500,
+      "unit": "g",
+      "protein": 19,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "paste",
+      "name": "Thai green curry paste",
+      "short": "green curry paste",
+      "note": "check the label: most contain shrimp paste",
+      "amount": 3,
+      "unit": "tbsp",
+      "contains": [
+        "shellfish",
+        "garlic",
+        "onion"
+      ]
+    },
+    {
+      "key": "coconutMilk",
+      "name": "Coconut milk",
+      "short": "coconut milk",
+      "note": "one can, stirred well",
+      "amount": 400,
+      "unit": "ml",
+      "protein": 2,
+      "contains": [
+        "coconut"
+      ]
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "key": "fish",
+      "name": "Fish sauce",
+      "short": "fish sauce",
+      "amount": 1.5,
+      "unit": "tbsp",
+      "contains": [
+        "fish"
+      ]
+    },
+    {
+      "key": "sugar",
+      "name": "Sugar",
+      "note": "palm sugar if you have it",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "key": "beans",
+      "name": "Green beans",
+      "short": "green beans",
+      "note": "cut into 4 cm pieces",
+      "amount": 100,
+      "unit": "g",
+      "protein": 2
+    },
+    {
+      "key": "courgette",
+      "name": "Courgette (zucchini)",
+      "note": "sliced into half-moons",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "basil",
+      "name": "Thai basil or basil leaves",
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "key": "lemon",
+      "name": "Lime juice",
+      "short": "lime juice",
+      "note": "lime juice if you have it",
+      "amount": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": "paste",
+      "title": "Fry the paste",
+      "body": [
+        "Heat {amt:oil} {nm:oil} in a wide pot on medium. Fry {amt:paste} green curry paste for 1–2 minutes until it smells fragrant."
+      ],
+      "est": 180,
+      "look": "Fragrant paste, oil turning green."
+    },
+    {
+      "id": "coconut",
+      "title": "Add the coconut milk",
+      "body": [
+        "Pour in half of the {amt:coconutMilk} coconut milk and stir until the oil separates. Add the rest, {amt:water} water, {amt:fish} fish sauce and {amt:sugar} sugar."
+      ],
+      "timer": 300,
+      "look": "A smooth, pale green sauce."
+    },
+    {
+      "id": "chicken",
+      "title": "Cook the chicken",
+      "body": [
+        "Add {amt:chicken} sliced chicken. Simmer gently until the chicken is cooked through."
+      ],
+      "timer": 480,
+      "range": "6–8 min",
+      "look": "No pink left in the chicken."
+    },
+    {
+      "id": "veg",
+      "title": "Add the vegetables",
+      "body": [
+        "Add {amt:beans} green beans and {amt:courgette} courgette. Cook until just tender."
+      ],
+      "timer": 300,
+      "look": "Crisp-tender vegetables."
+    },
+    {
+      "id": "finish",
+      "title": "Finish",
+      "body": [
+        "Stir in {amt:basil} basil and {amt:lemon} lime juice. Taste and adjust fish sauce, sugar and lime."
+      ],
+      "est": 120
+    }
+  ],
+  "finish": {
+    "title": "Thai green chicken curry is ready",
+    "text": "Serve with jasmine rice."
+  },
+  "tips": [
+    {
+      "title": "It tastes flat",
+      "icon": "check",
+      "items": [
+        "Balance with a little more fish sauce for salt, sugar to soften, or lime for freshness."
+      ]
+    }
+  ],
+  "image": "curry-green.svg",
+  "imageAlt": "Illustration of a bowl of green chicken curry with naan"
+}
