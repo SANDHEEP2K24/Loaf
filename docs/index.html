@@ -300,7 +300,7 @@ nav.tabs .pill{width:52px}
 <script>
 "use strict";
 var IS_APP = !!window.Android;
-var APP_BUILD = "2c8499ae";
+var APP_BUILD = "7905c46e";
 var SITE = "https://sandheep2k24.github.io/Loaf/";
 var REMOTE = IS_APP ? SITE + "recipes/all.json" : "recipes/all.json";
 
@@ -768,6 +768,7 @@ var IC = {
   book:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v15H6.5A2.5 2.5 0 0 0 4 20.5 2.5 2.5 0 0 0 6.5 23H19"/><path d="M8 7h7M8 11h5"/></svg>',
   timer:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13.5" r="8"/><path d="M12 9.5v4l2.5 2M9.5 2.5h5"/></svg>',
   heart:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.4-9.2-9.3C1.6 7.7 3.9 4.5 7.3 4.5c2 0 3.6 1.1 4.7 2.7 1.1-1.6 2.7-2.7 4.7-2.7 3.4 0 5.7 3.2 4.5 6.7-1.7 4.9-9.2 9.3-9.2 9.3Z"/></svg>',
+  list:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 6h11M9.5 12h11M9.5 18h11"/><circle cx="4.5" cy="6" r=".6"/><circle cx="4.5" cy="12" r=".6"/><circle cx="4.5" cy="18" r=".6"/></svg>',
   play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5Z"/></svg>',
   pause:'<svg viewBox="0 0 24 24" fill="currentColor"><rect x="5.5" y="4" width="4.5" height="16" rx="1.2"/><rect x="14" y="4" width="4.5" height="16" rx="1.2"/></svg>',
   again:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1M3.5 4v4.5H8"/></svg>',
@@ -821,6 +822,7 @@ function route(){
   var h = location.hash.replace(/^#\/?/, ""), p = h.split("/");
   if(p[0] === "r" && R(p[1])) return {name:"recipe", id:p[1]};
   if(p[0] === "cook" && R(p[1])) return {name:"cook", id:p[1]};
+  if(p[0] === "steps" && R(p[1])) return {name:"steps", id:p[1]};
   if(NAMED.indexOf(p[0]) >= 0) return {name:p[0]};
   return {name:"home"};
 }
@@ -832,7 +834,7 @@ window.addEventListener("hashchange", function(){ render(true); });
 function needsWelcome(){ return !S.profile && !AUTH && !S.welcomed && !activeIds().length; }
 function parentOf(rt){
   var n = rt.name;
-  if(n === "cook") return "#/r/" + rt.id;
+  if(n === "cook" || n === "steps") return "#/r/" + rt.id;
   if(n === "recipe" || n === "cooking" || n === "saved" || n === "profile" || n === "finish") return "#/";
   if(n === "delete") return "#/profile";
   if(n === "signin" || n === "signup" || n === "link" || n === "forgot") return needsWelcome() ? "#/welcome" : AUTH ? "#/" : "#/profile";
@@ -990,7 +992,7 @@ function viewSaved(){
 }
 function viewCooking(){
   var ids = activeIds();
-  if(!ids.length) return '<div class="card empty" style="margin-top:6px"><div class="art">' + IC.timer + '</div><h2>Nothing cooking</h2><p class="muted" style="margin:0 0 18px">Pick a recipe and tap Start cooking. Your steps and timers show up here.</p><button class="btn" data-a="go" data-v="#/">Browse recipes</button></div>';
+  if(!ids.length) return '<div class="card empty" style="margin-top:6px"><div class="art">' + IC.timer + '</div><h2>Nothing cooking</h2><p class="muted" style="margin:0 0 18px">Open a recipe and tap Start cooking when you’re ready. Your steps and timers show up here.</p><button class="btn" data-a="go" data-v="#/">Browse recipes</button></div>';
   return '<div class="label" style="margin-top:8px"><span>Cooking now</span></div>' + cookingCards();
 }
 
@@ -1038,6 +1040,9 @@ function viewRecipe(r){
   h += '<div class="card hero"><div class="art">' + catArt(r.category) + '</div><div class="kicker">' + esc(r.kicker || r.category) + "</div><h1>" + esc(r.title) + '</h1><p class="desc">' + esc(r.desc) + "</p>" +
        '<div class="facts"><span class="chip">' + fmtDur(totalTime(C)) + ' total</span><span class="chip">' + tot + " " + esc(servingWord(C, tot)) + "</span>" +
        (prot != null ? '<span class="chip acc">≈ ' + Math.round(prot) + " g protein / " + esc(servingWord(C, 1)) + "</span>" : "") + "</div>" + goalLine(r, C, prot) + "</div>";
+  var nSteps = stepsOf(C).length;
+  h += '<div class="gap"></div>' + (se && !se.done ? '<button class="btn" data-a="go" data-v="#/cook/' + r.id + '">' + IC.play + " Continue cooking</button>"
+       : '<button class="btn" data-a="steps" data-v="' + r.id + '">' + IC.list + ' View step by step <span class="sub">· ' + nSteps + " steps</span></button>");
   h += profileNotes(r, C);
 
   (r.options || []).forEach(function(o){
@@ -1080,7 +1085,7 @@ function viewRecipe(r){
   if(se && !se.done){
     h += '<button class="btn" data-a="go" data-v="#/cook/' + r.id + '">Continue cooking</button><div class="gap"></div><button class="btn ghost" data-a="restart" data-v="' + r.id + '">Start over</button>';
   } else {
-    h += '<button class="btn" data-a="start" data-v="' + r.id + '">' + IC.play + ' Start cooking <span class="sub">· ready ≈ ' + timeOfDay(Date.now() + totalTime(C) * 1000) + "</span></button>";
+    h += '<button class="btn" data-a="steps" data-v="' + r.id + '">' + IC.list + ' View step by step <span class="sub">· ' + nSteps + " steps</span></button>";
   }
   if(r.tips && r.tips.length){
     h += '<div class="label"><span>Tips &amp; fixes</span></div>';
@@ -1164,20 +1169,45 @@ function viewCook(r){
   h += '<div class="gap"></div><button class="linkbtn" style="display:block;margin:4px auto 0" data-a="restart" data-v="' + r.id + '">Start over</button>';
   return h;
 }
+/* Read-only steps: nothing is saved, ticked off or timed until Start cooking is tapped */
+var PEEK = {};
+function viewSteps(r){
+  var C = ctx(r), list = stepsOf(C), i = Math.max(0, stepIdx(list, PEEK[r.id])), st = list[i], last = i === list.length - 1;
+  var startBtn = '<button class="btn" data-a="start" data-v="' + r.id + '">' + IC.play + ' Start cooking <span class="sub">· ready ≈ ' + timeOfDay(Date.now() + totalTime(C) * 1000) + "</span></button>";
+  var h = '<div class="crumb"><button class="back" data-a="go" data-v="#/r/' + r.id + '">' + IC.back + esc(r.title) + "</button></div>";
+  h += startBtn + '<p class="tiny muted center" style="margin:8px 0 0">Just reading for now. Steps aren’t ticked off and timers stay off until you start cooking.</p><div class="gap"></div>';
+  h += '<div class="progress"><span>Step ' + (i + 1) + " of " + list.length + '</span><span class="ready">' + fmtDur(totalTime(C)) + " total</span></div>";
+  h += '<div class="card step"><div class="num">Step ' + (i + 1) + "</div><h2>" + esc(st.title) + "</h2>";
+  st.body.forEach(function(p){ h += "<p>" + p + "</p>"; });
+  if(st.look) h += '<div class="look"><b class="h">Look for</b>' + st.look + "</div>";
+  h += "</div>";
+  if(st.timer) h += '<div class="note" style="margin-top:12px">' + IC.timer + "<div><b>" + fmtDur(st.timer) + " timer</b>" + (st.range ? '<div class="small">' + esc(st.range) + "</div>" : "") + '<div class="small muted">It runs once you start cooking.</div></div></div>';
+  h += '<div class="gap"></div><div class="btns">' + (i > 0 ? '<button class="btn ghost" data-a="peek" data-v="' + r.id + ":" + list[i - 1].id + '">Back</button>' : "") +
+       (last ? startBtn : '<button class="btn" data-a="peek" data-v="' + r.id + ":" + list[i + 1].id + '">Next step</button>') + "</div>";
+  h += '<div class="label"><span>All steps</span></div><ul class="card steps">';
+  list.forEach(function(s, j){
+    h += '<li class="' + (j === i ? "cur" : "") + '"><button data-a="peek" data-v="' + r.id + ":" + s.id + '"><span class="n">' + (j + 1) + '</span><span class="tt">' + esc(s.title) +
+         '</span><span class="dd">' + (s.timer ? fmtDur(s.timer) + (s.repeat ? " each" : "") : "≈ " + fmtDur(s.est)) + "</span></button></li>";
+  });
+  return h + "</ul>";
+}
 function readyText(r, se){ return "Ready ≈ " + timeOfDay(Date.now() + remainingFromNow(r, se) * 1000); }
 
 /* ---------- Render ---------- */
 var lastRoute = "";
 function render(scrollTop){
   var rt = route(), key = rt.name + ":" + (rt.id || ""), v = document.getElementById("view");
-  var MAIN = {home:1, recipe:1, cook:1, cooking:1, saved:1, profile:1};
+  var MAIN = {home:1, recipe:1, cook:1, steps:1, cooking:1, saved:1, profile:1};
   if(MAIN[rt.name] && needsWelcome()){ go("#/welcome", true); return; }
+  /* reading and cooking are separate: an active session always opens the cook screen, no session opens the read-only steps */
+  if(rt.name === "steps" && sess(rt.id) && !sess(rt.id).done){ go("#/cook/" + rt.id, true); return; }
+  if(rt.name === "cook" && !sess(rt.id)){ go("#/steps/" + rt.id, true); return; }
   if(key !== lastRoute) resetForm(rt);
   var focusQ = document.activeElement && document.activeElement.id === "q";
   if(rt.name === "recipe" && !S.seen[rt.id]){ S.seen[rt.id] = 1; save(); }
   var VIEWS = {cooking:viewCooking, saved:viewSaved, profile:viewProfile, welcome:viewWelcome, signin:viewSignin, signup:viewSignup, link:viewLink,
                forgot:viewForgot, finish:viewFinish, setup:viewSetup, "delete":viewDelete};
-  v.innerHTML = rt.name === "recipe" ? viewRecipe(R(rt.id)) : rt.name === "cook" ? viewCook(R(rt.id)) : VIEWS[rt.name] ? VIEWS[rt.name]() : viewHome();
+  v.innerHTML = rt.name === "recipe" ? viewRecipe(R(rt.id)) : rt.name === "cook" ? viewCook(R(rt.id)) : rt.name === "steps" ? viewSteps(R(rt.id)) : VIEWS[rt.name] ? VIEWS[rt.name]() : viewHome();
   if(focusQ){ var q = document.getElementById("q"); if(q){ q.focus(); try{ q.setSelectionRange(q.value.length, q.value.length); }catch(e){} } }
   var bare = AUTH_ROUTES[rt.name] || (rt.name === "setup" && !S.profile);
   document.querySelector("nav.tabs").style.display = bare ? "none" : "";
@@ -1246,7 +1276,7 @@ function startCooking(rid){
   var r = R(rid), list = stepsOf(ctx(r));
   if(S.cook[rid]) r.steps.forEach(function(s){ cancelAlarms(r, s.id); });
   S.cook[rid] = {stepId:list[0].id, t:{}, dur:{}, banners:[], started:Date.now(), done:false};
-  save(); go("#/cook/" + rid);
+  delete PEEK[rid]; save(); go("#/cook/" + rid, route().name === "steps");
 }
 var restartArmed = {};
 var ACT = {
@@ -1292,6 +1322,8 @@ var ACT = {
   units: function(v){ S.units = v; save(); markDirty(); render(); },
   check: function(v){ var p = prefsFor(R(route().id)); p.checked[v] = !p.checked[v]; save(); render(); },
   uncheck: function(){ prefsFor(R(route().id)).checked = {}; save(); render(); },
+  steps: function(v){ delete PEEK[v]; go("#/steps/" + v); },
+  peek: function(v){ var a = parts(v); PEEK[a[0]] = a[1]; render(); window.scrollTo(0, 0); },
   start: function(v){ startCooking(v); },
   restart: function(v){
     var r = R(v), se = sess(v);

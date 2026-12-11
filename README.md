@@ -1,6 +1,6 @@
 # Loaf
 
-Our family recipe app. Each recipe has step-by-step cooking with timers, adjustable quantities, grams or cups, and protein estimates.
+Our family recipe app. Each recipe has a step-by-step view you can read first, then Start cooking for ticked-off steps and timers, plus adjustable quantities, grams or cups, and protein estimates.
 
 Everyone can set up a profile with a photo, their diet (vegetarian, eggetarian, non-vegetarian, vegan or Jain), allergies (15 common ones, plus anything else they type in), spice level, how many people they usually cook for and a daily protein goal. Recipes then swap ingredients, warn about allergens and set quantities to match. Sign in with email and a password, or with a one-tap email link, to keep your profile and saved recipes on every device. You can also use Loaf without an account.
 

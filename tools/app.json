@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "2.3",
+  "versionCode": 6,
+  "versionName": "2.4",
   "apk": "https://github.com/SANDHEEP2K24/Loaf/raw/main/docs/download/Loaf.apk",
-  "notes": "More allergies, profile photos, and a picture for every recipe."
+  "notes": "New View step by step: read a recipe's steps first, then tap Start cooking when you're ready."
 }
