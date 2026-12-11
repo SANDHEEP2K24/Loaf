@@ -22,12 +22,22 @@ import android.view.WindowManager;
 import android.webkit.JavascriptInterface;
 import android.webkit.ValueCallback;
 import android.webkit.WebResourceRequest;
+import android.webkit.WebResourceResponse;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.FrameLayout;
 
-/** Hosts the Loaf recipe app (assets/index.html, copied from docs/) in a WebView and gives it native timers, storage and alerts. */
+import org.json.JSONObject;
+
+import java.io.ByteArrayInputStream;
+import java.io.InputStream;
+
+/**
+ * Hosts the Loaf recipe app (assets/index.html, copied from docs/) in a WebView and gives it native timers, storage and alerts.
+ * The page is served from https://appassets.androidplatform.net/ so it has a real https origin for sign-in requests,
+ * and loaf://signin links from the sign-in email are handed to the page.
+ */
 public class MainActivity extends Activity {
     static volatile boolean foreground = false;
 
@@ -38,11 +48,15 @@ public class MainActivity extends Activity {
     private WebView web;
     private FrameLayout root;
     private SharedPreferences prefs;
+    private static final String HOST = "appassets.androidplatform.net";
+    private boolean pageReady = false;
+    private String pendingLink = null;
 
     @Override
     protected void onCreate(Bundle state) {
         super.onCreate(state);
         prefs = getSharedPreferences("loaf", MODE_PRIVATE);
+        pendingLink = linkFrom(getIntent());
         AlarmReceiver.ensureChannel(this);
 
         root = new FrameLayout(this);
@@ -75,17 +89,78 @@ public class MainActivity extends Activity {
             @Override
             public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest req) {
                 Uri u = req.getUrl();
-                if ("file".equals(u.getScheme())) return false;
+                if (HOST.equals(u.getHost())) return false;
                 try {
                     startActivity(new Intent(Intent.ACTION_VIEW, u));
                 } catch (Exception ignored) {
                 }
                 return true;
             }
+
+            @Override
+            public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest req) {
+                Uri u = req.getUrl();
+                if (!HOST.equals(u.getHost())) return null;
+                String path = u.getPath();
+                if (path == null || path.length() <= 1) path = "/index.html";
+                path = path.substring(1);
+                if (path.contains("..")) return missing();
+                try {
+                    InputStream in = getAssets().open(path);
+                    return new WebResourceResponse(mimeOf(path), "UTF-8", in);
+                } catch (Exception e) {
+                    return missing();
+                }
+            }
+
+            @Override
+            public void onPageFinished(WebView view, String url) {
+                pageReady = true;
+                deliverLink();
+            }
         });
         web.addJavascriptInterface(new Bridge(), "Android");
         applyBars();
-        web.loadUrl("file:///android_asset/index.html");
+        web.loadUrl("https://" + HOST + "/index.html");
+    }
+
+    private static WebResourceResponse missing() {
+        return new WebResourceResponse("text/plain", "UTF-8", 404, "Not Found", null, new ByteArrayInputStream(new byte[0]));
+    }
+
+    private static String mimeOf(String path) {
+        if (path.endsWith(".html")) return "text/html";
+        if (path.endsWith(".js")) return "application/javascript";
+        if (path.endsWith(".json")) return "application/json";
+        if (path.endsWith(".png")) return "image/png";
+        if (path.endsWith(".svg")) return "image/svg+xml";
+        return "application/octet-stream";
+    }
+
+    /** loaf://signin?link=... from the "Open in the Loaf app" button on the sign-in page. */
+    private static String linkFrom(Intent i) {
+        if (i == null || !Intent.ACTION_VIEW.equals(i.getAction()) || i.getData() == null) return null;
+        Uri d = i.getData();
+        if (!"loaf".equals(d.getScheme()) || !"signin".equals(d.getHost())) return null;
+        return d.toString();
+    }
+
+    private void deliverLink() {
+        if (!pageReady || pendingLink == null) return;
+        String link = pendingLink;
+        pendingLink = null;
+        js("window.onDeepLink&&onDeepLink(" + JSONObject.quote(link) + ")");
+    }
+
+    @Override
+    protected void onNewIntent(Intent intent) {
+        super.onNewIntent(intent);
+        setIntent(intent);
+        String link = linkFrom(intent);
+        if (link != null) {
+            pendingLink = link;
+            deliverLink();
+        }
     }
 
     private boolean isDark() {

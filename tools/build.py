@@ -20,6 +20,11 @@ APP_INFO = ROOT / "tools" / "app.json"
 SKIP = {"all.json"}
 UNITS = {"g", "ml", "tsp", "tbsp", "pc", "taste"}
 ICONS = {"check", "sun", "box", "flame", "drop", "leaf", "info", "bell"}
+# What an ingredient can contain. Diets and allergies in the app are built from these.
+TAGS = {"meat", "fish", "egg", "dairy", "honey", "onion", "garlic", "root", "peanut", "nuts", "soy", "gluten", "sesame", "yeast"}
+DIETS = {"vegetarian", "eggetarian", "nonveg", "vegan", "jain"}
+SWAP_FIELDS = {"name", "short", "note", "amount", "unit", "cup", "tsp", "tbsp", "protein", "contains", "whole", "skip"}
+FIREBASE = ROOT / "tools" / "firebase.json"
 
 errors = []
 
@@ -55,8 +60,26 @@ def check(r, fname):
     if len(ing_keys) != len(set(ing_keys)):
         err(rid, "duplicate ingredient keys")
     for i in r.get("ingredients", []):
+        k = i.get("key")
         if i.get("unit") not in UNITS:
-            err(rid, f"ingredient {i.get('key')} has unknown unit {i.get('unit')}")
+            err(rid, f"ingredient {k} has unknown unit {i.get('unit')}")
+        for t in i.get("contains", []):
+            if t not in TAGS:
+                err(rid, f"ingredient {k}: unknown tag '{t}' in contains (use one of {sorted(TAGS)})")
+        for t, alts in i.get("swap", {}).items():
+            if t not in TAGS:
+                err(rid, f"ingredient {k}: swap key '{t}' is not a tag")
+            if t not in i.get("contains", []):
+                err(rid, f"ingredient {k}: swap for '{t}' but the ingredient doesn't contain it")
+            for a in alts if isinstance(alts, list) else [alts]:
+                bad = set(a) - SWAP_FIELDS
+                if bad:
+                    err(rid, f"ingredient {k}: swap has unknown fields {sorted(bad)}")
+                if a.get("unit") and a["unit"] not in UNITS:
+                    err(rid, f"ingredient {k}: swap has unknown unit {a['unit']}")
+                for tt in a.get("contains", []):
+                    if tt not in TAGS:
+                        err(rid, f"ingredient {k}: swap contains unknown tag '{tt}'")
     var_names = set(r.get("vars", {}))
     step_ids = [s.get("id") for s in r.get("steps", [])]
     if len(step_ids) != len(set(step_ids)) or None in step_ids:
@@ -88,6 +111,12 @@ def check(r, fname):
             for k, val in v["when"].items():
                 if k in ("nMin", "nMax"):
                     continue
+                if k in ("avoids", "allows", "diet"):
+                    allowed = DIETS if k == "diet" else TAGS
+                    for c in val if isinstance(val, list) else [val]:
+                        if c not in allowed:
+                            err(rid, f"{path}.when.{k}: unknown value '{c}'")
+                    continue
                 if k not in options:
                     err(rid, f"{path}.when: unknown option '{k}'")
                     continue
@@ -98,6 +127,9 @@ def check(r, fname):
             for m in re.findall(r"\{amt:([^}]+)\}", v):
                 if m not in ing_keys:
                     err(rid, f"{path}: {{amt:{m}}} has no matching ingredient")
+            for m in re.findall(r"\{nm:([^}]+)\}", v):
+                if m not in ing_keys:
+                    err(rid, f"{path}: {{nm:{m}}} has no matching ingredient")
             for m in re.findall(r"\{var:([^}]+)\}", v):
                 if m not in var_names:
                     err(rid, f"{path}: {{var:{m}}} is not defined in vars")
@@ -131,6 +163,7 @@ def main():
         "version": int(now.strftime("%Y%m%d%H%M")),
         "updated": now.strftime("%Y-%m-%d"),
         "app": json.loads(APP_INFO.read_text(encoding="utf-8")),
+        "firebase": json.loads(FIREBASE.read_text(encoding="utf-8")) if FIREBASE.exists() else {},
         "recipes": recipes,
     }
     text = json.dumps(data, ensure_ascii=False, separators=(",", ":"))

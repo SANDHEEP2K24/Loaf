@@ -2,6 +2,8 @@
 
 Our family recipe app. Each recipe has step-by-step cooking with timers, adjustable quantities, grams or cups, and protein estimates.
 
+Everyone can set up a profile with their diet (vegetarian, eggetarian, non-vegetarian, vegan or Jain), allergies, spice level, how many people they usually cook for and a daily protein goal. Recipes then swap ingredients, warn about allergens and set quantities to match. Sign in with email and a password, or with a one-tap email link, to keep your profile and saved recipes on every device. You can also use Loaf without an account.
+
 **Open it:** https://sandheep2k24.github.io/Loaf/ (works once GitHub Pages is switched on: Settings → Pages → Deploy from a branch → `main` → `/docs`)
 
 - **iPhone:** open the link in Safari, tap Share, then **Add to Home Screen**.
@@ -17,6 +19,8 @@ New recipes appear automatically. Nobody needs to reinstall.
 | `docs/recipes/` | One JSON file per recipe. [How to add a recipe](docs/recipes/README.md). |
 | `docs/download/Loaf.apk` | The latest Android app. |
 | `tools/build.py` | Checks the recipes and bundles them. Run it after every recipe change. |
+| `tools/firebase.json` | The Firebase web settings (`apiKey`, `projectId`) used for accounts. Leave them empty to run Loaf without accounts. |
+| `firestore.rules` | Security rules for Firestore: each person can only read and change their own profile. |
 | `tools/app.json` | The current Android version. The app offers an update when this number is higher than the installed version. |
 | `android/` | The Android wrapper (a WebView with native timer alarms and notifications). Build it with `android/build-apk.sh`. |
 
@@ -29,3 +33,16 @@ Only needed when the app's own code changes. New recipes don't need a new versio
 3. Copy `android/out/Loaf-<version>.apk` to `docs/download/Loaf.apk`, then commit and push.
 
 Keep the signing key safe and private. Android only installs an update when it is signed with the same key, and anyone who has the key could publish updates as Loaf.
+
+## Accounts (Firebase)
+
+Accounts use Firebase Authentication and Firestore on the free Spark plan. Firebase stores passwords as salted hashes; Loaf never sees or stores them.
+
+1. In the [Firebase console](https://console.firebase.google.com/), create a project.
+2. **Authentication → Sign-in method:** turn on **Email/Password**, including **Email link (passwordless sign-in)**.
+3. **Authentication → Settings → Authorised domains:** add `sandheep2k24.github.io`.
+4. **Firestore Database:** create it in production mode (region `asia-south1`), then paste `firestore.rules` into the **Rules** tab and publish.
+5. **Project settings → Your apps:** add a web app and copy `apiKey` and `projectId` into `tools/firebase.json`.
+6. Run `python3 tools/build.py`, then commit and push.
+
+The `apiKey` is a public identifier, so it is safe in this repository. Don't restrict it to the website in Google Cloud, because the Android app sends no website address with its requests.

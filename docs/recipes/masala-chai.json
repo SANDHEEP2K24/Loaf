@@ -1,15 +1,15 @@
 {
   "id": "masala-chai",
   "num": 4,
-  "rev": 1,
+  "rev": 2,
   "title": "Masala chai",
   "category": "Drinks",
   "desc": "Milky ginger and cardamom chai, made the everyday way.",
   "kicker": "Saucepan · about 10 minutes",
   "added": "2026-12-11",
   "tags": ["chai", "tea", "masala", "ginger", "adrak", "elaichi", "cardamom", "drink"],
-  "yield": {"base": 2, "min": 1, "max": 6, "step": 1, "unit": ["cup", "cups"]},
-  "serving": {"unit": ["cup", "cups"], "perYield": 1},
+  "yield": {"base": 2, "min": 1, "max": 6, "step": 1, "unit": ["cup", "cups"], "perPerson": 1},
+  "serving": {"unit": ["cup", "cups"], "perYield": 1, "portion": 1},
   "options": [
     {
       "id": "strength",
@@ -23,10 +23,16 @@
   ],
   "ingredients": [
     {"key": "water", "name": "Water", "amount": 200, "unit": "ml"},
-    {"key": "milk", "name": "Milk", "note": "full-fat is best", "amount": 250, "unit": "ml", "protein": 3.3},
+    {"key": "milk", "name": "Milk", "short": "milk", "note": "full-fat is best", "amount": 250, "unit": "ml", "protein": 3.3, "contains": ["dairy"],
+     "swap": {"dairy": [
+       {"name": "Soy milk", "short": "soy milk", "note": "unsweetened", "protein": 3.3, "contains": ["soy"]},
+       {"name": "Oat milk", "short": "oat milk", "note": "unsweetened; barista style works best", "protein": 1, "contains": ["gluten"]},
+       {"name": "Almond milk", "short": "almond milk", "note": "unsweetened", "protein": 0.5, "contains": ["nuts"]}
+     ]}},
     {"key": "tea", "name": "Loose black tea (CTC)", "amount": {"by": "strength", "regular": 2, "kadak": 3}, "unit": "tsp"},
     {"key": "sugar", "name": "Sugar", "note": "or to taste", "amount": 2, "unit": "tsp"},
-    {"key": "ginger", "name": "Fresh ginger, 2 cm piece", "amount": 1, "unit": "pc"},
+    {"key": "ginger", "name": "Fresh ginger, 2 cm piece", "short": "ginger", "amount": 1, "unit": "pc", "contains": ["root"],
+     "swap": {"root": {"name": "Dry ginger powder (sonth)", "short": "dry ginger powder", "note": "", "amount": 0.25, "unit": "tsp"}}},
     {"key": "cardamom", "name": "Green cardamom pods", "amount": 2, "unit": "pc", "whole": true},
     {"key": "masala", "name": "Chai masala (optional)", "note": "or 2 cloves and a small piece of cinnamon", "amount": 0.25, "unit": "tsp"}
   ],
@@ -36,10 +42,11 @@
       "title": "Crush the spices",
       "est": 120,
       "body": [
-        "Lightly crush the ginger and cardamom pods with a mortar and pestle, or the flat of a rolling pin.",
+        {"text": "Lightly crush the ginger and cardamom pods with a mortar and pestle, or the flat of a rolling pin.", "when": {"allows": "root"}},
+        {"text": "Lightly crack the cardamom pods with a mortar and pestle, or the flat of a rolling pin.", "when": {"avoids": "root"}},
         "Crushing releases much more flavour than slicing."
       ],
-      "look": "Ginger split and juicy; cardamom pods cracked open."
+      "look": "Cardamom pods cracked open, and the ginger split and juicy if you're using it."
     },
     {
       "id": "boil",
@@ -47,10 +54,11 @@
       "timer": 180,
       "range": "2–3 min",
       "body": [
-        "Put {amt:water} water in a saucepan with the crushed ginger and cardamom, and {amt:masala} chai masala if you're using it.",
+        {"text": "Put {amt:water} water in a saucepan with the crushed ginger and cardamom, and {amt:masala} chai masala if you're using it.", "when": {"allows": "root"}},
+        {"text": "Put {amt:water} water in a saucepan with the cardamom, {amt:ginger} {nm:ginger}, and {amt:masala} chai masala if you're using it.", "when": {"avoids": "root"}},
         "Bring it to a boil, then simmer for 2–3 minutes."
       ],
-      "look": "The water smells strongly of ginger and looks pale yellow."
+      "look": "The water smells strongly of the spices and looks pale yellow."
     },
     {
       "id": "tea",
@@ -68,7 +76,8 @@
       "timer": {"by": "strength", "regular": 180, "kadak": 300},
       "range": {"by": "strength", "regular": "2–3 min", "kadak": "4–5 min"},
       "body": [
-        "Pour in {amt:milk} milk and bring it back to a boil. Stay close: chai rises fast and boils over.",
+        {"text": "Pour in {amt:milk} milk and bring it back to a boil. Stay close: chai rises fast and boils over.", "when": {"allows": "dairy"}},
+        {"text": "Turn the heat to low, then pour in {amt:milk} {nm:milk}. Heat it gently until it just starts to bubble. Plant milk can split if it boils hard.", "when": {"avoids": "dairy"}},
         {"by": "strength",
          "regular": "When it rises, lower the heat and simmer for 2–3 minutes.",
          "kadak": "Let it rise, lower the heat until it settles, and repeat 3–4 times. Each boil makes it darker and stronger."}

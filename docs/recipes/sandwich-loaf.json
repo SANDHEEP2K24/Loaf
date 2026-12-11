@@ -1,7 +1,7 @@
 {
   "id": "sandwich-loaf",
   "num": 1,
-  "rev": 1,
+  "rev": 2,
   "title": "Sandwich loaf",
   "category": "Breads",
   "desc": "Soft sliced bread for a 20 cm loaf tin, with a high-protein MillD option.",
@@ -9,7 +9,7 @@
   "added": "2026-12-11",
   "tags": ["bread", "baking", "loaf", "millD", "high protein", "yeast"],
   "yield": {"base": 1, "min": 1, "max": 3, "step": 1, "unit": ["loaf", "loaves"], "note": "Each in its own 20 cm tin"},
-  "serving": {"unit": ["slice", "slices"], "perYield": 10},
+  "serving": {"unit": ["slice", "slices"], "perYield": 10, "portion": 2},
   "options": [
     {
       "id": "flour",
@@ -29,17 +29,20 @@
     "foilAt": {"by": "flour", "half": 15, "bread": 20, "full": 15}
   },
   "ingredients": [
-    {"key": "millD", "name": "MillD high-protein atta", "amount": {"by": "flour", "half": 175, "bread": 0, "full": 350}, "unit": "g", "cup": 125, "protein": 46},
-    {"key": "flour", "name": "Bread flour or maida", "amount": {"by": "flour", "half": 175, "bread": 350, "full": 0}, "unit": "g", "cup": 125, "protein": 11},
+    {"key": "millD", "name": "MillD high-protein atta", "amount": {"by": "flour", "half": 175, "bread": 0, "full": 350}, "unit": "g", "cup": 125, "protein": 46, "contains": ["gluten", "soy", "peanut"]},
+    {"key": "flour", "name": "Bread flour or maida", "amount": {"by": "flour", "half": 175, "bread": 350, "full": 0}, "unit": "g", "cup": 125, "protein": 11, "contains": ["gluten"]},
     {"key": "water", "name": "Lukewarm water", "note": {"by": "flour", "half": "about 38 °C; add up to {n} tbsp more if the dough is stiff", "bread": "about 38 °C: warm, not hot", "full": "about 38 °C; add up to {n} tbsp more if the dough is stiff"}, "amount": {"by": "flour", "half": 245, "bread": 225, "full": 260}, "unit": "ml"},
-    {"key": "yeast", "name": "Instant or active dry yeast", "amount": 5, "unit": "g", "tsp": 3.1},
+    {"key": "yeast", "name": "Instant or active dry yeast", "amount": 5, "unit": "g", "tsp": 3.1, "contains": ["yeast"]},
     {"key": "sugar", "name": "Sugar", "amount": 10, "unit": "g", "tsp": 4.2},
     {"key": "salt", "name": "Salt", "amount": 6, "unit": "g", "tsp": 6},
-    {"key": "butter", "name": "Butter, softened", "note": "or neutral oil", "amount": 20, "unit": "g", "tbsp": 14},
-    {"key": "grease", "name": "Oil or butter for greasing", "note": "bowl and tin", "amount": 1, "unit": "tbsp"}
+    {"key": "butter", "name": "Butter, softened", "short": "softened butter", "note": "or neutral oil", "amount": 20, "unit": "g", "tbsp": 14, "contains": ["dairy"],
+     "swap": {"dairy": {"name": "Neutral oil", "short": "oil", "note": "", "amount": 15, "tbsp": 13.6}}},
+    {"key": "grease", "name": "Oil or butter for greasing", "note": "bowl and tin", "amount": 1, "unit": "tbsp", "contains": ["dairy"],
+     "swap": {"dairy": {"name": "Oil for greasing"}}}
   ],
   "notes": [
-    {"text": "MillD soaks up more water than regular flour, so it gets extra water and a 15-minute rest before kneading. It contains **soy and peanut**, so mention that if you share the bread.", "when": {"flour": ["half", "full"]}}
+    {"text": "MillD soaks up more water than regular flour, so it gets extra water and a 15-minute rest before kneading. It contains **soy and peanut**, so mention that if you share the bread.", "when": {"flour": ["half", "full"]}},
+    {"text": "This bread is raised with yeast, which some Jains avoid.", "when": {"diet": "jain"}}
   ],
   "steps": [
     {
@@ -84,7 +87,7 @@
       "timer": {"by": "flour", "half": 720, "bread": 600, "full": 720},
       "range": {"by": "flour", "half": "10–12 min", "bread": "10 min", "full": "10–12 min"},
       "body": [
-        "Add {amt:butter} softened butter and squish it into the dough, then tip it onto a clean counter.",
+        "Add {amt:butter} {nm:butter} and work it into the dough, then tip it onto a clean counter.",
         "Push the dough away with the heel of your hand, fold it back, give it a quarter turn and repeat. It starts sticky: oil your hands instead of adding lots of flour."
       ],
       "look": {"by": "flour", "half": "Smooth and springy. MillD dough stays a little tacky and won't stretch as thin as plain dough, so stop once it's smooth.", "bread": "Smooth and springy. A small piece stretches thin enough to see light through without tearing.", "full": "Smooth and springy. MillD dough stays a little tacky and won't stretch as thin as plain dough, so stop once it's smooth."}

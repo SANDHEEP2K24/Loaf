@@ -210,6 +210,51 @@ nav.tabs button.on .pill{background:var(--soft);color:var(--accent)}
 nav.tabs .live{position:absolute;top:8px;left:calc(50% + 14px);width:9px;height:9px;border-radius:50%;background:var(--accent);border:2px solid var(--card);animation:pulse 1.4s infinite}
 #toast{position:fixed;left:50%;bottom:calc(86px + env(safe-area-inset-bottom));transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:11px 18px;border-radius:14px;font:600 14px/1.3 system-ui;opacity:0;pointer-events:none;transition:.25s;max-width:88vw;text-align:center;z-index:20}
 #toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Accounts & profile */
+.field{display:block;margin:0 0 14px}
+.field>span{display:block;font:700 13px/1.2 system-ui;color:var(--muted);margin:0 2px 7px}
+.input{width:100%;border:1.5px solid var(--line);background:var(--card);border-radius:14px;padding:13px 14px;font-size:16px;outline:none;color:var(--ink)}
+.input:focus{border-color:var(--accent)}
+.pw{position:relative}
+.pw .input{padding-right:66px}
+.pw button{position:absolute;right:6px;top:50%;transform:translateY(-50%);border:0;background:none;color:var(--accent);font:700 14px/1 system-ui;padding:10px}
+.auth{padding-top:4px}
+.auth h1{font-size:28px;line-height:1.2;margin:4px 0 8px}
+.auth .lead{color:var(--muted);margin:0 0 20px}
+.links{display:flex;flex-direction:column;align-items:center;gap:2px;margin-top:14px}
+.links .linkbtn{font-size:15px;padding:9px}
+.msg{margin:0 0 14px}
+.btn[disabled]{opacity:.65;pointer-events:none}
+.spin{width:18px;height:18px;border-radius:50%;border:2.5px solid currentColor;border-right-color:transparent;animation:rot .8s linear infinite}
+@keyframes rot{to{transform:rotate(360deg)}}
+.avatar{flex:none;width:56px;height:56px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font:700 24px/1 var(--serif)}
+.toggles{display:flex;flex-wrap:wrap;gap:8px}
+.tg{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:9px 14px;font:700 14px/1 system-ui;color:var(--ink)}
+.tg.on{background:var(--warn-soft);border-color:var(--warn);color:var(--warn)}
+.tg.pick.on{background:var(--soft);border-color:var(--accent);color:var(--ink)}
+.chip.warn{background:var(--warn-soft);border-color:var(--warn-soft);color:var(--warn)}
+.chip.ok{background:var(--good-soft);border-color:var(--good-soft);color:var(--good)}
+.opt.off{opacity:.6}
+.opt .why{display:block;font:700 12.5px/1.3 system-ui;color:var(--warn);margin-top:4px}
+.ing small.warn{color:var(--warn);font-weight:700}
+.ing small.swp{color:var(--good);font-weight:600}
+.goal{position:relative;margin-top:12px;font-size:13.5px;color:var(--muted)}
+.goal b{color:var(--ink)}
+.gbar{height:6px;background:var(--line);border-radius:6px;overflow:hidden;margin-top:6px}
+.gbar i{display:block;height:100%;background:var(--good);border-radius:6px}
+.list{padding:2px 16px}
+.list .li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0;border:0;border-bottom:1px solid var(--line);width:100%;background:none;text-align:left;color:var(--ink)}
+.list .li:last-child{border-bottom:0}
+.li .t{font-weight:700}
+.li.danger .t{color:var(--warn)}
+.sync{display:inline-flex;align-items:center;gap:6px;font:600 12.5px/1 system-ui;color:var(--muted)}
+.sync i{width:8px;height:8px;border-radius:50%;background:var(--good)}
+.sync.saving i{background:var(--accent);animation:pulse 1s infinite}
+.sync.offline i,.sync.error i{background:var(--warn)}
+.codebox{font:600 13px/1.4 ui-monospace,Menlo,monospace;word-break:break-all;background:var(--soft);border-radius:12px;padding:10px 12px;user-select:all;-webkit-user-select:all}
+nav.tabs button{font-size:11.5px}
+nav.tabs .pill{width:52px}
 </style>
 </head>
 <body>
@@ -254,7 +299,7 @@ function R(id){ var l = recipes(); for(var i = 0; i < l.length; i++) if(l[i].id 
 /* ---------- State ---------- */
 function migrate(o){
   if(!o || typeof o !== "object") return null;
-  if(o.v === 2) return o;
+  if(o.v >= 2) return o;
   var n = {v:2, fromV1:1, units:o.units || "g", keepAwake:o.keepAwake !== false, notifAsked:o.notifAsked || 0, fav:{}, prefs:{}, cook:{}, seen:{"sandwich-loaf":1}, seenInit:1};
   if(o.mode) n.prefs["sandwich-loaf"] = {opts:{flour:o.mode}, n:o.loaves || 1, checked:o.checked || {}};
   if(o.bake) n.cook["sandwich-loaf"] = {stepId:o.bake.stepId, t:o.bake.t || {}, dur:o.bake.dur || {}, banners:o.bake.banners || [], done:!!o.bake.done, started:o.bake.started || Date.now()};
@@ -262,7 +307,16 @@ function migrate(o){
 }
 var S;
 try{ S = migrate(JSON.parse(store.get("state") || "null")); }catch(e){ S = null; }
-S = Object.assign({v:2, units:"g", keepAwake:true, notifAsked:0, fav:{}, prefs:{}, cook:{}, seen:{}, cat:"All", hideInstall:false}, S || {});
+S = Object.assign({v:3, units:"g", keepAwake:true, notifAsked:0, fav:{}, prefs:{}, cook:{}, seen:{}, cat:"All", hideInstall:false, profile:null, welcomed:false, sync:{}}, S || {});
+if(S.v === 2){
+  /* 2.0 saved every recipe's default choices and quantity. Forget those so the new profile can pick. */
+  Object.keys(S.prefs).forEach(function(id){
+    var r = R(id), p = S.prefs[id]; if(!r || !p) return;
+    (r.options || []).forEach(function(o){ if(p.opts && p.opts[o.id] === (o["default"] || o.choices[0].id)) delete p.opts[o.id]; });
+    if(p.n != null) p.nSet = p.n !== r.yield.base;
+  });
+  S.v = 3;
+}
 if(!S.seenInit){ recipes().forEach(function(r){ S.seen[r.id] = 1; }); S.seenInit = 1; }
 function save(){ store.set("state", JSON.stringify(S)); }
 var Q = "";
@@ -309,21 +363,71 @@ function timeOfDay(ms){
   catch(e){ var d = new Date(ms); return d.getHours() + ":" + pad(d.getMinutes()); }
 }
 
+/* ---------- Profiles & diets ---------- */
+var DIET_INFO = {
+  vegetarian: {name:"Vegetarian", desc:"No meat, fish or eggs", avoid:["meat", "fish", "egg"]},
+  eggetarian: {name:"Eggetarian", desc:"Vegetarian, plus eggs", avoid:["meat", "fish"]},
+  nonveg: {name:"Non-vegetarian", desc:"Eats everything", avoid:[]},
+  vegan: {name:"Vegan", desc:"No meat, fish, eggs, dairy or honey", avoid:["meat", "fish", "egg", "dairy", "honey"]},
+  jain: {name:"Jain", desc:"Vegetarian, with no onion, garlic or root vegetables", avoid:["meat", "fish", "egg", "honey", "onion", "garlic", "root"]}
+};
+var ALLERGENS = [["peanut", "Peanut"], ["nuts", "Tree nuts"], ["dairy", "Milk"], ["egg", "Egg"], ["soy", "Soy"], ["gluten", "Gluten (wheat)"], ["sesame", "Sesame"]];
+var TAG_WORD = {meat:"meat", fish:"fish", egg:"egg", dairy:"dairy", honey:"honey", onion:"onion", garlic:"garlic", root:"root vegetables", peanut:"peanut", nuts:"tree nuts", soy:"soy", gluten:"gluten", sesame:"sesame", yeast:"yeast"};
+var SPICE = {mild:0.5, medium:1, hot:1.5};
+function newProfile(){ return {name:"", diet:"vegetarian", allergies:[], spice:"medium", servings:2, proteinGoal:0, showAll:false}; }
+function avoidSet(){
+  var p = S.profile, o = {};
+  if(!p) return o;
+  (DIET_INFO[p.diet] || DIET_INFO.nonveg).avoid.forEach(function(t){ o[t] = "diet"; });
+  (p.allergies || []).forEach(function(t){ o[t] = "allergy"; });
+  return o;
+}
+function cap(s){ s = String(s || ""); return s.charAt(0).toUpperCase() + s.slice(1); }
+function lowerFirst(s){ s = String(s || ""); return s.charAt(0).toLowerCase() + s.slice(1); }
+function dietWord(){ return S.profile ? DIET_INFO[S.profile.diet].name.toLowerCase() : ""; }
+
 /* ---------- Recipe engine ---------- */
 function prefsFor(r){
-  var p = S.prefs[r.id] || (S.prefs[r.id] = {opts:{}, n:r.yield.base, checked:{}});
+  var p = S.prefs[r.id] || (S.prefs[r.id] = {opts:{}, checked:{}});
   if(!p.opts) p.opts = {};
   if(!p.checked) p.checked = {};
-  (r.options || []).forEach(function(o){
-    var okChoice = o.choices.some(function(c){ return c.id === p.opts[o.id]; });
-    if(!okChoice) p.opts[o.id] = o["default"] || o.choices[0].id;
-  });
-  if(!(p.n >= r.yield.min && p.n <= r.yield.max)) p.n = r.yield.base;
   return p;
 }
+function mkCtx(r, opts, n){
+  var pr = S.profile;
+  return {r:r, opts:opts, n:n, scale:n / r.yield.base, avoid:avoidSet(), diet:pr ? pr.diet : null, spice:pr ? (SPICE[pr.spice] || 1) : 1};
+}
+function fullOpts(r, partial){
+  var o = Object.assign({}, partial);
+  (r.options || []).forEach(function(x){ if(!(x.id in o)) o[x.id] = x["default"] || x.choices[0].id; });
+  return o;
+}
+/* The choices in use: the person's own pick, otherwise the default, or the first choice that fits their profile. */
+function effOpts(r){
+  var p = prefsFor(r), out = {};
+  (r.options || []).forEach(function(o){
+    var ids = o.choices.map(function(c){ return c.id; });
+    if(p.opts[o.id] && ids.indexOf(p.opts[o.id]) >= 0){ out[o.id] = p.opts[o.id]; return; }
+    var def = o["default"] || ids[0];
+    out[o.id] = def;
+    if(!S.profile) return;
+    var clashes = function(c){ var t = Object.assign({}, out); t[o.id] = c; return conflictsOf(mkCtx(r, fullOpts(r, t), r.yield.base)).length; };
+    if(!clashes(def)) return;
+    for(var i = 0; i < ids.length; i++){ if(!clashes(ids[i])){ out[o.id] = ids[i]; return; } }
+  });
+  return out;
+}
+/* The quantity in use: the person's own pick, otherwise enough for the people in their profile, otherwise the recipe's base. */
+function effN(r, opts){
+  var p = prefsFor(r), y = r.yield;
+  if(p.nSet && p.n >= y.min && p.n <= y.max) return p.n;
+  var per = S.profile && S.profile.servings && y.perPerson ? pick(y.perPerson, {opts:opts}) : 0;
+  if(per){ var n = Math.round(S.profile.servings * per / y.step) * y.step; return Math.min(y.max, Math.max(y.min, n)); }
+  return y.base;
+}
 function ctx(r, over){
-  var p = prefsFor(r);
-  return {r:r, opts:Object.assign({}, p.opts, over || {}), n:p.n, scale:p.n / r.yield.base};
+  var o = Object.assign({}, effOpts(r), over || {});
+  return mkCtx(r, o, effN(r, o));
 }
 function pick(v, C){
   var g = 0;
@@ -333,10 +437,13 @@ function pick(v, C){
 function ok(w, C){
   if(!w) return true;
   for(var k in w){
-    var val = w[k];
+    var val = w[k], arr = Array.isArray(val) ? val : [val];
     if(k === "nMin"){ if(C.n < val) return false; }
     else if(k === "nMax"){ if(C.n > val) return false; }
-    else { var arr = Array.isArray(val) ? val : [val]; if(arr.indexOf(C.opts[k]) < 0) return false; }
+    else if(k === "avoids"){ if(!arr.some(function(t){ return C.avoid && C.avoid[t]; })) return false; }
+    else if(k === "allows"){ if(arr.some(function(t){ return C.avoid && C.avoid[t]; })) return false; }
+    else if(k === "diet"){ if(arr.indexOf(C.diet) < 0) return false; }
+    else if(arr.indexOf(C.opts[k]) < 0) return false;
   }
   return true;
 }
@@ -347,18 +454,47 @@ function fill(s, C, plain){
   if(!plain) s = esc(s);
   s = s.replace(/\{var:([^}]+)\}/g, function(_, k){ var v = pick((C.r.vars || {})[k], C); return v == null ? "" : plain ? String(v) : esc(String(v)); });
   s = s.replace(/\{amt:([^}]+)\}/g, function(_, k){ var i = ingByKey(C, k); if(!i) return ""; var a = fmtIng(i).main; return plain ? a : "<b>" + esc(a) + "</b>"; });
+  s = s.replace(/\{nm:([^}]+)\}/g, function(_, k){ var i = ingByKey(C, k); if(!i) return ""; var nm = i.short || lowerFirst(i.name); return plain ? nm : esc(nm); });
   s = s.replace(/\{pl:([^|}]*)\|([^}]*)\}/g, function(_, a, b){ return C.n > 1 ? b : a; });
   s = s.replace(/\{unit\}/g, function(){ return unitWord(C.r.yield.unit, C, C.n); });
   return plain ? s.replace(/\*\*/g, "") : s.replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>");
 }
+/* Ingredients after options, scaling, spice level and swaps for the person's diet and allergies. */
 function ings(C){
   if(C._ings) return C._ings;
-  C._ings = (C.r.ingredients || []).filter(function(i){ return ok(i.when, C); }).map(function(i){
-    var a = pick(i.amount, C), note = pick(i.note, C);
-    return {key:i.key, name:pick(i.name, C), note:note ? String(note).replace(/\{n\}/g, String(C.n)) : "", unit:i.unit,
-            amt:a == null ? null : a * C.scale, cup:i.cup, tsp:i.tsp, tbsp:i.tbsp, whole:i.whole};
-  }).filter(function(i){ return i.unit === "taste" || (i.amt != null && i.amt > 0); });
-  return C._ings;
+  var out = [], skipped = [];
+  (C.r.ingredients || []).forEach(function(i){
+    if(!ok(i.when, C)) return;
+    var a = pick(i.amount, C);
+    if(i.unit !== "taste" && !(a > 0)) return;
+    var note = pick(i.note, C);
+    var x = {key:i.key, name:pick(i.name, C), short:i.short || null, note:note ? String(note).replace(/\{n\}/g, String(C.n)) : "", unit:i.unit, base:a,
+             cup:i.cup, tsp:i.tsp, tbsp:i.tbsp, whole:i.whole, protein:i.protein, contains:i.contains || [], spice:!!i.spice, warn:[], from:null};
+    var clash = x.contains.filter(function(t){ return C.avoid[t]; });
+    for(var k = 0; k < clash.length && i.swap; k++){
+      var alts = i.swap[clash[k]]; if(!alts) continue;
+      alts = Array.isArray(alts) ? alts : [alts];
+      var alt = null;
+      for(var j = 0; j < alts.length; j++){ if(!(alts[j].contains || []).some(function(t){ return C.avoid[t]; })){ alt = alts[j]; break; } }
+      if(!alt) continue;
+      if(alt.skip){ skipped.push(x.short || lowerFirst(x.name)); x = null; break; }
+      var fromShort = x.short || lowerFirst(x.name);
+      if(alt.unit && alt.unit !== x.unit){ x.cup = alt.cup; x.tsp = alt.tsp; x.tbsp = alt.tbsp; x.whole = alt.whole; }
+      ["name", "short", "unit", "cup", "tsp", "tbsp", "protein", "whole"].forEach(function(f){ if(alt[f] !== undefined) x[f] = alt[f]; });
+      if(alt.short === undefined) x.short = null;
+      if(alt.amount !== undefined) x.base = pick(alt.amount, C);
+      if(alt.note !== undefined) x.note = alt.note;
+      x.contains = alt.contains || [];
+      x.from = clash[k]; x.fromShort = fromShort;
+      break;
+    }
+    if(!x) return;
+    x.contains.forEach(function(t){ if(C.avoid[t]) x.warn.push({tag:t, kind:C.avoid[t]}); });
+    x.amt = x.base == null ? null : x.base * C.scale * (x.spice ? C.spice : 1);
+    out.push(x);
+  });
+  C._ings = out; C._skipped = skipped;
+  return out;
 }
 function ingByKey(C, k){ var l = ings(C); for(var i = 0; i < l.length; i++) if(l[i].key === k) return l[i]; return null; }
 function fmtIng(i){
@@ -374,15 +510,27 @@ function fmtIng(i){
 }
 function proteinPer(C){
   var tot = 0, has = false;
-  (C.r.ingredients || []).forEach(function(i){
-    if(!i.protein || !ok(i.when, C)) return;
-    var a = pick(i.amount, C); if(!a) return;
-    has = true;
-    tot += i.unit === "pc" ? a * C.scale * i.protein : a * C.scale * i.protein / 100;
+  ings(C).forEach(function(i){
+    if(!i.protein || !i.amt) return;
+    if(i.unit === "pc"){ tot += i.amt * i.protein; has = true; }
+    else if(i.unit === "g" || i.unit === "ml"){ tot += i.amt * i.protein / 100; has = true; }
   });
   if(!has) return null;
   return tot / (C.n * (C.r.serving ? C.r.serving.perYield : 1));
 }
+/* Things in the recipe that clash with the person's diet or allergies and have no swap. */
+function conflictsOf(C){
+  var seen = {}, out = [];
+  ings(C).forEach(function(i){ i.warn.forEach(function(w){ if(!seen[w.tag]){ seen[w.tag] = 1; out.push(w); } }); });
+  return out;
+}
+function conflictLabel(w){ return "Contains " + TAG_WORD[w.tag]; }
+function recipeState(r){
+  var C = ctx(r), cf = conflictsOf(C);
+  return {C:C, diet:cf.filter(function(w){ return w.kind === "diet"; }), allergy:cf.filter(function(w){ return w.kind === "allergy"; }),
+          adapted:ings(C).some(function(i){ return i.from; }) || (C._skipped || []).length > 0};
+}
+function shown(r){ return !S.profile || S.profile.showAll || !recipeState(r).diet.length; }
 function servingWord(C, n){ return C.r.serving ? unitWord(C.r.serving.unit, C, n) : "serving"; }
 function stepsOf(C){
   if(C._steps) return C._steps;
@@ -574,7 +722,9 @@ var IC = {
   back:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>',
   share:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.4M8.2 13.2l7.6 4.4"/></svg>',
   down:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v12M7 11l5 5 5-5M4.5 20.5h15"/></svg>',
-  phone:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>'
+  phone:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>',
+  user:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>',
+  mail:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>'
 };
 var CAT_ART = {
   Breads:'<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M8 40V24c0-9 7-15 16-15s16 6 16 15v16a2.5 2.5 0 0 1-2.5 2.5h-27A2.5 2.5 0 0 1 8 40Z" fill="currentColor" opacity=".9"/><path d="M16 21l3.5 4.5M23 18.5l3.5 5M30 21l3 4.5" stroke="var(--soft)" stroke-width="2.6" stroke-linecap="round"/></svg>',
@@ -587,12 +737,13 @@ function catArt(c){ return CAT_ART[c] || CAT_ART.Mains; }
 var LOGO = CAT_ART.Breads;
 
 /* ---------- Routing ---------- */
+var AUTH_ROUTES = {welcome:1, signin:1, signup:1, link:1, forgot:1, finish:1, "delete":1};
+var NAMED = ["cooking", "saved", "profile", "welcome", "signin", "signup", "link", "forgot", "finish", "setup", "delete"];
 function route(){
   var h = location.hash.replace(/^#\/?/, ""), p = h.split("/");
   if(p[0] === "r" && R(p[1])) return {name:"recipe", id:p[1]};
   if(p[0] === "cook" && R(p[1])) return {name:"cook", id:p[1]};
-  if(p[0] === "cooking") return {name:"cooking"};
-  if(p[0] === "saved") return {name:"saved"};
+  if(NAMED.indexOf(p[0]) >= 0) return {name:p[0]};
   return {name:"home"};
 }
 function go(hash, replace){
@@ -600,18 +751,25 @@ function go(hash, replace){
   if(replace) location.replace(hash); else location.hash = hash;
 }
 window.addEventListener("hashchange", function(){ render(true); });
+function needsWelcome(){ return !S.profile && !AUTH && !S.welcomed && !activeIds().length; }
 function parentOf(rt){
-  if(rt.name === "cook") return "#/r/" + rt.id;
-  if(rt.name === "recipe" || rt.name === "cooking" || rt.name === "saved") return "#/";
+  var n = rt.name;
+  if(n === "cook") return "#/r/" + rt.id;
+  if(n === "recipe" || n === "cooking" || n === "saved" || n === "profile" || n === "finish") return "#/";
+  if(n === "delete") return "#/profile";
+  if(n === "signin" || n === "signup" || n === "link" || n === "forgot") return needsWelcome() ? "#/welcome" : AUTH ? "#/" : "#/profile";
+  if(n === "setup") return S.profile ? "#/profile" : AUTH ? "#/" : "#/welcome";
   return null;
 }
 
 /* ---------- Views: home ---------- */
 function recipeCard(r){
-  var C = ctx(r), p = proteinPer(C), isNew = !S.seen[r.id];
+  var st = recipeState(r), C = st.C, p = proteinPer(C), isNew = !S.seen[r.id];
+  var warn = st.diet.concat(st.allergy).map(function(w){ return '<span class="chip sm warn">' + esc(conflictLabel(w)) + "</span>"; }).join("");
   return '<div class="rcard" data-a="go" data-v="#/r/' + r.id + '" role="link" tabindex="0"><div class="thumb">' + catArt(r.category) + '</div><div class="rc-body">' +
-    '<div class="rc-cat">' + esc(r.category) + (isNew ? ' <span class="newb">NEW</span>' : "") + '</div><div class="rc-title">' + esc(r.title) + '</div><div class="rc-desc">' + esc(r.desc) + '</div>' +
-    '<div class="rc-meta"><span class="chip sm">' + fmtDur(totalTime(C)) + "</span>" + (p != null ? '<span class="chip sm">≈ ' + Math.round(p) + " g protein / " + esc(servingWord(C, 1)) + "</span>" : "") +
+    '<div class="rc-cat">' + esc(r.category) + (isNew ? ' <span class="newb">NEW</span>' : "") + '</div><div class="rc-title">' + esc(r.title) + '</div><div class="rc-desc">' + esc(r.desc) + "</div>" +
+    '<div class="rc-meta"><span class="chip sm">' + fmtDur(totalTime(C)) + "</span>" + (p != null ? '<span class="chip sm">≈ ' + Math.round(p) + " g protein / " + esc(servingWord(C, 1)) + "</span>" : "") + warn +
+    (!warn && st.adapted ? '<span class="chip sm ok">Adapted for you</span>' : "") +
     (sess(r.id) && !sess(r.id).done ? '<span class="chip sm acc">Cooking</span>' : "") + "</div></div>" +
     '<button class="heart' + (S.fav[r.id] ? " on" : "") + '" data-a="fav" data-v="' + r.id + '" aria-label="Save">' + IC.heart + "</button></div>";
 }
@@ -622,9 +780,13 @@ function matches(r){
   return Q.toLowerCase().split(/\s+/).every(function(w){ return hay.indexOf(w) >= 0; });
 }
 function listHtml(){
-  var l = recipes().filter(matches);
+  var l = recipes().filter(matches), vis = l.filter(shown), hidden = l.length - vis.length;
   if(!l.length) return '<p class="muted center" style="margin-top:30px">No recipes match “' + esc(Q) + '”.</p>';
-  return l.map(recipeCard).join("");
+  var h = vis.map(recipeCard).join("");
+  if(!vis.length) h += '<p class="muted center" style="margin-top:30px">None of these fit your ' + esc(dietWord()) + " diet yet.</p>";
+  if(hidden) h += '<p class="small muted center" style="margin-top:16px">' + hidden + (hidden === 1 ? " recipe is hidden because it doesn't" : " recipes are hidden because they don't") +
+                  " fit your " + esc(dietWord()) + ' diet. <button class="linkbtn" data-a="pShowAll">Show</button></p>';
+  return h;
 }
 function cookingCards(){
   return activeIds().map(function(rid){
@@ -686,27 +848,67 @@ function viewCooking(){
 }
 
 /* ---------- Views: recipe ---------- */
+function goalLine(r, C, prot){
+  var g = S.profile && S.profile.proteinGoal;
+  if(!g || prot == null) return "";
+  var por = pick(r.serving && r.serving.portion, C) || 1, amt = prot * por, pct = Math.round(amt / g * 100);
+  return '<div class="goal">' + (por === 1 ? "One " + esc(servingWord(C, 1)) : esc(por + " " + servingWord(C, por))) + " ≈ <b>" + Math.round(amt) + " g protein</b>, " +
+         pct + "% of your " + g + ' g daily goal.<div class="gbar"><i style="width:' + Math.min(100, pct) + '%"></i></div></div>';
+}
+function betterChoice(r, C){
+  return (r.options || []).some(function(o){
+    return o.choices.some(function(c){ if(c.id === C.opts[o.id]) return false; var x = {}; x[o.id] = c.id; return !conflictsOf(ctx(r, x)).length; });
+  });
+}
+function profileNotes(r, C){
+  if(!S.profile) return "";
+  var h = "", warns = conflictsOf(C), list = ings(C), bits = [];
+  if(warns.length){
+    h += '<div class="note warn" style="margin-top:12px">' + IC.info + "<div>" + warns.map(function(w){
+      return "Contains <b>" + esc(TAG_WORD[w.tag]) + "</b>, " + (w.kind === "allergy" ? "which you're allergic to" : "which isn't part of your " + esc(dietWord()) + " diet");
+    }).join(". ") + "." + (betterChoice(r, C) ? " Another option below fits your profile." : "") + "</div></div>";
+  }
+  var seen = {};
+  list.forEach(function(i){
+    if(!i.from) return;
+    var neu = i.short || lowerFirst(i.name), old = String(i.fromShort || ""), head = neu.split(/[ ,]/)[0].toLowerCase();
+    if(seen[i.from + ":" + head]) return; seen[i.from + ":" + head] = 1;
+    var parts = old.split(/\s+or\s+/), same = function(x){ return x.toLowerCase().split(/[ ,]/)[0] === head; };
+    /* "oil or ghee" becoming "oil" reads better as "no ghee" */
+    if(parts.length > 1 && parts.some(same)) bits.push("no " + esc(parts.filter(function(x){ return !same(x); }).map(function(x){ return x.split(",")[0].trim(); }).join(" or ")));
+    else bits.push("<b>" + esc(neu) + "</b> instead of " + esc(old));
+  });
+  (C._skipped || []).forEach(function(x){ var t = "no " + esc(String(x).split(",")[0]); if(bits.indexOf(t) < 0) bits.push(t); });
+  if(S.profile.spice !== "medium" && list.some(function(i){ return i.spice; })) bits.push("chillies set to <b>" + esc(S.profile.spice) + "</b>");
+  if(bits.length) h += '<div class="note" style="margin-top:12px">' + IC.check + "<div>Adjusted for your profile: " + bits.join(", ") + '. <button class="linkbtn" data-a="go" data-v="#/profile">Edit profile</button></div></div>';
+  return h;
+}
 function viewRecipe(r){
   var C = ctx(r), p = prefsFor(r), prot = proteinPer(C), se = sess(r.id), h = "";
+  var tot = C.n * (r.serving ? r.serving.perYield : 1);
   h += '<div class="crumb"><button class="back" data-a="go" data-v="#/">' + IC.back + 'Recipes</button><button class="heart' + (S.fav[r.id] ? " on" : "") + '" data-a="fav" data-v="' + r.id + '" aria-label="Save">' + IC.heart + "</button></div>";
   h += '<div class="card hero"><div class="art">' + catArt(r.category) + '</div><div class="kicker">' + esc(r.kicker || r.category) + "</div><h1>" + esc(r.title) + '</h1><p class="desc">' + esc(r.desc) + "</p>" +
-       '<div class="facts"><span class="chip">' + fmtDur(totalTime(C)) + ' total</span><span class="chip">' + C.n * (r.serving ? r.serving.perYield : 1) + " " + esc(servingWord(C, C.n * (r.serving ? r.serving.perYield : 1))) + "</span>" +
-       (prot != null ? '<span class="chip acc">≈ ' + Math.round(prot) + " g protein / " + esc(servingWord(C, 1)) + "</span>" : "") + "</div></div>";
+       '<div class="facts"><span class="chip">' + fmtDur(totalTime(C)) + ' total</span><span class="chip">' + tot + " " + esc(servingWord(C, tot)) + "</span>" +
+       (prot != null ? '<span class="chip acc">≈ ' + Math.round(prot) + " g protein / " + esc(servingWord(C, 1)) + "</span>" : "") + "</div>" + goalLine(r, C, prot) + "</div>";
+  h += profileNotes(r, C);
 
   (r.options || []).forEach(function(o){
-    var vals = o.choices.map(function(c){ var o2 = {}; o2[o.id] = c.id; var v = proteinPer(ctx(r, o2)); return v == null ? null : Math.round(v); });
-    var showP = vals.some(function(v){ return v != null && v !== vals[0]; });
+    var per = o.choices.map(function(c){ var x = {}; x[o.id] = c.id; var Cx = ctx(r, x), v = proteinPer(Cx); return {C:Cx, prot:v == null ? null : Math.round(v), clash:conflictsOf(Cx)}; });
+    var showP = per.some(function(v){ return v.prot != null && v.prot !== per[0].prot; });
     h += '<div class="label"><span>' + esc(o.label) + "</span></div>";
     o.choices.forEach(function(c, j){
-      h += '<button class="opt' + (C.opts[o.id] === c.id ? " on" : "") + '" data-a="opt" data-v="' + o.id + ":" + c.id + '"><span class="radio"></span><span style="flex:1;min-width:0">' +
-           '<span class="t">' + esc(c.name) + (c.recommended ? ' <span class="badge">Recommended</span>' : "") + '</span><span class="d">' + esc(c.desc || "") + "</span></span>" +
-           (showP && vals[j] != null ? '<span class="p">' + vals[j] + " g<small>protein/" + esc(servingWord(ctx(r, (function(){ var x = {}; x[o.id] = c.id; return x; })()), 1)) + "</small></span>" : "") + "</button>";
+      var on = C.opts[o.id] === c.id, cl = per[j].clash;
+      h += '<button class="opt' + (on ? " on" : "") + (cl.length && !on ? " off" : "") + '" data-a="opt" data-v="' + o.id + ":" + c.id + '"><span class="radio"></span><span style="flex:1;min-width:0">' +
+           '<span class="t">' + esc(c.name) + (c.recommended && !cl.length ? ' <span class="badge">Recommended</span>' : "") + '</span><span class="d">' + esc(c.desc || "") + "</span>" +
+           (cl.length ? '<span class="why">' + cl.map(function(w){ return esc(conflictLabel(w)); }).join(" · ") + "</span>" : "") + "</span>" +
+           (showP && per[j].prot != null ? '<span class="p">' + per[j].prot + " g<small>protein/" + esc(servingWord(per[j].C, 1)) + "</small></span>" : "") + "</button>";
     });
   });
 
-  var y = r.yield;
+  var y = r.yield, auto = !p.nSet && S.profile && y.perPerson;
   h += '<div class="label"><span>How many</span></div><div class="card row" style="padding:12px 16px"><div><div style="font-weight:700">' + C.n + " " + esc(unitWord(y.unit, C, C.n)) + "</div>" +
-       (y.note ? '<div class="small muted">' + esc(y.note) + "</div>" : "") + '</div><div class="stepper"><button data-a="n" data-v="-1" aria-label="Fewer"' + (C.n - y.step < y.min ? " disabled" : "") + ">−</button>" +
+       (auto ? '<div class="small muted">For ' + S.profile.servings + (S.profile.servings === 1 ? " person" : " people") + ", from your profile</div>" : y.note ? '<div class="small muted">' + esc(y.note) + "</div>" : "") +
+       '</div><div class="stepper"><button data-a="n" data-v="-1" aria-label="Fewer"' + (C.n - y.step < y.min ? " disabled" : "") + ">−</button>" +
        '<span class="n">' + C.n + '</span><button data-a="n" data-v="1" aria-label="More"' + (C.n + y.step > y.max ? " disabled" : "") + ">+</button></div></div>";
 
   var list = ings(C), hasAlt = list.some(function(i){ return i.unit === "g" ? (i.cup || i.tsp || i.tbsp) : i.unit === "ml"; });
@@ -715,6 +917,8 @@ function viewRecipe(r){
   list.forEach(function(i){
     var a = fmtIng(i), on = !!p.checked[i.key]; if(on) any = true;
     h += '<button class="ing' + (on ? " on" : "") + '" data-a="check" data-v="' + i.key + '"><span class="box"></span><span class="nm"><span>' + esc(i.name) + "</span>" + (i.note ? "<small>" + esc(i.note) + "</small>" : "") +
+         (i.from ? '<small class="swp">Instead of ' + esc(i.fromShort) + "</small>" : "") +
+         (i.warn.length ? '<small class="warn">' + i.warn.map(function(w){ return esc(conflictLabel(w)) + (w.kind === "allergy" ? " · your allergy" : ""); }).join(" · ") + "</small>" : "") +
          '</span><span class="amt">' + esc(a.main) + (a.alt ? "<small>" + esc(a.alt) + "</small>" : "") + "</span></button>";
   });
   h += "</div>";
@@ -737,7 +941,7 @@ function viewRecipe(r){
            tp.items.map(function(x){ return "<li>" + fill(x, C) + "</li>"; }).join("") + "</ul></div></details>";
     });
   }
-  if(prot != null) h += '<p class="tiny muted center" style="margin-top:16px">Protein is an estimate from typical values for each ingredient.</p>';
+  if(prot != null) h += '<p class="tiny muted center" style="margin-top:16px">Protein is an estimate from typical values for each ingredient.' + (S.profile && S.profile.allergies.length ? " Allergy warnings come from the recipe, so always check labels too." : "") + "</p>";
   return h;
 }
 
@@ -818,12 +1022,19 @@ function readyText(r, se){ return "Ready ≈ " + timeOfDay(Date.now() + remainin
 var lastRoute = "";
 function render(scrollTop){
   var rt = route(), key = rt.name + ":" + (rt.id || ""), v = document.getElementById("view");
+  var MAIN = {home:1, recipe:1, cook:1, cooking:1, saved:1, profile:1};
+  if(MAIN[rt.name] && needsWelcome()){ go("#/welcome", true); return; }
+  if(key !== lastRoute) resetForm(rt);
   var focusQ = document.activeElement && document.activeElement.id === "q";
   if(rt.name === "recipe" && !S.seen[rt.id]){ S.seen[rt.id] = 1; save(); }
-  v.innerHTML = rt.name === "recipe" ? viewRecipe(R(rt.id)) : rt.name === "cook" ? viewCook(R(rt.id)) : rt.name === "cooking" ? viewCooking() : rt.name === "saved" ? viewSaved() : viewHome();
+  var VIEWS = {cooking:viewCooking, saved:viewSaved, profile:viewProfile, welcome:viewWelcome, signin:viewSignin, signup:viewSignup, link:viewLink,
+               forgot:viewForgot, finish:viewFinish, setup:viewSetup, "delete":viewDelete};
+  v.innerHTML = rt.name === "recipe" ? viewRecipe(R(rt.id)) : rt.name === "cook" ? viewCook(R(rt.id)) : VIEWS[rt.name] ? VIEWS[rt.name]() : viewHome();
   if(focusQ){ var q = document.getElementById("q"); if(q){ q.focus(); try{ q.setSelectionRange(q.value.length, q.value.length); }catch(e){} } }
-  var tabOf = rt.name === "cook" || rt.name === "cooking" ? "cooking" : rt.name === "saved" ? "saved" : "home";
-  var tabs = [["home", "#/", "Recipes", IC.book], ["cooking", "#/cooking", "Cooking", IC.timer], ["saved", "#/saved", "Saved", IC.heart]];
+  var bare = AUTH_ROUTES[rt.name] || (rt.name === "setup" && !S.profile);
+  document.querySelector("nav.tabs").style.display = bare ? "none" : "";
+  var tabOf = rt.name === "cook" || rt.name === "cooking" ? "cooking" : rt.name === "saved" ? "saved" : rt.name === "profile" || rt.name === "setup" ? "profile" : "home";
+  var tabs = [["home", "#/", "Recipes", IC.book], ["cooking", "#/cooking", "Cooking", IC.timer], ["saved", "#/saved", "Saved", IC.heart], ["profile", "#/profile", "Profile", IC.user]];
   var running = !!runningTimer();
   document.getElementById("tabs").innerHTML = tabs.map(function(x){
     return '<button class="' + (tabOf === x[0] ? "on" : "") + '" data-a="go" data-v="' + x[1] + '"><span class="pill">' + x[3] + "</span>" + x[2] +
@@ -897,7 +1108,7 @@ var ACT = {
     if(rt.name !== "cook" || rt.id !== v){ go("#/cook/" + v); }
     setTimeout(function(){ var el = document.querySelector(".timer"); if(el) el.scrollIntoView({behavior:"smooth", block:"center"}); }, 60);
   },
-  fav: function(v){ if(S.fav[v]) delete S.fav[v]; else { S.fav[v] = 1; toast("Saved"); } save(); render(); },
+  fav: function(v){ if(S.fav[v]) delete S.fav[v]; else { S.fav[v] = 1; toast("Saved"); } save(); markDirty(); render(); },
   cat: function(v){ S.cat = v; save(); render(); },
   hideInstall: function(){ S.hideInstall = true; save(); render(); },
   hideWebNote: function(){ S.hideWebNote = true; save(); render(); },
@@ -909,9 +1120,9 @@ var ACT = {
       navigator.clipboard.writeText(text).then(function(){ toast("Link copied"); }, function(){ toast(SITE); });
     }catch(e){ toast(SITE); }
   },
-  opt: function(v){ var r = R(route().id), p = prefsFor(r), a = parts(v); p.opts[a[0]] = a[1]; save(); render(); },
-  n: function(v){ var r = R(route().id), p = prefsFor(r), y = r.yield; p.n = Math.min(y.max, Math.max(y.min, p.n + (+v) * y.step)); save(); render(); },
-  units: function(v){ S.units = v; save(); render(); },
+  opt: function(v){ var r = R(route().id), p = prefsFor(r), a = parts(v); p.opts[a[0]] = a[1]; save(); markDirty(); render(); },
+  n: function(v){ var r = R(route().id), p = prefsFor(r), y = r.yield, cur = ctx(r).n; p.n = Math.min(y.max, Math.max(y.min, cur + (+v) * y.step)); p.nSet = true; save(); markDirty(); render(); },
+  units: function(v){ S.units = v; save(); markDirty(); render(); },
   check: function(v){ var p = prefsFor(R(route().id)); p.checked[v] = !p.checked[v]; save(); render(); },
   uncheck: function(){ prefsFor(R(route().id)).checked = {}; save(); render(); },
   start: function(v){ startCooking(v); },
@@ -954,29 +1165,621 @@ document.addEventListener("click", function(e){
   fn(el.getAttribute("data-v"), el);
 });
 document.addEventListener("input", function(e){
-  if(e.target.id !== "q") return;
-  Q = e.target.value.trim();
-  var l = document.getElementById("list"); if(l) l.innerHTML = listHtml();
+  var t = e.target;
+  if(t.id === "q"){ Q = t.value.trim(); var l = document.getElementById("list"); if(l) l.innerHTML = listHtml(); return; }
+  var f = t.getAttribute && t.getAttribute("data-f"); if(f) FORM[f] = t.value;
 });
 document.addEventListener("keydown", function(e){
   if((e.key === "Enter" || e.key === " ") && e.target.classList && e.target.classList.contains("rcard")){ e.preventDefault(); e.target.click(); }
 });
 
+/* ---------- Accounts (Firebase Authentication + Firestore, over their REST APIs) ---------- */
+var RAW = "https://raw.githubusercontent.com/SANDHEEP2K24/Loaf/main/";
+var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+var AUTH = null;
+try{ AUTH = JSON.parse(store.get("auth") || "null"); }catch(e){ AUTH = null; }
+if(AUTH && !(AUTH.uid && AUTH.refreshToken)) AUTH = null;
+var FORM = {}, BUSY = "", FINISH = null, SYNC = "ok", SYNC_ERR = "";
+function FBC(){
+  var c = window.LOAF_FB_CONFIG || DATA.firebase;
+  return c && c.apiKey && c.projectId ? c : null;
+}
+function FBH(){
+  return Object.assign({auth:"https://identitytoolkit.googleapis.com/v1/", token:"https://securetoken.googleapis.com/v1/token", fs:"https://firestore.googleapis.com/v1/"},
+                       window.LOAF_FB_HOSTS || {});
+}
+function saveAuth(){ store.set("auth", AUTH ? JSON.stringify(AUTH) : ""); }
+function fbErr(code, status){ var e = new Error(code); e.code = code; e.status = status || 0; return e; }
+async function http(url, opts){
+  var res, txt, data = {};
+  try{ res = await fetch(url, opts); txt = await res.text(); }catch(e){ throw fbErr("NETWORK"); }
+  try{ data = txt ? JSON.parse(txt) : {}; }catch(e){ data = {}; }
+  if(!res.ok){
+    var er = data.error || {}, m = typeof er === "string" ? er : (er.message || ""), code;
+    if(/API key not valid/i.test(m)) code = "API_KEY_INVALID";
+    else if(er.status && !/^[A-Z_]+( :|$)/.test(m)) code = er.status;
+    else code = String(m || er.status || "HTTP_" + res.status).split(/[ :]/)[0];
+    throw fbErr(code, res.status);
+  }
+  return data;
+}
+function idt(method, body){
+  return http(FBH().auth + "accounts:" + method + "?key=" + encodeURIComponent(FBC().apiKey), {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(body)});
+}
+function setSession(d, fresh){
+  var uid = d.localId || d.user_id;
+  var keep = AUTH && AUTH.uid === uid ? AUTH : {};
+  AUTH = Object.assign({}, keep, {uid:uid, email:d.email || keep.email, idToken:d.idToken || d.id_token, refreshToken:d.refreshToken || d.refresh_token,
+                                  exp:Date.now() + ((+(d.expiresIn || d.expires_in) || 3600) - 120) * 1000});
+  if(fresh) AUTH.signedInAt = Date.now();
+  saveAuth();
+}
+var refreshing = null;
+async function token(){
+  if(!AUTH) throw fbErr("SIGNED_OUT");
+  if(AUTH.exp > Date.now()) return AUTH.idToken;
+  if(!refreshing){
+    refreshing = http(FBH().token + "?key=" + encodeURIComponent(FBC().apiKey), {method:"POST", headers:{"Content-Type":"application/x-www-form-urlencoded"},
+                                                                                  body:"grant_type=refresh_token&refresh_token=" + encodeURIComponent(AUTH.refreshToken)})
+      .then(function(d){ setSession(d); refreshing = null; }, function(e){ refreshing = null; throw e; });
+  }
+  await refreshing;
+  return AUTH.idToken;
+}
+function sessionDead(e){ return ["TOKEN_EXPIRED", "INVALID_REFRESH_TOKEN", "USER_NOT_FOUND", "USER_DISABLED", "INVALID_ID_TOKEN", "SIGNED_OUT", "UNAUTHENTICATED"].indexOf(e.code) >= 0; }
+
+/* Firestore stores the profile as typed fields. */
+function fsEnc(v){
+  if(v === null || v === undefined) return {nullValue:null};
+  if(typeof v === "boolean") return {booleanValue:v};
+  if(typeof v === "number") return Number.isInteger(v) ? {integerValue:String(v)} : {doubleValue:v};
+  if(typeof v === "string") return {stringValue:v};
+  if(Array.isArray(v)) return {arrayValue:v.length ? {values:v.map(fsEnc)} : {}};
+  var f = {}; Object.keys(v).forEach(function(k){ f[k] = fsEnc(v[k]); });
+  return {mapValue:{fields:f}};
+}
+function fsDec(x){
+  if(!x) return null;
+  if("stringValue" in x) return x.stringValue;
+  if("integerValue" in x) return +x.integerValue;
+  if("doubleValue" in x) return x.doubleValue;
+  if("booleanValue" in x) return x.booleanValue;
+  if("nullValue" in x) return null;
+  if("timestampValue" in x) return Date.parse(x.timestampValue);
+  if("arrayValue" in x) return (x.arrayValue.values || []).map(fsDec);
+  if("mapValue" in x){ var o = {}, f = x.mapValue.fields || {}; Object.keys(f).forEach(function(k){ o[k] = fsDec(f[k]); }); return o; }
+  return null;
+}
+function docUrl(){ return FBH().fs + "projects/" + encodeURIComponent(FBC().projectId) + "/databases/(default)/documents/profiles/" + encodeURIComponent(AUTH.uid); }
+async function fsGet(){
+  try{ var d = await http(docUrl(), {headers:{Authorization:"Bearer " + await token()}}); return fsDec({mapValue:{fields:d.fields || {}}}); }
+  catch(e){ if(e.status === 404) return null; throw e; }
+}
+async function fsPut(obj){
+  var f = fsEnc(obj).mapValue.fields;
+  await http(docUrl(), {method:"PATCH", headers:{Authorization:"Bearer " + await token(), "Content-Type":"application/json"}, body:JSON.stringify({fields:f})});
+}
+async function fsDelete(){
+  try{ await http(docUrl(), {method:"DELETE", headers:{Authorization:"Bearer " + await token()}}); }
+  catch(e){ if(e.status !== 404) throw e; }
+}
+
+/* ---------- Sync ---------- */
+function cloudDoc(){
+  var p = S.profile || newProfile(), prefs = {};
+  Object.keys(S.prefs).forEach(function(id){
+    var x = S.prefs[id], o = {};
+    if(x.opts && Object.keys(x.opts).length) o.opts = x.opts;
+    if(x.nSet) o.n = x.n;
+    if(Object.keys(o).length) prefs[id] = o;
+  });
+  return {name:p.name || "", diet:p.diet, allergies:p.allergies || [], spice:p.spice, servings:p.servings, proteinGoal:p.proteinGoal || 0, showAll:!!p.showAll,
+          units:S.units, favourites:Object.keys(S.fav), recipePrefs:prefs, updated:Date.now()};
+}
+function applyCloud(d){
+  var p = newProfile();
+  ["name", "diet", "spice", "servings", "proteinGoal", "showAll"].forEach(function(k){ if(d[k] != null) p[k] = d[k]; });
+  if(!DIET_INFO[p.diet]) p.diet = "vegetarian";
+  p.allergies = Array.isArray(d.allergies) ? d.allergies : [];
+  S.profile = p;
+  if(d.units) S.units = d.units;
+  S.fav = {}; (d.favourites || []).forEach(function(id){ S.fav[id] = 1; });
+  Object.keys(S.prefs).forEach(function(id){ S.prefs[id].opts = {}; delete S.prefs[id].nSet; });
+  var rp = d.recipePrefs || {};
+  Object.keys(rp).forEach(function(id){ var x = rp[id] || {}, pp = S.prefs[id] || (S.prefs[id] = {opts:{}, checked:{}}); pp.opts = x.opts || {}; if(x.n){ pp.n = x.n; pp.nSet = true; } });
+  S.sync = {at:d.updated || Date.now(), rev:0, dirty:false};
+}
+var pushTimer = null, pushing = false, pulling = false, lastPull = 0;
+function markDirty(){
+  if(!AUTH || !FBC()) return;
+  S.sync = S.sync || {}; S.sync.dirty = true; S.sync.rev = (S.sync.rev || 0) + 1; save();
+  clearTimeout(pushTimer); pushTimer = setTimeout(push, 1200);
+}
+function setSync(s, err){
+  SYNC = s; SYNC_ERR = err || "";
+  var el = document.getElementById("syncb"); if(el) el.outerHTML = syncBadge();
+}
+function syncBadge(){
+  var t = {ok:"Synced to your account", saving:"Saving…", offline:"Offline: will sync later", error:"Not synced"}[SYNC] || "";
+  return '<span id="syncb" class="sync ' + SYNC + '"><i></i>' + t + "</span>";
+}
+function onSyncError(e){
+  if(sessionDead(e)){ endSession(); return; }
+  setSync(e.code === "NETWORK" ? "offline" : "error", authMsg(e));
+}
+async function push(){
+  if(!AUTH || !FBC() || !S.profile) return;
+  if(pushing){ clearTimeout(pushTimer); pushTimer = setTimeout(push, 800); return; }
+  pushing = true; setSync("saving");
+  var rev = (S.sync && S.sync.rev) || 0;
+  try{
+    var doc = cloudDoc(); await fsPut(doc);
+    S.sync.at = doc.updated; if(S.sync.rev === rev) S.sync.dirty = false; save(); setSync("ok");
+  }catch(e){ onSyncError(e); }
+  pushing = false;
+}
+async function pull(){
+  if(!AUTH || !FBC() || pulling) return;
+  if(S.sync && S.sync.dirty){ push(); return; }
+  pulling = true; lastPull = Date.now();
+  try{
+    var d = await fsGet();
+    if(d && (d.updated || 0) > ((S.sync && S.sync.at) || 0)){ applyCloud(d); save(); render(); }
+    else if(!d && S.profile) markDirty();
+    else if(!d && !S.profile && route().name !== "setup") go("#/setup", true);
+    setSync("ok");
+    if(AUTH && AUTH.verified === false) lookup();
+  }catch(e){ onSyncError(e); }
+  pulling = false;
+}
+function maybePull(force){ if(AUTH && FBC() && (force || Date.now() - lastPull > 30000)) pull(); }
+async function lookup(){
+  try{ var d = await idt("lookup", {idToken:await token()}); var u = (d.users || [])[0]; if(u && AUTH){ AUTH.verified = !!u.emailVerified; saveAuth(); if(route().name === "profile") render(); } }catch(e){}
+}
+function signOutLocal(forget){
+  S.lastEmail = forget ? null : (AUTH ? AUTH.email : S.lastEmail);
+  AUTH = null; saveAuth();
+  S.profile = null; S.fav = {}; S.sync = {}; S.welcomed = false;
+  Object.keys(S.prefs).forEach(function(id){ var p = S.prefs[id]; p.opts = {}; delete p.n; delete p.nSet; });
+  save(); SYNC = "ok";
+}
+function endSession(){ signOutLocal(false); toast("Please sign in again"); go("#/welcome", true); }
+async function afterSignIn(isNew, name){
+  S.lastEmail = AUTH.email; S.welcomed = true; S.pendingLinkEmail = null;
+  var d = null, fetched = isNew;
+  if(!isNew){ try{ d = await fsGet(); fetched = true; }catch(e){ if(sessionDead(e)) throw e; } }
+  var target = S.afterSignIn || "#/"; S.afterSignIn = null;
+  if(d){
+    var local = Object.keys(S.fav); applyCloud(d);
+    var extra = local.filter(function(id){ return !S.fav[id]; }); extra.forEach(function(id){ S.fav[id] = 1; });
+    save(); if(extra.length) markDirty();
+    go(target, true); toast("Welcome back" + (S.profile.name ? ", " + S.profile.name : "") + "!");
+  } else if(S.profile){
+    if(name && !S.profile.name) S.profile.name = name;
+    S.sync = S.sync || {}; save(); markDirty();
+    go(target, true); toast(isNew ? "Account created" : "Signed in");
+  } else if(!fetched){
+    save(); go(target, true); toast("Signed in. Your profile will load when you're back online.");
+  } else {
+    FORM.pname = name || ""; save(); go("#/setup", true);
+  }
+  if(AUTH && AUTH.verified == null) lookup();
+}
+
+/* ---------- Messages ---------- */
+var AUTH_MSG = {
+  NETWORK: "Can't reach the sign-in service. Check your internet connection and try again.",
+  INVALID_EMAIL: "That doesn't look like a valid email address.",
+  MISSING_EMAIL: "Enter your email address.",
+  MISSING_PASSWORD: "Enter your password.",
+  WEAK_PASSWORD: "Choose a longer password: at least 8 characters.",
+  INVALID_LOGIN_CREDENTIALS: "That email and password don't match. Try again, or sign in with an email link.",
+  INVALID_PASSWORD: "That email and password don't match. Try again, or sign in with an email link.",
+  EMAIL_NOT_FOUND: "That email and password don't match. Try again, or sign in with an email link.",
+  USER_DISABLED: "This account has been switched off.",
+  TOO_MANY_ATTEMPTS_TRY_LATER: "Too many attempts. Wait a few minutes, or sign in with an email link.",
+  OPERATION_NOT_ALLOWED: "This way of signing in isn't switched on in Firebase yet.",
+  PASSWORD_LOGIN_DISABLED: "Password sign-in isn't switched on in Firebase yet.",
+  UNAUTHORIZED_DOMAIN: "Sign-in links aren't ready yet: the Loaf website still needs adding to Firebase's authorised domains.",
+  INVALID_CONTINUE_URI: "Sign-in links aren't ready yet: the Loaf website still needs adding to Firebase's authorised domains.",
+  INVALID_OOB_CODE: "This sign-in link has expired or has already been used. Ask for a new one.",
+  EXPIRED_OOB_CODE: "This sign-in link has expired. Ask for a new one.",
+  API_KEY_INVALID: "Loaf's Firebase settings are wrong. Ask whoever set up Loaf to check them.",
+  PERMISSION_DENIED: "Your profile couldn't be saved. The Firestore rules may not be published yet.",
+  CREDENTIAL_TOO_OLD_LOGIN_AGAIN: "For your safety, confirm your password first."
+};
+function authMsg(e){ return AUTH_MSG[e.code] || "Something went wrong (" + esc(e.code || "unknown") + "). Please try again."; }
+function setMsg(err, info){ FORM.err = err || ""; FORM.info = info || ""; }
+function fail(msg){ setMsg(msg); render(); }
+async function run(act, fn){
+  BUSY = act; setMsg(); render();
+  try{ await fn(); }catch(e){ if(sessionDead(e) && AUTH) endSession(); else setMsg(authMsg(e)); }
+  BUSY = ""; render();
+}
+function resetForm(rt){
+  ["err", "info", "password", "code"].forEach(function(k){ FORM[k] = ""; });
+  FORM.exists = FORM.armed = FORM.copied = FORM.showPw = FORM.linkOther = FORM.needPw = false;
+  if(!FORM.email && /^(signin|link|forgot)$/.test(rt.name)) FORM.email = S.pendingLinkEmail || S.lastEmail || "";
+  if(rt.name === "setup"){
+    FORM.prof = S.profile ? JSON.parse(JSON.stringify(S.profile)) : newProfile();
+    FORM.pname = (S.profile && S.profile.name) || FORM.pname || "";
+  }
+}
+
+/* ---------- Views: accounts ---------- */
+function fv(k){ return esc(FORM[k] || ""); }
+function msgHtml(){
+  return (FORM.err ? '<div class="note warn msg">' + IC.info + "<div>" + FORM.err + "</div></div>" : "") +
+         (FORM.info ? '<div class="note msg">' + IC.check + "<div>" + FORM.info + "</div></div>" : "");
+}
+function submitBtn(label, act){ return '<button class="btn" type="submit"' + (BUSY ? " disabled" : "") + ">" + (BUSY === act ? '<span class="spin"></span> Please wait…' : label) + "</button>"; }
+function field(label, name, type, ac){
+  return '<label class="field"><span>' + label + '</span><input class="input" data-f="' + name + '" type="' + type + '" autocomplete="' + ac + '" value="' + fv(name) + '"' +
+         (type === "email" ? ' inputmode="email" autocapitalize="off" spellcheck="false"' : "") + "></label>";
+}
+function pwField(label, name, ac){
+  return '<label class="field"><span>' + label + '</span><div class="pw"><input class="input" data-f="' + name + '" type="' + (FORM.showPw ? "text" : "password") + '" autocomplete="' + ac + '" value="' + fv(name) + '">' +
+         '<button type="button" data-a="showPw">' + (FORM.showPw ? "Hide" : "Show") + "</button></div></label>";
+}
+function authTop(title, lead){
+  return '<div class="auth"><div class="crumb"><button class="back" data-a="back">' + IC.back + "Back</button></div><h1>" + title + '</h1><p class="lead">' + lead + "</p>";
+}
+function noAccounts(){ return '<div class="note">' + IC.info + "<div>Sign-in with email isn't switched on yet. You can still set up a profile on this device.</div></div>" +
+  '<div class="gap"></div><button class="btn" data-a="guest">Set up my profile</button></div>'; }
+function linkPending(){ return S.pendingLinkEmail && Date.now() - (S.pendingLinkAt || 0) < 3600e3; }
+function viewWelcome(){
+  var h = '<div class="auth"><div style="width:92px;height:92px;margin:22px auto 6px;color:var(--accent)">' + CAT_ART.Breads + "</div>";
+  h += '<h1 class="center">' + (S.lastEmail ? "Welcome back" : "Welcome to Loaf") + '</h1><p class="lead center">Family recipes with step-by-step timers, adjusted to how you eat.</p>';
+  if(!FBC()){
+    h += '<button class="btn" data-a="guest">Set up my profile</button><p class="tiny muted center" style="margin-top:14px">Sign-in with email is coming soon. Until then, your profile stays on this device.</p>';
+    return h + "</div>";
+  }
+  if(linkPending()) h += '<button class="btn" data-a="go" data-v="#/link">Finish signing in with your email link</button><div class="gap"></div>';
+  if(S.lastEmail) h += '<button class="btn' + (linkPending() ? " ghost" : "") + '" data-a="go" data-v="#/signin">Sign in as ' + esc(S.lastEmail) + '</button><div class="gap"></div><button class="btn ghost" data-a="newAccount">Create a new account</button>';
+  else h += '<button class="btn' + (linkPending() ? " ghost" : "") + '" data-a="go" data-v="#/signup">Create an account</button><div class="gap"></div><button class="btn ghost" data-a="go" data-v="#/signin">I already have an account</button>';
+  h += '<div class="links"><button class="linkbtn" data-a="guest">Continue without an account</button></div>';
+  h += '<p class="tiny muted center" style="margin-top:16px">An account keeps your profile and saved recipes on all your devices.</p>';
+  return h + "</div>";
+}
+function viewSignup(){
+  var h = authTop("Create your account", "Save your diet, allergies and favourite recipes, and use them on any device.");
+  if(!FBC()) return h + noAccounts();
+  h += msgHtml();
+  if(FORM.exists){
+    h += '<div class="note warn msg">' + IC.user + "<div><b>You already have an account</b> with " + fv("email") + ". Sign in instead." +
+         '<div class="btns" style="margin-top:10px;flex-wrap:wrap"><button class="btn sm" data-a="go" data-v="#/signin">Sign in</button><button class="btn sm ghost" data-a="go" data-v="#/link">Email me a sign-in link</button></div>' +
+         '<button class="linkbtn" style="margin-top:8px" data-a="go" data-v="#/forgot">Forgot your password?</button></div></div>';
+  }
+  h += '<form data-submit="signup" novalidate>' + field("Your name", "name", "text", "name") + field("Email", "email", "email", "email") + pwField("Password (at least 8 characters)", "password", "new-password") + submitBtn("Create account", "signup") + "</form>";
+  h += '<div class="links"><button class="linkbtn" data-a="go" data-v="#/signin">I already have an account</button></div>';
+  return h + "</div>";
+}
+function viewSignin(){
+  var h = authTop("Sign in", "Welcome back. Sign in to get your profile and saved recipes.");
+  if(!FBC()) return h + noAccounts();
+  h += msgHtml();
+  h += '<form data-submit="signin" novalidate>' + field("Email", "email", "email", "username") + pwField("Password", "password", "current-password") + submitBtn("Sign in", "signin") + "</form>";
+  h += '<div class="links"><button class="linkbtn" data-a="go" data-v="#/link">Email me a sign-in link instead</button><button class="linkbtn" data-a="go" data-v="#/forgot">Forgot password?</button>' +
+       '<button class="linkbtn" data-a="go" data-v="#/signup">New here? Create an account</button></div>';
+  return h + "</div>";
+}
+function viewLink(){
+  var h = authTop("Sign in with an email link", "No password needed. We'll email you a link that signs you in.");
+  if(!FBC()) return h + noAccounts();
+  h += msgHtml();
+  if(!linkPending() || FORM.linkOther){
+    h += '<form data-submit="sendLink" novalidate>' + field("Email", "email", "email", "username") + submitBtn("Email me a link", "sendLink") + "</form>";
+    return h + "</div>";
+  }
+  var how = IS_APP ? "Open the email on this phone and tap the link, then tap <b>Open in the Loaf app</b>." :
+            platform() === "ios" && standalone() ? "Open the email, tap the link, then tap <b>Copy sign-in code</b>. Come back here and paste it below." :
+            "Open the email on this device and tap the link.";
+  h += '<div class="card" style="margin-bottom:16px"><div style="font-weight:700;margin-bottom:4px">Check your email</div><div class="small">We sent a link to <b>' + esc(S.pendingLinkEmail) + "</b>. " + how +
+       " It can take a minute, so check your spam folder too.</div></div>";
+  h += '<form data-submit="pasteCode" novalidate>' + field("Or paste the sign-in code or link here", "code", "text", "off") + submitBtn("Sign in", "pasteCode") + "</form>";
+  h += '<div class="links"><button class="linkbtn" data-a="sendLink">Send the link again</button><button class="linkbtn" data-a="linkOther">Use a different email</button></div>';
+  return h + "</div>";
+}
+function viewForgot(){
+  var h = authTop("Reset your password", "We'll email you a link to choose a new password.");
+  if(!FBC()) return h + noAccounts();
+  h += msgHtml();
+  h += '<form data-submit="forgot" novalidate>' + field("Email", "email", "email", "username") + submitBtn("Email me a reset link", "forgot") + "</form>";
+  h += '<div class="links"><button class="linkbtn" data-a="go" data-v="#/signin">Back to sign in</button></div>';
+  return h + "</div>";
+}
+function intentUrl(href){
+  return "intent://signin?link=" + encodeURIComponent(href) + "#Intent;scheme=loaf;package=app.loaf.bread;S.browser_fallback_url=" + encodeURIComponent(SITE) + ";end";
+}
+function viewFinish(){
+  var f = FINISH, h = '<div class="auth"><h1 style="margin-top:14px">Finish signing in</h1>';
+  if(!f) return h + '<p class="lead">This link is missing its sign-in code. Ask for a new one.</p><button class="btn" data-a="go" data-v="#/link">Get a new link</button></div>';
+  h += msgHtml();
+  if(!f.email){
+    return h + '<p class="lead">Confirm the email address you asked for the link with.</p><form data-submit="finishHere" novalidate>' + field("Email", "email", "email", "username") + submitBtn("Sign in", "finishHere") + "</form></div>";
+  }
+  h += '<p class="lead">Signing in as <b>' + esc(f.email) + "</b>.</p>";
+  var pf = platform(), signBtn = function(label, ghost){ return '<button class="btn' + (ghost ? " ghost" : "") + '" data-a="finishHere"' + (BUSY ? " disabled" : "") + ">" + (BUSY === "finishHere" ? '<span class="spin"></span> Signing in…' : label) + "</button>"; };
+  if(!IS_APP && pf === "android"){
+    h += '<a class="btn" href="' + esc(intentUrl(f.href)) + '">Open in the Loaf app</a><div class="gap"></div>' + signBtn("Sign in here in the browser", true) +
+         '<p class="tiny muted center" style="margin-top:12px">Use the app button if you have the Loaf Android app, so you’re signed in there.</p>';
+  } else if(!IS_APP && pf === "ios" && !standalone()){
+    h += signBtn("Sign in here in Safari") + '<div class="gap"></div><button class="btn ghost" data-a="copyCode">Copy sign-in code</button>' +
+         '<p class="tiny muted" style="margin-top:12px">Using Loaf from your Home Screen? Tap <b>Copy sign-in code</b>, open Loaf from your Home Screen and paste it on the email link screen.</p>' +
+         (FORM.copied ? '<div class="codebox" style="margin-top:10px">' + esc(f.oob) + "</div>" : "");
+  } else h += signBtn("Sign in");
+  return h + "</div>";
+}
+
+/* ---------- Views: profile ---------- */
+function profTarget(){ return route().name === "setup" ? FORM.prof : S.profile; }
+function profEditor(p){
+  var h = '<div class="label"><span>Your diet</span></div>';
+  Object.keys(DIET_INFO).forEach(function(d){
+    var di = DIET_INFO[d];
+    h += '<button class="opt' + (p.diet === d ? " on" : "") + '" data-a="pDiet" data-v="' + d + '"><span class="radio"></span><span style="flex:1;min-width:0"><span class="t">' + di.name + '</span><span class="d">' + di.desc + "</span></span></button>";
+  });
+  h += '<div class="label"><span>Allergies</span></div><div class="toggles">' + ALLERGENS.map(function(a){
+    return '<button class="tg' + (p.allergies.indexOf(a[0]) >= 0 ? " on" : "") + '" data-a="pAllergy" data-v="' + a[0] + '" aria-pressed="' + (p.allergies.indexOf(a[0]) >= 0) + '">' + a[1] + "</button>";
+  }).join("") + '</div><p class="tiny muted" style="margin:8px 4px 0">Loaf warns you and swaps ingredients where it can. Always check packet labels too.</p>';
+  h += '<div class="label"><span>Spice level</span></div><div class="card row" style="padding:12px 16px"><div class="small muted">Adjusts the chillies in recipes</div><span class="seg">' +
+       ["mild", "medium", "hot"].map(function(s){ return '<button class="' + (p.spice === s ? "on" : "") + '" data-a="pSpice" data-v="' + s + '">' + cap(s) + "</button>"; }).join("") + "</span></div>";
+  h += '<div class="label"><span>Usually cooking for</span></div><div class="card row" style="padding:12px 16px"><div><div style="font-weight:700">' + p.servings + (p.servings === 1 ? " person" : " people") +
+       '</div><div class="small muted">Sets the starting quantities</div></div><div class="stepper"><button data-a="pServ" data-v="-1" aria-label="Fewer people"' + (p.servings <= 1 ? " disabled" : "") + ">−</button>" +
+       '<span class="n">' + p.servings + '</span><button data-a="pServ" data-v="1" aria-label="More people"' + (p.servings >= 12 ? " disabled" : "") + ">+</button></div></div>";
+  h += '<div class="label"><span>Daily protein goal</span></div><div class="card" style="padding:14px 16px"><div class="row"><div><div style="font-weight:700">' + (p.proteinGoal ? p.proteinGoal + " g a day" : "No goal set") +
+       '</div><div class="small muted">Recipes show how much of it they give you</div></div><div class="stepper"><button data-a="pGoal" data-v="-5" aria-label="Lower goal"' + (!p.proteinGoal ? " disabled" : "") + ">−</button>" +
+       '<button data-a="pGoal" data-v="5" aria-label="Higher goal"' + (p.proteinGoal >= 300 ? " disabled" : "") + '>+</button></div></div><div class="toggles" style="margin-top:12px">' +
+       [0, 50, 60, 80, 100, 120].map(function(g){ return '<button class="tg pick' + (p.proteinGoal === g ? " on" : "") + '" data-a="pGoalSet" data-v="' + g + '">' + (g ? g + " g" : "Off") + "</button>"; }).join("") + "</div></div>";
+  return h;
+}
+function viewSetup(){
+  var p = FORM.prof || (FORM.prof = newProfile());
+  var h = '<div class="auth"><h1 style="margin-top:8px">' + (S.profile ? "Edit your profile" : "Set up your profile") + '</h1><p class="lead">Loaf adjusts ingredients and quantities to fit you. You can change this any time.</p>';
+  h += '<label class="field"><span>Your name</span><input class="input" data-f="pname" type="text" autocomplete="name" maxlength="60" value="' + fv("pname") + '"></label>';
+  h += profEditor(p);
+  h += '<div class="gap"></div><div class="gap"></div><button class="btn" data-a="saveSetup">Save profile</button>';
+  if(!S.profile) h += '<div class="links"><button class="linkbtn" data-a="skipSetup">Skip for now</button></div>';
+  return h + "</div>";
+}
+function switchHtml(on, act, label){ return '<button class="switch' + (on ? " on" : "") + '" data-a="' + act + '" aria-label="' + label + '" aria-pressed="' + !!on + '"></button>'; }
+function viewProfile(){
+  var p = S.profile, name = (p && p.name) || (AUTH ? AUTH.email.split("@")[0] : "");
+  var h = '<div class="card row" style="margin-top:6px;gap:14px;justify-content:flex-start"><div class="avatar">' + esc((name || "L").charAt(0).toUpperCase()) + '</div><div style="min-width:0;flex:1">' +
+          '<div style="font:700 20px/1.25 var(--serif)">' + esc(name || "Your profile") + '</div><div class="small muted" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">' +
+          (AUTH ? esc(AUTH.email) : "Not signed in · saved on this device") + "</div>" + (AUTH ? '<div style="margin-top:6px">' + syncBadge() + "</div>" : "") + "</div></div>";
+  if(AUTH && SYNC === "error" && SYNC_ERR) h += '<div class="note warn" style="margin-top:12px">' + IC.info + "<div>" + SYNC_ERR + ' <button class="linkbtn" data-a="retrySync">Try again</button></div></div>';
+  if(AUTH && AUTH.verified === false) h += '<div class="note" style="margin-top:12px">' + IC.mail + '<div style="flex:1">Please confirm your email address using the link we sent to ' + esc(AUTH.email) + '. <button class="linkbtn" data-a="resendVerify">Send it again</button></div></div>';
+  if(!AUTH && FBC()) h += '<div class="note" style="margin-top:12px">' + IC.user + '<div style="flex:1"><b>Create an account</b> to keep your profile and saved recipes on all your devices.' +
+       '<div class="btns" style="margin-top:10px;flex-wrap:wrap"><button class="btn sm" data-a="go" data-v="#/signup">Create account</button><button class="btn sm ghost" data-a="go" data-v="#/signin">Sign in</button></div></div></div>';
+  if(!p){
+    h += '<div class="gap"></div><button class="btn" data-a="go" data-v="#/setup">Set up your profile</button>';
+  } else {
+    h += '<div class="label"><span>Name</span></div><input class="input" data-p="name" type="text" maxlength="60" autocomplete="name" value="' + esc(p.name || "") + '" placeholder="Your name">';
+    h += profEditor(p);
+    h += '<div class="label"><span>Recipes</span></div><div class="card list">' +
+         '<div class="li"><div><div class="t">Show recipes outside my diet</div><div class="small muted">They\'re marked, so you can tell</div></div>' + switchHtml(p.showAll, "pShowAll", "Show recipes outside my diet") + "</div>" +
+         '<div class="li"><div class="t">Measurements</div><span class="seg"><button class="' + (S.units === "g" ? "on" : "") + '" data-a="units" data-v="g">Grams</button><button class="' + (S.units === "cups" ? "on" : "") + '" data-a="units" data-v="cups">Cups</button></span></div>' +
+         '<div class="li"><div><div class="t">Keep screen on while cooking</div></div>' + switchHtml(S.keepAwake, "awake", "Keep screen on while cooking") + "</div></div>";
+  }
+  if(AUTH){
+    h += '<div class="label"><span>Account</span></div><div class="card list">' +
+         '<button class="li" data-a="changePw"><div><div class="t">Change password</div><div class="small muted">We\'ll email you a link</div></div></button>' +
+         '<button class="li" data-a="signOut"><div class="t">Sign out</div></button>' +
+         '<button class="li danger" data-a="go" data-v="#/delete"><div class="t">Delete account</div></button></div>';
+  }
+  h += '<p class="tiny muted center" style="margin-top:18px">' + (IS_APP ? "Loaf for Android" : "Loaf web app") + " · recipes updated " + esc(DATA.updated || "") + "</p>";
+  return h;
+}
+function viewDelete(){
+  var h = authTop("Delete your account", "This permanently deletes your Loaf account, your profile and your saved recipes on every device. It can't be undone.");
+  if(!AUTH) return h + '<button class="btn" data-a="go" data-v="#/">Back to recipes</button></div>';
+  h += msgHtml();
+  var red = ' style="background:var(--warn);color:#fff"';
+  if(FORM.needPw){
+    h += '<form data-submit="deleteAcct" novalidate>' + pwField("Enter your password to confirm", "password", "current-password") +
+         '<button class="btn" type="submit"' + red + (BUSY ? " disabled" : "") + ">" + (BUSY === "deleteAcct" ? '<span class="spin"></span> Deleting…' : "Delete my account") + "</button></form>" +
+         '<div class="links"><button class="linkbtn" data-a="relinkDelete">I sign in with email links</button></div>';
+  } else {
+    h += '<button class="btn" data-a="deleteAcct"' + red + (BUSY ? " disabled" : "") + ">" + (BUSY === "deleteAcct" ? '<span class="spin"></span> Deleting…' : FORM.armed ? "Tap again to delete for good" : "Delete my account") + "</button>";
+  }
+  return h + "</div>";
+}
+
+/* ---------- Sign-in links ---------- */
+function parseSignInLink(str){
+  if(!str) return null;
+  str = String(str).trim();
+  if(/^[A-Za-z0-9_-]{20,}$/.test(str)) return {oob:str, email:null};
+  var u; try{ u = new URL(str, location.href); }catch(e){ return null; }
+  var q = u.searchParams, email = q.get("email");
+  if(!email && q.get("continueUrl")){ try{ email = new URL(q.get("continueUrl")).searchParams.get("email"); }catch(e){} }
+  if(q.get("oobCode") && (!q.get("mode") || q.get("mode") === "signIn")) return {oob:q.get("oobCode"), email:email || null};
+  var inner = q.get("link") || q.get("deep_link_id");
+  if(inner){ var r = parseSignInLink(inner); if(r){ if(!r.email) r.email = email || null; return r; } }
+  return null;
+}
+function continueUrl(email){
+  var onSite = !IS_APP && /^https?:$/.test(location.protocol) && !/^(localhost|127\.)/.test(location.hostname);
+  return (onSite ? location.origin + location.pathname : SITE) + "?signin=1&email=" + encodeURIComponent(email);
+}
+async function completeLink(email, oob, act){
+  await run(act, async function(){
+    var d = await idt("signInWithEmailLink", {email:email, oobCode:oob});
+    setSession(d, true); AUTH.verified = true; saveAuth();
+    FINISH = null; S.pendingLinkEmail = null;
+    await afterSignIn(!!d.isNewUser, "");
+  });
+}
+window.onDeepLink = function(url){
+  var link = null;
+  try{ link = new URL(url).searchParams.get("link"); }catch(e){}
+  var p = parseSignInLink(link || url); if(!p) return;
+  FINISH = {oob:p.oob, email:p.email || S.pendingLinkEmail || null, href:link || url};
+  go("#/finish");
+  if(FINISH.email) completeLink(FINISH.email, FINISH.oob, "finishHere");
+};
+function detectLanding(){
+  if(IS_APP || location.search.indexOf("oobCode") < 0) return;
+  var p = parseSignInLink(location.href);
+  if(!p) return;
+  FINISH = {oob:p.oob, email:p.email, href:location.href};
+  try{ history.replaceState(null, "", location.pathname + "#/finish"); }catch(e){ location.hash = "#/finish"; }
+}
+
+/* ---------- Account actions ---------- */
+function editProf(fn){ var p = profTarget(); if(!p) return; fn(p); if(p === S.profile){ save(); markDirty(); } render(); }
+Object.assign(ACT, {
+  back: function(){ var p = parentOf(route()); go(p || "#/", true); },
+  showPw: function(){ FORM.showPw = !FORM.showPw; render(); },
+  guest: function(){ go("#/setup"); },
+  newAccount: function(){ FORM.email = ""; go("#/signup"); },
+  skipSetup: function(){ S.welcomed = true; save(); go("#/", true); },
+  saveSetup: function(){
+    var p = FORM.prof || newProfile();
+    p.name = (FORM.pname || "").trim().slice(0, 60);
+    S.profile = p; S.welcomed = true; FORM.prof = null; save(); markDirty();
+    go("#/", true); toast("Profile saved");
+  },
+  pDiet: function(v){ editProf(function(p){ p.diet = v; }); },
+  pAllergy: function(v){ editProf(function(p){ var i = p.allergies.indexOf(v); if(i >= 0) p.allergies.splice(i, 1); else p.allergies.push(v); }); },
+  pSpice: function(v){ editProf(function(p){ p.spice = v; }); },
+  pServ: function(v){ editProf(function(p){ p.servings = Math.min(12, Math.max(1, p.servings + (+v))); }); },
+  pGoal: function(v){ editProf(function(p){ var g = p.proteinGoal ? p.proteinGoal + (+v) : (+v > 0 ? 50 : 0); p.proteinGoal = g < 20 ? 0 : Math.min(300, g); }); },
+  pGoalSet: function(v){ editProf(function(p){ p.proteinGoal = +v; }); },
+  pShowAll: function(){ if(!S.profile) return; S.profile.showAll = !S.profile.showAll; save(); markDirty(); render(); },
+  retrySync: function(){ setSync("saving"); render(); if(S.sync && S.sync.dirty) push(); else pull(); },
+  signup: function(){
+    var name = (FORM.name || "").trim(), email = (FORM.email || "").trim().toLowerCase(), pw = FORM.password || "";
+    FORM.exists = false;
+    if(!name) return fail("Enter your name.");
+    if(!EMAIL_RE.test(email)) return fail(AUTH_MSG.INVALID_EMAIL);
+    if(pw.length < 8) return fail("Choose a password with at least 8 characters.");
+    run("signup", async function(){
+      var d;
+      try{ d = await idt("signUp", {email:email, password:pw, returnSecureToken:true}); }
+      catch(e){ if(e.code === "EMAIL_EXISTS"){ FORM.exists = true; return; } throw e; }
+      setSession(d, true); AUTH.verified = false; saveAuth(); FORM.password = "";
+      idt("update", {idToken:d.idToken, displayName:name, returnSecureToken:false}).catch(function(){});
+      idt("sendOobCode", {requestType:"VERIFY_EMAIL", idToken:d.idToken}).catch(function(){});
+      await afterSignIn(true, name);
+    });
+  },
+  signin: function(){
+    var email = (FORM.email || "").trim().toLowerCase(), pw = FORM.password || "";
+    if(!EMAIL_RE.test(email)) return fail(AUTH_MSG.INVALID_EMAIL);
+    if(!pw) return fail(AUTH_MSG.MISSING_PASSWORD);
+    run("signin", async function(){
+      var d = await idt("signInWithPassword", {email:email, password:pw, returnSecureToken:true});
+      setSession(d, true); FORM.password = "";
+      await afterSignIn(false, d.displayName || "");
+    });
+  },
+  sendLink: function(){
+    var email = FORM.linkOther || !linkPending() ? (FORM.email || "").trim().toLowerCase() : S.pendingLinkEmail;
+    if(!EMAIL_RE.test(email)) return fail(AUTH_MSG.INVALID_EMAIL);
+    run("sendLink", async function(){
+      await idt("sendOobCode", {requestType:"EMAIL_SIGNIN", email:email, continueUrl:continueUrl(email), canHandleCodeInApp:true});
+      S.pendingLinkEmail = email; S.pendingLinkAt = Date.now(); save(); FORM.linkOther = false;
+      setMsg("", "Link sent to " + esc(email) + ".");
+    });
+  },
+  linkOther: function(){ FORM.linkOther = true; setMsg(); render(); },
+  pasteCode: function(){
+    var p = parseSignInLink(FORM.code);
+    if(!p) return fail("That doesn't look like a sign-in code or link. Copy it again from the email.");
+    var email = p.email || S.pendingLinkEmail || (FORM.email || "").trim().toLowerCase();
+    if(!EMAIL_RE.test(email)) return fail("Enter the email address you asked for the link with.");
+    completeLink(email, p.oob, "pasteCode");
+  },
+  finishHere: function(){
+    if(!FINISH) return;
+    var email = FINISH.email || (FORM.email || "").trim().toLowerCase();
+    if(!EMAIL_RE.test(email)) return fail(AUTH_MSG.INVALID_EMAIL);
+    completeLink(email, FINISH.oob, "finishHere");
+  },
+  copyCode: function(){
+    if(!FINISH) return;
+    FORM.copied = true;
+    try{ navigator.clipboard.writeText(FINISH.oob).then(function(){ toast("Code copied. Now open Loaf from your Home Screen."); }, function(){ toast("Press and hold the code to copy it"); }); }
+    catch(e){ toast("Press and hold the code to copy it"); }
+    render();
+  },
+  forgot: function(){
+    var email = (FORM.email || "").trim().toLowerCase();
+    if(!EMAIL_RE.test(email)) return fail(AUTH_MSG.INVALID_EMAIL);
+    run("forgot", async function(){
+      await idt("sendOobCode", {requestType:"PASSWORD_RESET", email:email});
+      setMsg("", "If there's an account for " + esc(email) + ", we've sent it a link to choose a new password. Open it, set your password, then come back and sign in.");
+    });
+  },
+  changePw: function(){
+    if(!AUTH) return;
+    idt("sendOobCode", {requestType:"PASSWORD_RESET", email:AUTH.email}).then(function(){ toast("We've emailed you a link to set a new password"); }, function(e){ toast(authMsg(e).replace(/<[^>]+>/g, "")); });
+  },
+  resendVerify: function(){
+    token().then(function(t){ return idt("sendOobCode", {requestType:"VERIFY_EMAIL", idToken:t}); })
+      .then(function(){ toast("Sent. Check your email."); }, function(e){ toast(authMsg(e).replace(/<[^>]+>/g, "")); });
+  },
+  signOut: function(){ clearTimeout(pushTimer); if(S.sync && S.sync.dirty) push(); signOutLocal(false); toast("Signed out"); go("#/welcome", true); },
+  deleteAcct: function(){
+    if(!AUTH) return;
+    var recent = Date.now() - (AUTH.signedInAt || 0) < 4 * 60 * 1000;
+    if(!FORM.needPw && !recent){ FORM.needPw = true; setMsg(AUTH_MSG.CREDENTIAL_TOO_OLD_LOGIN_AGAIN); render(); return; }
+    if(!FORM.needPw && !FORM.armed){ FORM.armed = true; render(); return; }
+    run("deleteAcct", async function(){
+      if(FORM.needPw){
+        if(!FORM.password) throw fbErr("MISSING_PASSWORD");
+        setSession(await idt("signInWithPassword", {email:AUTH.email, password:FORM.password, returnSecureToken:true}), true);
+      }
+      clearTimeout(pushTimer);
+      await fsDelete();
+      try{ await idt("delete", {idToken:await token()}); }
+      catch(e){
+        markDirty(); /* the account is still there, so put its profile back */
+        if(e.code === "CREDENTIAL_TOO_OLD_LOGIN_AGAIN") FORM.needPw = true;
+        throw e;
+      }
+      signOutLocal(true); toast("Your account has been deleted");
+      go("#/welcome", true);
+    });
+  },
+  relinkDelete: function(){ S.afterSignIn = "#/delete"; var em = AUTH.email; signOutLocal(false); FORM.email = em; save(); go("#/link", true); }
+});
+document.addEventListener("submit", function(e){
+  e.preventDefault();
+  var a = e.target.getAttribute("data-submit");
+  if(a && ACT[a] && !BUSY) ACT[a]();
+});
+document.addEventListener("change", function(e){
+  var t = e.target;
+  if(t.getAttribute && t.getAttribute("data-p") === "name" && S.profile){ S.profile.name = t.value.trim().slice(0, 60); save(); markDirty(); render(); }
+});
+window.addEventListener("online", function(){ if(S.sync && S.sync.dirty) push(); else maybePull(); });
+document.addEventListener("visibilitychange", function(){ if(!document.hidden && !IS_APP){ syncRecipes(); maybePull(); } });
+
 /* ---------- Recipe updates ---------- */
 var lastSync = 0;
+var REMOTES = IS_APP ? [SITE + "recipes/all.json", RAW + "docs/recipes/all.json"] : ["recipes/all.json"];
+function applyRemote(d){
+  if(!d || !Array.isArray(d.recipes) || !(d.version > DATA.version)) return;
+  var old = recipes().map(function(x){ return x.id; });
+  DATA = d; store.set("recipes", JSON.stringify(d));
+  var added = d.recipes.filter(function(x){ return old.indexOf(x.id) < 0; });
+  if(added.length) toast(added.length === 1 ? "New recipe: " + added[0].title : added.length + " new recipes");
+  render();
+}
 function syncRecipes(){
   if(Date.now() - lastSync < 5 * 60 * 1000) return;
   lastSync = Date.now();
-  try{
-    fetch(REMOTE + "?t=" + Date.now(), {cache:"no-store"}).then(function(res){ return res.ok ? res.json() : null; }).then(function(d){
-      if(!d || !Array.isArray(d.recipes) || !(d.version > DATA.version)) return;
-      var old = recipes().map(function(x){ return x.id; });
-      DATA = d; store.set("recipes", JSON.stringify(d));
-      var added = d.recipes.filter(function(x){ return old.indexOf(x.id) < 0; });
-      if(added.length) toast(added.length === 1 ? "New recipe: " + added[0].title : added.length + " new recipes");
-      render();
-    }).catch(function(){});
-  }catch(e){}
+  var tryAt = function(i){
+    if(i >= REMOTES.length) return;
+    try{
+      fetch(REMOTES[i] + "?t=" + Date.now(), {cache:"no-store"}).then(function(res){ return res.ok ? res.json() : Promise.reject(); })
+        .then(applyRemote, function(){ tryAt(i + 1); });
+    }catch(e){}
+  };
+  tryAt(0);
 }
 
 /* ---------- App hooks ---------- */
@@ -988,7 +1791,7 @@ function applyTheme(){
 window.onThemeChange = function(){ applyTheme(); };
 try{ window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", applyTheme); }catch(e){}
 window.onAndroidBack = function(){ var p = parentOf(route()); if(p === null) return false; go(p, true); return true; };
-window.onAppResume = function(){ applyTheme(); tick(true); render(); syncRecipes(); };
+window.onAppResume = function(){ applyTheme(); tick(true); render(); syncRecipes(); maybePull(); };
 window.onNotifResult = function(){ render(); };
 if(!IS_APP && "serviceWorker" in navigator && location.protocol === "https:"){
   window.addEventListener("load", function(){ navigator.serviceWorker.register("sw.js").catch(function(){}); });
@@ -1004,10 +1807,12 @@ if(S.fromV1){
     if(oldR && oldS) stepsOf(ctx(oldR)).forEach(function(st){ var t = oldS.t[st.id]; if(t && t.st === "run" && t.end > Date.now()){ t.fired = t.fired || {}; scheduleAlarms(oldR, st, t); } });
   }
 }
+detectLanding();
 tick(true);
 render();
 save();
 syncRecipes();
+maybePull(true);
 </script>
 </body>
 </html>

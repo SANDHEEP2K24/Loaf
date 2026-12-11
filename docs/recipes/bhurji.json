@@ -1,15 +1,15 @@
 {
   "id": "bhurji",
   "num": 3,
-  "rev": 1,
-  "title": "Paneer or egg bhurji",
+  "rev": 2,
+  "title": "Paneer, egg or tofu bhurji",
   "category": "Breakfast",
-  "desc": "Spiced scrambled paneer or eggs, ready in about 15 minutes. Great with rotis.",
+  "desc": "Spiced scrambled paneer, eggs or tofu, ready in about 15 minutes. Great with rotis.",
   "kicker": "One pan · about 15 minutes",
   "added": "2026-12-11",
-  "tags": ["paneer", "egg", "anda", "bhurji", "scramble", "breakfast", "high protein", "quick"],
-  "yield": {"base": 2, "min": 1, "max": 6, "step": 1, "unit": ["serving", "servings"]},
-  "serving": {"unit": ["serving", "servings"], "perYield": 1},
+  "tags": ["paneer", "egg", "anda", "tofu", "vegan", "bhurji", "scramble", "breakfast", "high protein", "quick"],
+  "yield": {"base": 2, "min": 1, "max": 6, "step": 1, "unit": ["serving", "servings"], "perPerson": 1},
+  "serving": {"unit": ["serving", "servings"], "perYield": 1, "portion": 1},
   "options": [
     {
       "id": "protein",
@@ -17,23 +17,29 @@
       "default": "paneer",
       "choices": [
         {"id": "paneer", "name": "Paneer", "desc": "Soft, crumbly and mild"},
-        {"id": "egg", "name": "Eggs", "desc": "Quick, fluffy anda bhurji"}
+        {"id": "egg", "name": "Eggs", "desc": "Quick, fluffy anda bhurji"},
+        {"id": "tofu", "name": "Tofu", "desc": "Vegan, made with firm tofu"}
       ]
     }
   ],
   "ingredients": [
-    {"key": "paneer", "name": "Paneer", "note": "crumbled", "amount": {"by": "protein", "paneer": 200, "egg": 0}, "unit": "g", "protein": 18},
-    {"key": "eggs", "name": "Eggs", "amount": {"by": "protein", "paneer": 0, "egg": 4}, "unit": "pc", "whole": true, "protein": 6.3},
-    {"key": "oil", "name": "Oil or ghee", "amount": 1, "unit": "tbsp"},
+    {"key": "paneer", "name": "Paneer", "note": "crumbled", "amount": {"by": "protein", "paneer": 200, "egg": 0, "tofu": 0}, "unit": "g", "protein": 18, "contains": ["dairy"]},
+    {"key": "eggs", "name": "Eggs", "amount": {"by": "protein", "paneer": 0, "egg": 4, "tofu": 0}, "unit": "pc", "whole": true, "protein": 6.3, "contains": ["egg"]},
+    {"key": "tofu", "name": "Firm tofu", "note": "pressed dry and crumbled", "amount": {"by": "protein", "paneer": 0, "egg": 0, "tofu": 200}, "unit": "g", "protein": 12, "contains": ["soy"]},
+    {"key": "oil", "name": "Oil or ghee", "short": "oil or ghee", "amount": 1, "unit": "tbsp", "contains": ["dairy"],
+     "swap": {"dairy": {"name": "Oil", "short": "oil"}}},
     {"key": "cumin", "name": "Cumin seeds (jeera)", "amount": 0.5, "unit": "tsp"},
-    {"key": "onion", "name": "Onion, medium", "note": "finely chopped", "amount": 1, "unit": "pc"},
+    {"key": "onion", "name": "Onion, medium", "note": "finely chopped", "amount": 1, "unit": "pc", "contains": ["onion"],
+     "swap": {"onion": {"skip": true}}},
     {"key": "tomato", "name": "Tomato, medium", "note": "chopped", "amount": 1, "unit": "pc"},
-    {"key": "chilli", "name": "Green chilli", "note": "chopped; more or less to taste", "amount": 1, "unit": "pc"},
-    {"key": "ginger", "name": "Ginger, grated", "note": "or ginger-garlic paste", "amount": 1, "unit": "tsp"},
+    {"key": "chilli", "name": "Green chilli", "note": "chopped", "amount": 1, "unit": "pc", "spice": true},
+    {"key": "ginger", "name": "Ginger, grated", "short": "grated ginger", "note": "or ginger-garlic paste", "amount": 1, "unit": "tsp", "contains": ["root"],
+     "swap": {"root": {"name": "Dry ginger powder (sonth)", "short": "dry ginger powder", "note": "", "amount": 0.25, "unit": "tsp"}}},
     {"key": "turmeric", "name": "Turmeric powder", "amount": 0.25, "unit": "tsp"},
-    {"key": "chilliPowder", "name": "Red chilli powder", "amount": 0.5, "unit": "tsp"},
+    {"key": "chilliPowder", "name": "Red chilli powder", "amount": 0.5, "unit": "tsp", "spice": true},
     {"key": "salt", "name": "Salt", "note": "or to taste", "amount": 0.5, "unit": "tsp"},
-    {"key": "milk", "name": "Milk", "note": "keeps the paneer soft", "amount": {"by": "protein", "paneer": 2, "egg": 0}, "unit": "tbsp"},
+    {"key": "milk", "name": "Milk", "short": "milk", "note": "keeps the paneer soft", "amount": {"by": "protein", "paneer": 2, "egg": 0, "tofu": 0}, "unit": "tbsp", "contains": ["dairy"],
+     "swap": {"dairy": {"name": "Water", "short": "water", "note": "keeps it soft"}}},
     {"key": "garam", "name": "Garam masala", "amount": 0.25, "unit": "tsp"},
     {"key": "coriander", "name": "Coriander leaves, chopped", "amount": 2, "unit": "tbsp"}
   ],
@@ -43,10 +49,12 @@
       "title": "Get everything ready",
       "est": 480,
       "body": [
-        "Finely chop the onion, tomato, green chilli and coriander.",
+        {"text": "Finely chop the onion, tomato, green chilli and coriander.", "when": {"allows": "onion"}},
+        {"text": "Finely chop the tomato, green chilli and coriander.", "when": {"avoids": "onion"}},
         {"by": "protein",
          "paneer": "Crumble {amt:paneer} paneer with your fingers into small pieces.",
-         "egg": "Crack the {amt:eggs} eggs into a bowl, add a pinch of the salt and whisk until smooth."}
+         "egg": "Crack the {amt:eggs} eggs into a bowl, add a pinch of the salt and whisk until smooth.",
+         "tofu": "Wrap {amt:tofu} tofu in a clean kitchen towel and press out as much water as you can, then crumble it with your fingers."}
       ],
       "look": "Everything chopped and within reach. This cooks fast."
     },
@@ -55,7 +63,7 @@
       "title": "Sizzle the cumin",
       "est": 60,
       "body": [
-        "Heat {amt:oil} oil or ghee in a pan on medium heat.",
+        "Heat {amt:oil} {nm:oil} in a pan on medium heat.",
         "Add {amt:cumin} cumin seeds. When they sizzle and darken slightly, after about 30 seconds, go straight to the next step."
       ],
       "look": "Seeds sizzling and fragrant, not black."
@@ -63,6 +71,7 @@
     {
       "id": "onions",
       "title": "Soften the onions",
+      "when": {"allows": "onion"},
       "timer": 240,
       "range": "3–4 min",
       "body": [
@@ -76,28 +85,33 @@
       "timer": 240,
       "range": "3–4 min",
       "body": [
-        "Add {amt:ginger} ginger and stir for 30 seconds.",
+        {"text": "Add {amt:ginger} {nm:ginger} and stir for 30 seconds.", "when": {"allows": "onion"}},
+        {"text": "Add the green chilli and {amt:ginger} {nm:ginger}, and stir for 30 seconds.", "when": {"avoids": "onion"}},
         "Add the tomato, {amt:turmeric} turmeric, {amt:chilliPowder} red chilli powder and {amt:salt} salt. Cook, stirring, until the tomato breaks down."
       ],
       "look": "Tomato soft and mushy, with oil starting to shine at the edges."
     },
     {
       "id": "main",
-      "title": {"by": "protein", "paneer": "Add the paneer", "egg": "Add the eggs"},
-      "timer": {"by": "protein", "paneer": 120, "egg": 150},
-      "range": {"by": "protein", "paneer": "2 min, no longer", "egg": "2–3 min"},
+      "title": {"by": "protein", "paneer": "Add the paneer", "egg": "Add the eggs", "tofu": "Add the tofu"},
+      "timer": {"by": "protein", "paneer": 120, "egg": 150, "tofu": 180},
+      "range": {"by": "protein", "paneer": "2 min, no longer", "egg": "2–3 min", "tofu": "3 min"},
       "body": {"by": "protein",
         "paneer": [
-          "Add the crumbled paneer and {amt:milk} milk. Mix well and cook for 2 minutes, stirring gently.",
+          "Add the crumbled paneer and {amt:milk} {nm:milk}. Mix well and cook for 2 minutes, stirring gently.",
           "Don't cook it any longer: paneer turns rubbery."
         ],
         "egg": [
           "Turn the heat to low and pour in the eggs.",
           "Let them set for 20–30 seconds, then stir slowly, scraping the bottom, until just set but still soft and moist.",
           "Take the pan off the heat a little early. The eggs keep cooking."
+        ],
+        "tofu": [
+          "Add the crumbled tofu and 2 tbsp water. Mix well so the masala coats every piece.",
+          "Cook for about 3 minutes, stirring, until hot. Tofu doesn't turn rubbery, so it's fine to cook it a little longer."
         ]
       },
-      "look": {"by": "protein", "paneer": "Paneer hot and coated in masala, still soft.", "egg": "Soft, moist curds with no runny egg left."}
+      "look": {"by": "protein", "paneer": "Paneer hot and coated in masala, still soft.", "egg": "Soft, moist curds with no runny egg left.", "tofu": "Tofu hot, yellow from the turmeric and well coated."}
     },
     {
       "id": "finish",
@@ -105,7 +119,10 @@
       "est": 60,
       "body": [
         "Sprinkle over {amt:garam} garam masala and the coriander, and mix.",
-        "Taste and add more salt if needed. Serve hot with rotis or toast."
+        {"by": "protein",
+         "paneer": "Taste and add more salt if needed. Serve hot with rotis or toast.",
+         "egg": "Taste and add more salt if needed. Serve hot with rotis or toast.",
+         "tofu": "Taste and add more salt if needed. A pinch of kala namak (black salt) gives it an eggy flavour. Serve hot with rotis or toast."}
       ]
     }
   ],
@@ -116,6 +133,7 @@
   "tips": [
     {"title": "Paneer bhurji is dry", "icon": "drop", "items": ["Add another spoonful or two of milk or cream at the end.", "Don't cook the paneer for more than 2 minutes."]},
     {"title": "Eggs are rubbery", "icon": "flame", "items": ["Cook them on low heat and stir slowly.", "Take the pan off the heat while they still look a little wet."]},
-    {"title": "Make it more filling", "icon": "leaf", "items": ["Add a handful of chopped capsicum or peas with the onions.", "Serve with MillD rotis for extra protein."]}
+    {"title": "Tofu bhurji is bland or watery", "icon": "info", "items": ["Press out as much water as you can before crumbling.", "Finish with a pinch of kala namak (black salt) and a squeeze of lemon."]},
+    {"title": "Make it more filling", "icon": "leaf", "items": ["Add a handful of chopped capsicum or peas with the tomato.", "Serve with MillD rotis for extra protein."]}
   ]
 }
