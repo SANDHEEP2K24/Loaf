@@ -1,0 +1,560 @@
+{
+  "id": "hyderabadi-chicken-biryani",
+  "num": 5,
+  "rev": 1,
+  "title": "Hyderabadi chicken biryani",
+  "category": "Mains",
+  "desc": "Marinated chicken and basmati, sealed and slow-steamed in the Hyderabadi dum style. Marinate ahead for the best flavour.",
+  "kicker": "Dum biryani · marinate ahead",
+  "added": "2026-12-11",
+  "tags": [
+    "biryani",
+    "chicken",
+    "hyderabadi",
+    "dum",
+    "rice",
+    "kacchi",
+    "non veg",
+    "festive",
+    "weekend",
+    "high protein"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 2,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "plate",
+      "plates"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "options": [
+    {
+      "id": "cut",
+      "label": "Chicken",
+      "default": "bone",
+      "choices": [
+        {
+          "id": "bone",
+          "name": "Bone-in pieces",
+          "desc": "The traditional choice: richer, juicier, a little longer on the dum",
+          "recommended": true
+        },
+        {
+          "id": "boneless",
+          "name": "Boneless thighs",
+          "desc": "Easier to eat and a bit quicker, slightly less rich"
+        }
+      ]
+    }
+  ],
+  "ingredients": [
+    {
+      "key": "chickenBone",
+      "name": "Chicken, bone-in curry cut",
+      "note": "skinned, with the bones",
+      "amount": {
+        "by": "cut",
+        "bone": 900,
+        "boneless": 0
+      },
+      "unit": "g",
+      "protein": 12,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "chickenBoneless",
+      "name": "Chicken thighs, boneless",
+      "note": "cut into large chunks",
+      "amount": {
+        "by": "cut",
+        "bone": 0,
+        "boneless": 650
+      },
+      "unit": "g",
+      "protein": 18,
+      "contains": [
+        "meat"
+      ]
+    },
+    {
+      "key": "rice",
+      "name": "Basmati rice",
+      "note": "aged, long grain",
+      "amount": 400,
+      "unit": "g",
+      "cup": 185,
+      "protein": 8
+    },
+    {
+      "key": "onions",
+      "name": "Onions, large",
+      "note": "sliced very thin",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ]
+    },
+    {
+      "key": "fryOil",
+      "name": "Oil, for frying the onions",
+      "short": "oil",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "key": "curd",
+      "name": "Thick curd (dahi)",
+      "short": "curd",
+      "note": "whisked smooth",
+      "amount": 200,
+      "unit": "g",
+      "protein": 3.5,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": {
+          "name": "Plain coconut yoghurt",
+          "short": "coconut yoghurt",
+          "note": "unsweetened",
+          "protein": 1,
+          "contains": []
+        }
+      }
+    },
+    {
+      "key": "gingerGarlic",
+      "name": "Ginger-garlic paste",
+      "amount": 2,
+      "unit": "tbsp",
+      "contains": [
+        "root",
+        "garlic"
+      ]
+    },
+    {
+      "key": "chilli",
+      "name": "Green chillies",
+      "note": "slit lengthways",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "mint",
+      "name": "Mint leaves",
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 2,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt, for the marinade",
+      "short": "salt",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "key": "riceSalt",
+      "name": "Salt, for the rice water",
+      "short": "salt",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "bay",
+      "name": "Bay leaves",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cardamom",
+      "name": "Green cardamom pods",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cloves",
+      "name": "Cloves",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cinnamon",
+      "name": "Cinnamon stick",
+      "note": "about 5 cm",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "shahiJeera",
+      "name": "Shahi jeera (caraway seeds)",
+      "note": "or regular cumin",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "saffron",
+      "name": "Saffron strands",
+      "note": "a generous pinch",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "key": "milk",
+      "name": "Warm milk",
+      "short": "milk",
+      "note": "for the saffron",
+      "amount": 3,
+      "unit": "tbsp",
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": {
+          "name": "Warm water",
+          "short": "water",
+          "note": "for the saffron"
+        }
+      }
+    },
+    {
+      "key": "ghee",
+      "name": "Ghee",
+      "short": "ghee",
+      "amount": 3,
+      "unit": "tbsp",
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": {
+          "name": "Oil",
+          "short": "oil"
+        }
+      }
+    },
+    {
+      "key": "sealDough",
+      "name": "Atta dough",
+      "note": "to seal the pot",
+      "amount": 100,
+      "unit": "g",
+      "contains": [
+        "gluten"
+      ],
+      "swap": {
+        "gluten": {
+          "skip": true
+        }
+      }
+    }
+  ],
+  "notes": [
+    {
+      "text": "Use a heavy-bottomed pot with a tight-fitting lid (about 4 litres for 4 servings). A thin pot scorches the bottom layer."
+    },
+    {
+      "text": "Bone-in chicken is weighed with the bones, so 900 g gives about 550 g of meat."
+    }
+  ],
+  "steps": [
+    {
+      "id": "prep",
+      "title": "Slice and chop",
+      "est": 720,
+      "body": [
+        "Slice {amt:onions} onions as thin and even as you can. Even slices brown at the same speed.",
+        "Chop the {amt:mint} mint and {amt:coriander} coriander, and slit the {amt:chilli} green chillies.",
+        {
+          "text": "Cut the chicken into large pieces: they shrink as they cook.",
+          "when": {
+            "cut": [
+              "boneless"
+            ]
+          }
+        }
+      ],
+      "look": "Everything ready before you start frying. The onions need your attention."
+    },
+    {
+      "id": "birista",
+      "title": "Fry the onions (birista)",
+      "timer": 1500,
+      "range": "20–25 min",
+      "body": [
+        "Heat {amt:fryOil} {nm:fryOil} in a wide, heavy pan on medium heat. Add the onions and fry, stirring often, until deep golden brown.",
+        "Lift them out with a slotted spoon onto paper towels. They crisp as they cool. **Keep the oil in the pan.**"
+      ],
+      "look": "Deep golden brown and crisp at the edges, not black. They darken a little more after you take them out.",
+      "alerts": [
+        {
+          "key": "watch",
+          "after": 900,
+          "title": "Watch the onions",
+          "text": "They go from golden to burnt fast now. Stir every 30 seconds."
+        }
+      ]
+    },
+    {
+      "id": "marinate",
+      "title": "Mix the marinade",
+      "est": 600,
+      "body": [
+        {
+          "by": "cut",
+          "bone": "Put the chicken ({amt:chickenBone}) in a large bowl.",
+          "boneless": "Put the chicken ({amt:chickenBoneless}) in a large bowl."
+        },
+        "Add {amt:curd} {nm:curd}, {amt:gingerGarlic} ginger-garlic paste, the slit chillies, the mint and half the coriander.",
+        "Add {amt:chilliPowder} red chilli powder, {amt:turmeric} turmeric, {amt:garam} garam masala, {amt:lemon} lemon juice and {amt:salt} salt.",
+        "Crush about a third of the fried onions in your hands and add them, with about a quarter of the onion oil from the pan.",
+        "Mix well with your hands, working the marinade into the chicken."
+      ],
+      "look": "Every piece coated in a thick, deep orange marinade. Keep the rest of the onions and the remaining coriander for layering."
+    },
+    {
+      "id": "rest",
+      "title": "Let the chicken marinate",
+      "timer": {
+        "by": "cut",
+        "bone": 10800,
+        "boneless": 5400
+      },
+      "range": {
+        "by": "cut",
+        "bone": "3 hours, or overnight in the fridge",
+        "boneless": "1½–2 hours"
+      },
+      "body": [
+        "Cover the bowl and leave it to marinate. Overnight in the fridge is even better: take it out 30 minutes before cooking so it's not fridge-cold.",
+        "About 40 minutes before the end, Loaf will remind you to wash and soak the rice."
+      ],
+      "look": "The marinade clings to the chicken and the bowl smells of spices.",
+      "alerts": [
+        {
+          "key": "soak",
+          "rem": 2400,
+          "title": "Wash and soak the rice",
+          "text": "Rinse {amt:rice} basmati in several changes of water until it runs almost clear. Cover with fresh cold water and soak for 30 minutes."
+        }
+      ]
+    },
+    {
+      "id": "saffron",
+      "title": "Steep the saffron",
+      "est": 180,
+      "body": [
+        "Warm {amt:milk} {nm:milk} until just warm, not hot. Add {amt:saffron} saffron and set aside to steep.",
+        "Drain the soaked rice in a colander."
+      ],
+      "look": "The liquid turns a deep golden orange."
+    },
+    {
+      "id": "boilwater",
+      "title": "Boil the rice water",
+      "est": 600,
+      "body": [
+        "Bring a large pot of water to a rolling boil, at least five times the volume of the rice.",
+        "Add {amt:riceSalt} {nm:riceSalt}, {amt:bay} bay leaves, {amt:cardamom} cardamom, {amt:cloves} cloves, {amt:cinnamon} cinnamon, {amt:shahiJeera} shahi jeera and a squeeze of lemon."
+      ],
+      "look": "A fast boil, and water that tastes salty like the sea."
+    },
+    {
+      "id": "parboil",
+      "title": "Par-boil the rice",
+      "timer": 360,
+      "range": "5–6 min",
+      "body": [
+        "Add the drained rice and boil hard. You want it **70% cooked**, not done.",
+        "Test a grain: it should break when pressed between your fingers, but the centre is still firm and white. Drain straight away and don't rinse."
+      ],
+      "look": "Grains long, with a firm white core. They'll finish cooking in the steam.",
+      "alerts": [
+        {
+          "key": "test",
+          "rem": 60,
+          "title": "Test a grain now",
+          "text": "Press one between your fingers. Drain as soon as the centre is still firm."
+        }
+      ]
+    },
+    {
+      "id": "layer",
+      "title": "Layer the biryani",
+      "est": 480,
+      "body": [
+        "Spread the marinated chicken in an even layer in your heavy pot.",
+        "Spoon the rice over the chicken. Don't press it down.",
+        "Scatter the rest of the fried onions, the rest of the coriander, and the saffron milk over the rice. Dot with {amt:ghee} {nm:ghee}."
+      ],
+      "look": "A pale rice layer streaked with saffron and golden onions."
+    },
+    {
+      "id": "seal",
+      "title": "Seal the pot",
+      "est": 240,
+      "body": [
+        {
+          "text": "Knead {amt:sealDough} atta with a little water into a soft dough and roll it into a rope. Press it around the rim of the pot, then put the lid on firmly.",
+          "when": {
+            "allows": "gluten"
+          }
+        },
+        {
+          "text": "Cover the pot with foil, pressing it around the rim, then put the lid on firmly. Put something heavy on the lid.",
+          "when": {
+            "avoids": "gluten"
+          }
+        }
+      ],
+      "look": "No gaps where steam can escape."
+    },
+    {
+      "id": "steam",
+      "title": "Build the steam",
+      "timer": 300,
+      "range": "5 min",
+      "body": [
+        "Put the pot on high heat. Set a flat tawa or griddle under it if you have one, to spread the heat.",
+        "After about 5 minutes you'll hear a gentle hiss as steam builds up. Then go to the next step."
+      ],
+      "look": "Steam hissing at the seal and the smell of ghee and spices."
+    },
+    {
+      "id": "dum",
+      "title": "Dum: cook on the lowest heat",
+      "timer": {
+        "by": "cut",
+        "bone": 2100,
+        "boneless": 1500
+      },
+      "range": {
+        "by": "cut",
+        "bone": "35 min",
+        "boneless": "25 min"
+      },
+      "body": [
+        "Turn the heat to the **lowest setting** and leave it, with the tawa still under the pot.",
+        "Don't open the pot. The steam inside does the cooking. For 6 or more servings, add 5–10 minutes."
+      ],
+      "look": "Only a faint steady hiss, with no smell of burning.",
+      "alerts": [
+        {
+          "key": "heat",
+          "rem": 300,
+          "title": "Nearly there",
+          "text": "Five minutes left. Keep the lid on and turn off the heat when the timer ends."
+        }
+      ]
+    },
+    {
+      "id": "settle",
+      "title": "Rest, still sealed",
+      "timer": 600,
+      "range": "10 min",
+      "body": [
+        "Turn off the heat. Leave the pot closed for 10 minutes so the steam finishes cooking the chicken and the rice."
+      ],
+      "look": "Leave it closed. Opening early lets out the steam."
+    },
+    {
+      "id": "serve",
+      "title": "Open and serve",
+      "est": 240,
+      "body": [
+        "Break the seal and open the lid away from your face.",
+        "Loosen the rice gently with a flat spoon, scooping from the bottom so each plate gets chicken, rice and masala. Serve with raita and mirchi ka salan."
+      ],
+      "look": "Tender chicken, long separate grains, and a golden-orange, fragrant rice."
+    }
+  ],
+  "finish": {
+    "title": "Your biryani is ready",
+    "text": "Best the same day. Leftovers keep for a day in the fridge. Reheat covered, with a splash of water, until steaming hot."
+  },
+  "tips": [
+    {
+      "title": "The rice is mushy",
+      "icon": "drop",
+      "items": [
+        "You boiled it too long. Next time drain at 70%, when the centre is still firm.",
+        "Don't rinse after draining, and spread the rice over the chicken without pressing."
+      ]
+    },
+    {
+      "title": "The bottom layer burnt",
+      "icon": "flame",
+      "items": [
+        "Use a heavy pot and put a tawa under it.",
+        "Keep the heat at its lowest for the dum."
+      ]
+    },
+    {
+      "title": "The biryani is dry",
+      "icon": "info",
+      "items": [
+        "Check the lid is sealed tight so no steam escapes.",
+        "Sprinkle 2–3 tbsp of hot water over the rice before sealing."
+      ]
+    },
+    {
+      "title": "Make it milder",
+      "icon": "leaf",
+      "items": [
+        "Use fewer green chillies and set your spice level to mild in your profile.",
+        "Add a little extra curd to the marinade."
+      ]
+    }
+  ]
+}
