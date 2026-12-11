@@ -4,6 +4,8 @@ Our family recipe app. Each recipe has step-by-step cooking with timers, adjusta
 
 Everyone can set up a profile with their diet (vegetarian, eggetarian, non-vegetarian, vegan or Jain), allergies, spice level, how many people they usually cook for and a daily protein goal. Recipes then swap ingredients, warn about allergens and set quantities to match. Sign in with email and a password, or with a one-tap email link, to keep your profile and saved recipes on every device. You can also use Loaf without an account.
 
+Choose System, Light or Dark in the Profile tab, plus one of six colour palettes (Crust, Sage, Ocean, Berry, Violet or Graphite). The choice stays on each device. When a new version is out, the Android app offers **Update now** and installs it from inside the app. The web app offers a **Reload** button.
+
 **Open it:** https://sandheep2k24.github.io/Loaf/ (works once GitHub Pages is switched on: Settings → Pages → Deploy from a branch → `main` → `/docs`)
 
 - **iPhone:** open the link in Safari, tap Share, then **Add to Home Screen**.
@@ -21,6 +23,7 @@ New recipes appear automatically. Nobody needs to reinstall.
 | `tools/build.py` | Checks the recipes and bundles them. Run it after every recipe change. |
 | `tools/firebase.json` | The Firebase web settings (`apiKey`, `projectId`) used for accounts. Leave them empty to run Loaf without accounts. |
 | `firestore.rules` | Security rules for Firestore: each person can only read and change their own profile. |
+| `tools/themes.py` | Generates the colour palettes in `docs/index.html` and checks they are readable. Run it after changing a palette. |
 | `tools/app.json` | The current Android version. The app offers an update when this number is higher than the installed version. |
 | `android/` | The Android wrapper (a WebView with native timer alarms and notifications). Build it with `android/build-apk.sh`. |
 
@@ -31,6 +34,8 @@ Only needed when the app's own code changes. New recipes don't need a new versio
 1. Raise `versionCode` and `versionName` in `tools/app.json`.
 2. Run `android/build-apk.sh`. It needs the signing key in `android/signing/`, which is kept out of Git on purpose.
 3. Copy `android/out/Loaf-<version>.apk` to `docs/download/Loaf.apk`, then commit and push.
+
+Phones running Loaf 2.2 or newer show the update on the home screen and in Profile, download it and open the Android installer. The first time, Android asks the person to allow Loaf to install updates. The APK is only fetched from this repository's addresses. Older versions open the download in the browser instead.
 
 Keep the signing key safe and private. Android only installs an update when it is signed with the same key, and anyone who has the key could publish updates as Loaf.
 

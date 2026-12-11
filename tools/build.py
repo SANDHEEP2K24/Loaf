@@ -8,6 +8,7 @@ Writes:
     docs/recipes/all.json   the app downloads this to pick up new recipes
     docs/recipes/bundle.js  the same data, loaded directly by index.html (works offline and inside the Android app)
 """
+import hashlib
 import json
 import re
 import sys
@@ -135,6 +136,17 @@ def check(r, fname):
                     err(rid, f"{path}: {{var:{m}}} is not defined in vars")
 
 
+def stamp_build():
+    """Writes a short content hash into index.html (APP_BUILD). Web apps compare it to the live page to offer a reload."""
+    page = ROOT / "docs" / "index.html"
+    text = page.read_text(encoding="utf-8")
+    pat = re.compile(r'var APP_BUILD = "[a-z0-9]*";')
+    digest = hashlib.sha1(pat.sub('var APP_BUILD = "";', text).encode("utf-8")).hexdigest()[:8]
+    new = pat.sub('var APP_BUILD = "%s";' % digest, text)
+    if new != text:
+        page.write_text(new, encoding="utf-8")
+
+
 def main():
     recipes = []
     for f in sorted(RECIPES.glob("*.json")):
@@ -157,6 +169,7 @@ def main():
         print("Problems found:\n  " + "\n  ".join(errors))
         sys.exit(1)
 
+    stamp_build()
     recipes.sort(key=lambda r: r["num"])
     now = datetime.now(timezone.utc)
     data = {

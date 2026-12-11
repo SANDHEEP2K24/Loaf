@@ -1,16 +1,22 @@
 package app.loaf.bread;
 
 import android.app.Activity;
+import android.app.DownloadManager;
 import android.app.NotificationManager;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.content.pm.PackageManager;
 import android.content.res.Configuration;
+import android.database.Cursor;
+import android.graphics.Color;
 import android.graphics.Insets;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
+import android.os.Environment;
+import android.os.Handler;
+import android.os.Looper;
 import android.os.VibrationEffect;
 import android.os.Vibrator;
 import android.provider.Settings;
@@ -31,6 +37,7 @@ import android.widget.FrameLayout;
 import org.json.JSONObject;
 
 import java.io.ByteArrayInputStream;
+import java.io.File;
 import java.io.InputStream;
 
 /**
@@ -52,11 +59,28 @@ public class MainActivity extends Activity {
     private boolean pageReady = false;
     private String pendingLink = null;
 
+    // Colours of the page's current theme, so the status and navigation bars match it. Saved so the next launch starts right.
+    private boolean barsSet = false;
+    private int barBg = BG_LIGHT;
+    private boolean barDark = false;
+
+    // In-app updates: the APK is only ever fetched from the Loaf project's own addresses.
+    private static final String[] UPDATE_PREFIXES = {
+            "https://github.com/SANDHEEP2K24/Loaf/",
+            "https://raw.githubusercontent.com/SANDHEEP2K24/Loaf/",
+            "https://sandheep2k24.github.io/Loaf/"};
+    private final Handler handler = new Handler(Looper.getMainLooper());
+    private long updateId = -1;
+    private boolean installWhenBack = false;
+
     @Override
     protected void onCreate(Bundle state) {
         super.onCreate(state);
         prefs = getSharedPreferences("loaf", MODE_PRIVATE);
         pendingLink = linkFrom(getIntent());
+        barsSet = prefs.getBoolean("bars_set", false);
+        barBg = prefs.getInt("bars_bg", BG_LIGHT);
+        barDark = prefs.getBoolean("bars_dark", false);
         AlarmReceiver.ensureChannel(this);
 
         root = new FrameLayout(this);
@@ -170,8 +194,8 @@ public class MainActivity extends Activity {
 
     @SuppressWarnings("deprecation")
     private void applyBars() {
-        boolean dark = isDark();
-        int bg = dark ? BG_DARK : BG_LIGHT;
+        boolean dark = barsSet ? barDark : isDark();
+        int bg = barsSet ? barBg : (dark ? BG_DARK : BG_LIGHT);
         Window w = getWindow();
         root.setBackgroundColor(bg);
         web.setBackgroundColor(bg);
@@ -217,6 +241,10 @@ public class MainActivity extends Activity {
         foreground = true;
         applyBars();
         js("window.onAppResume&&onAppResume()");
+        if (installWhenBack) {
+            installWhenBack = false;
+            launchInstall();
+        }
     }
 
     @Override
@@ -248,6 +276,7 @@ public class MainActivity extends Activity {
 
     @Override
     protected void onDestroy() {
+        handler.removeCallbacks(pollDownload);
         if (web != null) {
             root.removeView(web);
             web.destroy();
@@ -286,6 +315,57 @@ public class MainActivity extends Activity {
             } catch (Exception e) {
                 return 0;
             }
+        }
+
+        @JavascriptInterface
+        public String versionName() {
+            try {
+                return getPackageManager().getPackageInfo(getPackageName(), 0).versionName;
+            } catch (Exception e) {
+                return "";
+            }
+        }
+
+        /** The page tells us its theme colour so the system bars match it, whatever the phone's own setting is. */
+        @JavascriptInterface
+        public void setBars(final String bgHex, final boolean dark) {
+            final int c;
+            try {
+                c = Color.parseColor(bgHex);
+            } catch (Exception e) {
+                return;
+            }
+            prefs.edit().putBoolean("bars_set", true).putInt("bars_bg", c).putBoolean("bars_dark", dark).apply();
+            runOnUiThread(new Runnable() {
+                @Override
+                public void run() {
+                    barsSet = true;
+                    barBg = c;
+                    barDark = dark;
+                    applyBars();
+                }
+            });
+        }
+
+        /** Downloads the new APK with the system download manager, then opens the installer. */
+        @JavascriptInterface
+        public void installUpdate(final String url) {
+            runOnUiThread(new Runnable() {
+                @Override
+                public void run() {
+                    startUpdate(url);
+                }
+            });
+        }
+
+        @JavascriptInterface
+        public void installDownloaded() {
+            runOnUiThread(new Runnable() {
+                @Override
+                public void run() {
+                    launchInstall();
+                }
+            });
         }
 
         @JavascriptInterface
@@ -381,6 +461,106 @@ public class MainActivity extends Activity {
             Vibrator v = (Vibrator) getSystemService(Context.VIBRATOR_SERVICE);
             if (v == null || !v.hasVibrator()) return;
             v.vibrate(VibrationEffect.createWaveform(new long[] {0, 300, 150, 300, 150, 500}, -1));
+        }
+    }
+
+    private void updateState(String state, int pct) {
+        js("window.onUpdateState&&onUpdateState('" + state + "'," + pct + ")");
+    }
+
+    private void startUpdate(String url) {
+        boolean allowed = false;
+        for (String p : UPDATE_PREFIXES) {
+            if (url != null && url.startsWith(p)) allowed = true;
+        }
+        if (!allowed) {
+            updateState("error", 0);
+            return;
+        }
+        if (Build.VERSION.SDK_INT >= 26 && !getPackageManager().canRequestPackageInstalls()) {
+            updateState("permission", 0);
+            try {
+                startActivity(new Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES, Uri.parse("package:" + getPackageName())));
+            } catch (Exception ignored) {
+            }
+            return;
+        }
+        try {
+            DownloadManager dm = (DownloadManager) getSystemService(Context.DOWNLOAD_SERVICE);
+            if (updateId >= 0) dm.remove(updateId);
+            File dir = getExternalFilesDir(Environment.DIRECTORY_DOWNLOADS);
+            if (dir != null) new File(dir, "Loaf-update.apk").delete();
+            DownloadManager.Request r = new DownloadManager.Request(Uri.parse(url));
+            r.setTitle("Loaf update");
+            r.setDescription("Downloading the new version");
+            r.setMimeType("application/vnd.android.package-archive");
+            r.setNotificationVisibility(DownloadManager.Request.VISIBILITY_VISIBLE);
+            r.setDestinationInExternalFilesDir(this, Environment.DIRECTORY_DOWNLOADS, "Loaf-update.apk");
+            updateId = dm.enqueue(r);
+            updateState("downloading", 0);
+            handler.removeCallbacks(pollDownload);
+            handler.post(pollDownload);
+        } catch (Exception e) {
+            updateId = -1;
+            updateState("error", 0);
+        }
+    }
+
+    private final Runnable pollDownload = new Runnable() {
+        @Override
+        public void run() {
+            if (updateId < 0) return;
+            DownloadManager dm = (DownloadManager) getSystemService(Context.DOWNLOAD_SERVICE);
+            Cursor c = null;
+            try {
+                c = dm.query(new DownloadManager.Query().setFilterById(updateId));
+                if (c == null || !c.moveToFirst()) {
+                    updateId = -1;
+                    updateState("error", 0);
+                    return;
+                }
+                int status = c.getInt(c.getColumnIndexOrThrow(DownloadManager.COLUMN_STATUS));
+                long done = c.getLong(c.getColumnIndexOrThrow(DownloadManager.COLUMN_BYTES_DOWNLOADED_SO_FAR));
+                long total = c.getLong(c.getColumnIndexOrThrow(DownloadManager.COLUMN_TOTAL_SIZE_BYTES));
+                if (status == DownloadManager.STATUS_SUCCESSFUL) {
+                    updateState("ready", 100);
+                    if (foreground) launchInstall();
+                    else installWhenBack = true;
+                    return;
+                }
+                if (status == DownloadManager.STATUS_FAILED) {
+                    updateId = -1;
+                    updateState("error", 0);
+                    return;
+                }
+                int pct = total > 0 ? (int) (done * 100 / total) : 0;
+                updateState("downloading", Math.max(0, Math.min(99, pct)));
+            } catch (Exception e) {
+                updateId = -1;
+                updateState("error", 0);
+                return;
+            } finally {
+                if (c != null) c.close();
+            }
+            handler.postDelayed(this, 500);
+        }
+    };
+
+    private void launchInstall() {
+        if (updateId < 0) return;
+        try {
+            DownloadManager dm = (DownloadManager) getSystemService(Context.DOWNLOAD_SERVICE);
+            Uri apk = dm.getUriForDownloadedFile(updateId);
+            if (apk == null) {
+                updateState("error", 0);
+                return;
+            }
+            Intent i = new Intent(Intent.ACTION_VIEW)
+                    .setDataAndType(apk, "application/vnd.android.package-archive")
+                    .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_ACTIVITY_NEW_TASK);
+            startActivity(i);
+        } catch (Exception e) {
+            updateState("error", 0);
         }
     }
 
