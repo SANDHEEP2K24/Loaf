@@ -1,0 +1,174 @@
+{
+  "id": "sandwich-loaf",
+  "num": 1,
+  "rev": 1,
+  "title": "Sandwich loaf",
+  "category": "Breads",
+  "desc": "Soft sliced bread for a 20 cm loaf tin, with a high-protein MillD option.",
+  "kicker": "20 cm loaf tin · conventional oven",
+  "added": "2026-12-11",
+  "tags": ["bread", "baking", "loaf", "millD", "high protein", "yeast"],
+  "yield": {"base": 1, "min": 1, "max": 3, "step": 1, "unit": ["loaf", "loaves"], "note": "Each in its own 20 cm tin"},
+  "serving": {"unit": ["slice", "slices"], "perYield": 10},
+  "options": [
+    {
+      "id": "flour",
+      "label": "Flour",
+      "default": "half",
+      "choices": [
+        {"id": "half", "name": "Half MillD", "desc": "Soft loaf with a big protein boost", "recommended": true},
+        {"id": "bread", "name": "Bread flour or maida", "desc": "Tallest, softest classic loaf"},
+        {"id": "full", "name": "100% MillD", "desc": "Dense, compact loaf with maximum protein"}
+      ]
+    }
+  ],
+  "vars": {
+    "temp": {"by": "flour", "half": 190, "bread": 200, "full": 190},
+    "height": {"by": "flour", "half": "about 1 cm above the rim of the tin", "bread": "about 2 cm above the rim of the tin", "full": "level with the rim or just above (it won't rise as high)"},
+    "bakeRange": {"by": "flour", "half": "35–40 min", "bread": "30–35 min", "full": "35–40 min"},
+    "foilAt": {"by": "flour", "half": 15, "bread": 20, "full": 15}
+  },
+  "ingredients": [
+    {"key": "millD", "name": "MillD high-protein atta", "amount": {"by": "flour", "half": 175, "bread": 0, "full": 350}, "unit": "g", "cup": 125, "protein": 46},
+    {"key": "flour", "name": "Bread flour or maida", "amount": {"by": "flour", "half": 175, "bread": 350, "full": 0}, "unit": "g", "cup": 125, "protein": 11},
+    {"key": "water", "name": "Lukewarm water", "note": {"by": "flour", "half": "about 38 °C; add up to {n} tbsp more if the dough is stiff", "bread": "about 38 °C: warm, not hot", "full": "about 38 °C; add up to {n} tbsp more if the dough is stiff"}, "amount": {"by": "flour", "half": 245, "bread": 225, "full": 260}, "unit": "ml"},
+    {"key": "yeast", "name": "Instant or active dry yeast", "amount": 5, "unit": "g", "tsp": 3.1},
+    {"key": "sugar", "name": "Sugar", "amount": 10, "unit": "g", "tsp": 4.2},
+    {"key": "salt", "name": "Salt", "amount": 6, "unit": "g", "tsp": 6},
+    {"key": "butter", "name": "Butter, softened", "note": "or neutral oil", "amount": 20, "unit": "g", "tbsp": 14},
+    {"key": "grease", "name": "Oil or butter for greasing", "note": "bowl and tin", "amount": 1, "unit": "tbsp"}
+  ],
+  "notes": [
+    {"text": "MillD soaks up more water than regular flour, so it gets extra water and a 15-minute rest before kneading. It contains **soy and peanut**, so mention that if you share the bread.", "when": {"flour": ["half", "full"]}}
+  ],
+  "steps": [
+    {
+      "id": "yeast",
+      "title": "Wake the yeast",
+      "timer": 600,
+      "range": "10 min · instant yeast can skip this",
+      "body": [
+        "In a large bowl, stir {amt:yeast} yeast and {amt:sugar} sugar into {amt:water} lukewarm water (about 38 °C: warm on your wrist, not hot).",
+        "**Active dry yeast:** start the timer and wait. **Instant yeast:** tap Next and carry on."
+      ],
+      "look": "A foamy layer on top. No foam after 10 minutes means the yeast is dead or the water was too hot. Start again with fresh yeast."
+    },
+    {
+      "id": "mix",
+      "title": "Mix the dough",
+      "est": 300,
+      "body": [
+        {"text": "Add {amt:millD} MillD, {amt:flour} bread flour or maida, and {amt:salt} salt.", "when": {"flour": "half"}},
+        {"text": "Add {amt:millD} MillD and {amt:salt} salt.", "when": {"flour": "full"}},
+        {"text": "Add {amt:flour} flour and {amt:salt} salt.", "when": {"flour": "bread"}},
+        "Stir with a spoon or your hand until no dry flour is left. It will look rough and shaggy, and that's right.",
+        {"text": "If it feels stiff and dry, add up to **{n} tbsp** more water.", "when": {"flour": ["half", "full"]}}
+      ],
+      "look": "No dry patches of flour left at the bottom of the bowl."
+    },
+    {
+      "id": "rest",
+      "title": "Rest the dough",
+      "when": {"flour": ["half", "full"]},
+      "timer": 900,
+      "range": "15 min",
+      "body": [
+        "Cover the bowl and leave the dough alone.",
+        "MillD soaks up water slowly. This rest makes the dough softer and much easier to knead."
+      ],
+      "look": "The dough feels softer and less dry when you press it."
+    },
+    {
+      "id": "knead",
+      "title": "Knead",
+      "timer": {"by": "flour", "half": 720, "bread": 600, "full": 720},
+      "range": {"by": "flour", "half": "10–12 min", "bread": "10 min", "full": "10–12 min"},
+      "body": [
+        "Add {amt:butter} softened butter and squish it into the dough, then tip it onto a clean counter.",
+        "Push the dough away with the heel of your hand, fold it back, give it a quarter turn and repeat. It starts sticky: oil your hands instead of adding lots of flour."
+      ],
+      "look": {"by": "flour", "half": "Smooth and springy. MillD dough stays a little tacky and won't stretch as thin as plain dough, so stop once it's smooth.", "bread": "Smooth and springy. A small piece stretches thin enough to see light through without tearing.", "full": "Smooth and springy. MillD dough stays a little tacky and won't stretch as thin as plain dough, so stop once it's smooth."}
+    },
+    {
+      "id": "rise1",
+      "title": "First rise",
+      "timer": {"by": "flour", "half": 4500, "bread": 4500, "full": 5400},
+      "range": {"by": "flour", "half": "60–90 min · judge by size, not the clock", "bread": "60–90 min · judge by size, not the clock", "full": "75–120 min · judge by size, not the clock"},
+      "body": [
+        "Grease a bowl with a little oil, put the dough in and turn it once to coat. Cover with cling film or a damp cloth.",
+        "Leave it somewhere warm. In a cold kitchen, put the bowl inside the switched-off oven with a bowl of hot water beside it."
+      ],
+      "look": "About double the size. Press in a floured finger: if the dent springs back slowly, it's ready."
+    },
+    {
+      "id": "shape",
+      "title": "{pl:Grease the tin and shape|Grease the tins and shape}",
+      "est": 600,
+      "body": [
+        "Grease {pl:your 20 cm tin|your {n} tins} well, including the corners.",
+        {"text": "Divide the dough into {n} equal pieces (weigh them for even loaves), then shape each one the same way.", "when": {"nMin": 2}},
+        "Press the dough down gently to let the air out. Pat it into a rectangle about 20 cm wide and 25 cm long.",
+        "Roll it up tightly from a short edge, pressing each turn to seal. Pinch the seam closed, tuck the ends under and place it in the tin seam-side down."
+      ],
+      "look": "A smooth, tight top with the seam underneath."
+    },
+    {
+      "id": "rise2",
+      "title": "Second rise",
+      "timer": {"by": "flour", "half": 3000, "bread": 3000, "full": 3600},
+      "range": {"by": "flour", "half": "40–60 min", "bread": "40–60 min", "full": "45–75 min"},
+      "alerts": [
+        {"key": "preheat", "rem": 1800, "title": "Preheat the oven to {var:temp} °C", "text": "Use top and bottom heat (no fan), with the rack in the lower-middle position."}
+      ],
+      "body": [
+        "Cover loosely and leave the dough to rise again.",
+        "About 30 minutes before the end, preheat the oven to **{var:temp} °C** (top and bottom heat, no fan) with the rack in the lower-middle position. Loaf will remind you."
+      ],
+      "look": "The top of the dough is {var:height}."
+    },
+    {
+      "id": "bake",
+      "title": "Bake",
+      "timer": {"by": "flour", "half": 2280, "bread": 1920, "full": 2280},
+      "multiExtra": 300,
+      "range": "{var:bakeRange}{pl:| + 5 min for {n} tins}",
+      "clearBanners": ["preheat"],
+      "alerts": [
+        {"key": "foil", "after": {"by": "flour", "half": 900, "bread": 1200, "full": 900},
+         "title": {"by": "flour", "half": "Cover the top with foil", "bread": "Check the top of the loaf", "full": "Cover the top with foil"},
+         "text": {"by": "flour", "half": "Lay a sheet of foil loosely over the top. High-protein dough browns fast.", "bread": "If it's already deep brown, lay a sheet of foil loosely over it.", "full": "Lay a sheet of foil loosely over the top. High-protein dough browns fast."}}
+      ],
+      "body": [
+        "Bake at **{var:temp} °C**{pl:.| with the tins side by side, a few cm apart.}",
+        {"by": "flour",
+         "half": "After {var:foilAt} minutes, cover the top loosely with foil. Loaf will remind you.",
+         "bread": "If the top browns too fast, cover it loosely with foil after about {var:foilAt} minutes. Loaf will remind you to check.",
+         "full": "After {var:foilAt} minutes, cover the top loosely with foil. Loaf will remind you."}
+      ],
+      "look": "Deep golden brown. Tip it out and tap the bottom: it sounds hollow. A thermometer in the middle reads 90–95 °C. Not there yet? Back in the tin for 5 more minutes."
+    },
+    {
+      "id": "cool",
+      "title": "Cool before slicing",
+      "timer": 3600,
+      "range": "at least 1 hour",
+      "body": [
+        "Turn the loaf out of the tin straight away so the bottom doesn't go soggy, and set it on a wire rack.",
+        "Don't slice it hot. The inside is still cooking and turns gummy if you cut it early."
+      ],
+      "look": "Only barely warm when you touch the bottom."
+    }
+  ],
+  "finish": {
+    "title": "Your loaf is ready",
+    "text": "Keep it wrapped at room temperature for up to 3 days, or slice and freeze."
+  },
+  "tips": [
+    {"title": "Is it done?", "icon": "check", "items": ["Deep golden brown all over, including the sides when you tip it out.", "Tap the bottom: it should sound hollow.", "Most reliable: a thermometer in the centre reads 90–95 °C.", "Not there yet? Put it back in the tin for 5 more minutes."]},
+    {"title": "Dough didn't rise", "icon": "sun", "items": ["Old or dead yeast. Test it in warm water with a pinch of sugar: no foam in 10 minutes means replace it.", "Water above about 45 °C kills yeast. It should feel warm, not hot.", "A cold room slows everything down. Give it more time, or put the bowl in the switched-off oven with a bowl of hot water beside it.", "Salt poured directly onto the yeast can slow it. Add salt with the flour."]},
+    {"title": "Loaf is dense or heavy", "icon": "box", "items": ["Under-kneaded: knead until smooth and springy.", "Under-risen: wait until the dough really doubles, and for the second rise to reach the rim.", "Too much flour added while kneading. Oil your hands instead.", "100% MillD bakes dense by nature. Half MillD gives a much softer loaf."]},
+    {"title": "Top too dark, middle underdone", "icon": "flame", "items": ["Cover with foil earlier. MillD loaves need it after about 15 minutes.", "Move the rack one level lower.", "Many home ovens run hot. Try 10 °C lower, or check with an oven thermometer."]},
+    {"title": "Gummy or wet inside", "icon": "drop", "items": ["Sliced too soon. Let it cool for at least an hour.", "Underbaked. Next time bake until it reads 90–95 °C inside, or 5 minutes longer."]},
+    {"title": "Storing your loaf", "icon": "box", "items": ["Wrapped at room temperature: up to 3 days.", "Freeze sliced, in a bag: up to 1 month. Toast straight from frozen.", "The fridge makes bread go stale faster, so skip it."]}
+  ]
+}

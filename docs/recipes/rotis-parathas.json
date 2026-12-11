@@ -1,0 +1,167 @@
+{
+  "id": "rotis-parathas",
+  "num": 2,
+  "rev": 1,
+  "title": "Rotis & parathas",
+  "category": "Breads",
+  "desc": "Soft everyday rotis or flaky layered parathas, with MillD high-protein atta or regular atta.",
+  "kicker": "Tawa · gas or electric stove",
+  "added": "2026-12-11",
+  "tags": ["roti", "chapati", "phulka", "paratha", "flatbread", "atta", "millD", "high protein"],
+  "yield": {"base": 6, "min": 2, "max": 24, "step": 2, "unit": {"by": "style", "roti": ["roti", "rotis"], "paratha": ["paratha", "parathas"]}},
+  "serving": {"unit": {"by": "style", "roti": ["roti", "rotis"], "paratha": ["paratha", "parathas"]}, "perYield": 1},
+  "options": [
+    {
+      "id": "style",
+      "label": "Make",
+      "default": "roti",
+      "choices": [
+        {"id": "roti", "name": "Rotis", "desc": "Thin, soft and puffed, like phulkas"},
+        {"id": "paratha", "name": "Parathas", "desc": "Layered and pan-fried with ghee"}
+      ]
+    },
+    {
+      "id": "flour",
+      "label": "Flour",
+      "default": "millD",
+      "choices": [
+        {"id": "millD", "name": "MillD", "desc": "Most protein, and made for rotis", "recommended": true},
+        {"id": "half", "name": "Half MillD, half atta", "desc": "A softer middle ground"},
+        {"id": "atta", "name": "Regular atta", "desc": "Classic whole wheat"}
+      ]
+    }
+  ],
+  "vars": {
+    "ball": {"by": "style", "roti": "each about the size of a lime (around 55 g)", "paratha": "each a little bigger than a lime (around 70 g)"}
+  },
+  "ingredients": [
+    {"key": "millD", "name": "MillD high-protein atta", "amount": {"by": "flour", "millD": {"by": "style", "roti": 200, "paratha": 240}, "half": {"by": "style", "roti": 100, "paratha": 120}, "atta": 0}, "unit": "g", "cup": 120, "protein": 46},
+    {"key": "atta", "name": "Whole wheat atta", "amount": {"by": "flour", "millD": 0, "half": {"by": "style", "roti": 100, "paratha": 120}, "atta": {"by": "style", "roti": 200, "paratha": 240}}, "unit": "g", "cup": 120, "protein": 12},
+    {"key": "water", "name": "Warm water", "note": "add it a little at a time; you may not need all of it", "amount": {"by": "flour", "millD": {"by": "style", "roti": 150, "paratha": 180}, "half": {"by": "style", "roti": 140, "paratha": 168}, "atta": {"by": "style", "roti": 130, "paratha": 156}}, "unit": "ml"},
+    {"key": "salt", "name": "Salt", "note": {"by": "style", "roti": "optional", "paratha": ""}, "amount": {"by": "style", "roti": 0.25, "paratha": 0.5}, "unit": "tsp"},
+    {"key": "oil", "name": "Oil or ghee, for the dough", "amount": 1, "unit": "tsp"},
+    {"key": "ghee", "name": "Ghee or oil, for cooking", "note": {"by": "style", "roti": "optional, to brush on the hot rotis", "paratha": "for layering and frying"}, "amount": {"by": "style", "roti": 1, "paratha": 3}, "unit": "tbsp"},
+    {"key": "dust", "name": "Extra flour, for rolling", "amount": 3, "unit": "tbsp"}
+  ],
+  "notes": [
+    {"text": "MillD needs about 15% more warm water than regular atta and a 15-minute rest. Both are built into this recipe. It contains **soy and peanut**, so mention that if you share.", "when": {"flour": ["millD", "half"]}}
+  ],
+  "steps": [
+    {
+      "id": "dough",
+      "title": "Make the dough",
+      "est": 300,
+      "body": [
+        {"text": "In a wide bowl or paraat, mix {amt:millD} MillD with {amt:salt} salt.", "when": {"flour": "millD"}},
+        {"text": "In a wide bowl or paraat, mix {amt:millD} MillD, {amt:atta} atta and {amt:salt} salt.", "when": {"flour": "half"}},
+        {"text": "In a wide bowl or paraat, mix {amt:atta} atta with {amt:salt} salt.", "when": {"flour": "atta"}},
+        "Add the warm water a little at a time ({amt:water} in total), mixing with your fingers until the flour comes together into a rough ball.",
+        {"text": "MillD drinks about 15% more water than regular atta. That's already in the amount.", "when": {"flour": ["millD", "half"]}}
+      ],
+      "look": "No dry flour left in the bowl. If it's crumbly, add water a teaspoon at a time."
+    },
+    {
+      "id": "knead",
+      "title": "Knead",
+      "timer": 300,
+      "range": "4–5 min",
+      "body": [
+        "Knead for 4–5 minutes, pressing with your knuckles and folding the dough over itself.",
+        "Add {amt:oil} oil and knead it in until the dough is smooth."
+      ],
+      "look": "Soft and smooth, and it doesn't stick to your fingers. A fingertip leaves a dent easily. Stiff dough cooks up hard."
+    },
+    {
+      "id": "rest",
+      "title": "Rest the dough",
+      "timer": {"by": "flour", "millD": 900, "half": 900, "atta": 1200},
+      "range": {"by": "flour", "millD": "15 min", "half": "15 min", "atta": "20–30 min"},
+      "body": [
+        "Cover the dough with a damp cloth or a lid and let it rest.",
+        {"text": "MillD needs this rest to soak up the water. It makes the dough softer and easier to roll.", "when": {"flour": ["millD", "half"]}}
+      ],
+      "look": "The dough feels softer and more relaxed when you press it."
+    },
+    {
+      "id": "divide",
+      "title": "Divide into balls",
+      "est": 180,
+      "body": [
+        "Knead the dough for a few seconds, then divide it into **{n}** equal balls, {var:ball}.",
+        "Roll each one between your palms until smooth, and keep them covered so they don't dry out."
+      ],
+      "look": "Smooth balls with no cracks."
+    },
+    {
+      "id": "tawa",
+      "title": "Heat the tawa",
+      "timer": 180,
+      "range": "2–3 min",
+      "body": [
+        "Heat a tawa or flat pan on medium-high. Roll out the first one while it heats."
+      ],
+      "look": "A pinch of flour sprinkled on the tawa browns in a few seconds."
+    },
+    {
+      "id": "roll",
+      "title": {"by": "style", "roti": "Roll a roti", "paratha": "Roll and fold a paratha"},
+      "est": 60,
+      "body": {"by": "style",
+        "roti": [
+          "Dip a ball in the dry flour, flatten it and roll it into a thin, even circle about 15–18 cm across. Turn it a little after every few strokes so it stays round.",
+          "Dust off the extra flour before cooking: it burns on the tawa."
+        ],
+        "paratha": [
+          "Dip a ball in the dry flour and roll it into a 10 cm circle.",
+          "Brush with a little ghee and sprinkle with flour. Fold it in half, brush and sprinkle again, then fold in half once more to make a triangle.",
+          "Dust with flour and roll it gently into a triangle about 3 mm thick, with sides of about 18 cm."
+        ]
+      },
+      "look": {"by": "style", "roti": "The same thickness all over. Thin edges with a thick middle won't puff.", "paratha": "Evenly rolled, with the layers sealed at the edges."}
+    },
+    {
+      "id": "cook",
+      "title": {"by": "style", "roti": "Cook the rotis", "paratha": "Cook the parathas"},
+      "timer": {"by": "style", "roti": 90, "paratha": 180},
+      "repeat": true,
+      "repeatLabel": {"by": "style", "roti": "Next roti", "paratha": "Next paratha"},
+      "range": {"by": "style", "roti": "about 1½ min per roti", "paratha": "about 3 min per paratha"},
+      "body": {"by": "style",
+        "roti": [
+          "Put the roti on the hot tawa. When small bubbles appear, after 15–20 seconds, flip it.",
+          "Cook the second side for 30–40 seconds until it has light brown spots.",
+          "**To puff it:** lift it with tongs and hold it over a medium gas flame. It puffs in a few seconds; flip once. On an electric stove, press the edges gently with a folded cloth while it's on the tawa instead.",
+          {"text": "MillD browns a little faster than regular atta. If the spots get dark before the roti is cooked, turn the heat down a notch.", "when": {"flour": ["millD", "half"]}},
+          "Start the timer for each roti, and roll the next one while this one cooks."
+        ],
+        "paratha": [
+          "Put the paratha on the hot tawa and cook for about 30 seconds, until the underside has a few light spots. Flip.",
+          "Brush the top with ghee, flip, and press gently with a spatula. Brush the other side, flip again, and cook until both sides have golden-brown spots: about 2–3 minutes in all.",
+          {"text": "MillD browns a little faster than regular atta. If the spots get dark before the paratha is cooked through, turn the heat down a notch.", "when": {"flour": ["millD", "half"]}},
+          "Start the timer for each paratha, and roll the next one while this one cooks."
+        ]
+      },
+      "look": {"by": "style", "roti": "Light brown spots on both sides, and puffed up if you used the flame.", "paratha": "Golden-brown spots on both sides and crisp edges, with no raw, doughy patches."}
+    },
+    {
+      "id": "serve",
+      "title": "Keep warm and serve",
+      "est": 60,
+      "body": [
+        "Stack them in a cloth-lined casserole, or wrap them in a clean kitchen towel, to keep them soft.",
+        {"text": "Brush the hot rotis with {amt:ghee} ghee if you like.", "when": {"style": "roti"}}
+      ],
+      "look": "Soft and bendy after a few minutes in the casserole."
+    }
+  ],
+  "finish": {
+    "title": {"by": "style", "roti": "Your rotis are ready", "paratha": "Your parathas are ready"},
+    "text": "Leftover dough keeps for a day in a closed box in the fridge. Let it warm up for 10 minutes before rolling."
+  },
+  "tips": [
+    {"title": "Hard or chewy rotis", "icon": "box", "items": ["The dough was too stiff. Next time add a little more water so it's soft.", "Skipped the rest. Let MillD dough rest the full 15 minutes.", "Cooked too long on low heat. Keep the tawa hot so each side cooks quickly.", "Keep cooked rotis covered so they don't dry out."]},
+    {"title": "Rotis won't puff", "icon": "sun", "items": ["Uneven rolling. Thin edges and a thick middle can't trap steam, so roll evenly.", "The tawa wasn't hot enough for the first side.", "A tear or hole lets the steam escape.", "MillD rotis may puff a little less than regular atta. They're still soft."]},
+    {"title": "Sticky dough", "icon": "drop", "items": ["Too much water. Knead in a spoonful of flour.", "Oil your hands and let the dough rest. It firms up a little as it rests."]},
+    {"title": "About MillD", "icon": "info", "items": ["About 46 g protein per 100 g, against about 12 g for regular atta.", "It needs about 15% more warm water and a 15-minute rest. That's the brand's own instruction.", "Contains wheat, soy and peanut, so check for allergies before you share."]}
+  ]
+}

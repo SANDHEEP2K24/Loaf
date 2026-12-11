@@ -1,0 +1,12 @@
+# Never commit the signing key: anyone with it can publish updates as Loaf.
+android/signing/
+*.jks
+*.keystore
+keystore.properties
+# Build output
+android/build/
+android/out/
+android/app/src/main/assets/index.html
+android/app/src/main/assets/recipes/
+__pycache__/
+.DS_Store
