@@ -2,10 +2,10 @@
 
 Our family recipe app. Each recipe has step-by-step cooking with timers, adjustable quantities, grams or cups, and protein estimates.
 
-**Open it:** https://sandheep2k24.github.io/Loaf/
+**Open it:** https://sandheep2k24.github.io/Loaf/ (works once GitHub Pages is switched on: Settings → Pages → Deploy from a branch → `main` → `/docs`)
 
 - **iPhone:** open the link in Safari, tap Share, then **Add to Home Screen**.
-- **Android:** install [the Android app](https://sandheep2k24.github.io/Loaf/download/Loaf.apk). It sends timer alerts even when Loaf is closed. You can also add the web page to your Home screen from Chrome's ⋮ menu.
+- **Android:** [download the Android app](https://github.com/SANDHEEP2K24/Loaf/raw/main/docs/download/Loaf.apk) and open the file to install it. It sends timer alerts even when Loaf is closed. You can also add the web page to your Home screen from Chrome's ⋮ menu.
 
 New recipes appear automatically. Nobody needs to reinstall.
 
