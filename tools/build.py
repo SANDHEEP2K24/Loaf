@@ -22,10 +22,13 @@ SKIP = {"all.json"}
 UNITS = {"g", "ml", "tsp", "tbsp", "pc", "taste"}
 ICONS = {"check", "sun", "box", "flame", "drop", "leaf", "info", "bell"}
 # What an ingredient can contain. Diets and allergies in the app are built from these.
-TAGS = {"meat", "fish", "egg", "dairy", "honey", "onion", "garlic", "root", "peanut", "nuts", "soy", "gluten", "sesame", "yeast"}
+TAGS = {"meat", "fish", "egg", "dairy", "honey", "onion", "garlic", "root", "peanut", "nuts", "soy", "gluten", "sesame", "yeast", "shellfish", "mustard", "celery", "coconut"}
 DIETS = {"vegetarian", "eggetarian", "nonveg", "vegan", "jain"}
 SWAP_FIELDS = {"name", "short", "note", "amount", "unit", "cup", "tsp", "tbsp", "protein", "contains", "whole", "skip"}
 FIREBASE = ROOT / "tools" / "firebase.json"
+IMAGES = RECIPES / "images"
+IMAGE_EXT = (".jpg", ".jpeg", ".png", ".webp", ".svg")
+MAX_IMAGE = 400 * 1024
 
 errors = []
 
@@ -147,6 +150,29 @@ def stamp_build():
         page.write_text(new, encoding="utf-8")
 
 
+def attach_image(r, fname):
+    """Sets r['image'] to a file in docs/recipes/images. An 'image' field wins; otherwise images/<id>.jpg (or png, webp, svg) is picked up."""
+    rid = r.get("id", fname)
+    name = r.get("image")
+    if name:
+        if not re.fullmatch(r"[\w.-]+", name) or not name.lower().endswith(IMAGE_EXT):
+            err(rid, f"image '{name}' must be a file name in docs/recipes/images ending in {', '.join(IMAGE_EXT)}")
+            return
+        if not (IMAGES / name).exists():
+            err(rid, f"image '{name}' is not in docs/recipes/images")
+            return
+    else:
+        for ext in IMAGE_EXT:
+            if (IMAGES / (rid + ext)).exists():
+                name = rid + ext
+                break
+    if name:
+        size = (IMAGES / name).stat().st_size
+        if size > MAX_IMAGE:
+            err(rid, f"image {name} is {size // 1024} KB; keep it under {MAX_IMAGE // 1024} KB (about 1000 px wide is plenty)")
+        r["image"] = name
+
+
 def main():
     recipes = []
     for f in sorted(RECIPES.glob("*.json")):
@@ -158,6 +184,7 @@ def main():
             err(f.name, f"invalid JSON: {e}")
             continue
         check(r, f.name)
+        attach_image(r, f.name)
         recipes.append(r)
     ids = [r.get("id") for r in recipes]
     nums = [r.get("num") for r in recipes]

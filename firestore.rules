@@ -6,9 +6,11 @@ service cloud.firestore {
       allow read, delete: if request.auth != null && request.auth.uid == uid;
       allow create, update: if request.auth != null && request.auth.uid == uid
         && request.resource.data.keys().hasOnly(['name', 'diet', 'allergies', 'spice', 'servings', 'proteinGoal',
-                                                 'units', 'favourites', 'recipePrefs', 'showAll', 'updated'])
+                                                 'units', 'favourites', 'recipePrefs', 'showAll', 'updated', 'photo'])
         && request.resource.data.name is string
-        && request.resource.data.name.size() <= 60;
+        && request.resource.data.name.size() <= 60
+        && (!('photo' in request.resource.data)
+            || (request.resource.data.photo is string && request.resource.data.photo.size() <= 45000));
     }
   }
 }

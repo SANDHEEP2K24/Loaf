@@ -28,6 +28,7 @@ import android.view.WindowManager;
 import android.webkit.JavascriptInterface;
 import android.webkit.ValueCallback;
 import android.webkit.WebResourceRequest;
+import android.webkit.WebChromeClient;
 import android.webkit.WebResourceResponse;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
@@ -72,6 +73,10 @@ public class MainActivity extends Activity {
     private final Handler handler = new Handler(Looper.getMainLooper());
     private long updateId = -1;
     private boolean installWhenBack = false;
+
+    // The picture chooser for the profile photo.
+    private static final int REQ_PICK = 42;
+    private ValueCallback<Uri[]> pickCallback;
 
     @Override
     protected void onCreate(Bundle state) {
@@ -143,6 +148,20 @@ public class MainActivity extends Activity {
                 deliverLink();
             }
         });
+        web.setWebChromeClient(new WebChromeClient() {
+            @Override
+            public boolean onShowFileChooser(WebView view, ValueCallback<Uri[]> callback, FileChooserParams params) {
+                if (pickCallback != null) pickCallback.onReceiveValue(null);
+                pickCallback = callback;
+                try {
+                    startActivityForResult(params.createIntent(), REQ_PICK);
+                } catch (Exception e) {
+                    pickCallback = null;
+                    return false;
+                }
+                return true;
+            }
+        });
         web.addJavascriptInterface(new Bridge(), "Android");
         applyBars();
         web.loadUrl("https://" + HOST + "/index.html");
@@ -157,6 +176,8 @@ public class MainActivity extends Activity {
         if (path.endsWith(".js")) return "application/javascript";
         if (path.endsWith(".json")) return "application/json";
         if (path.endsWith(".png")) return "image/png";
+        if (path.endsWith(".jpg") || path.endsWith(".jpeg")) return "image/jpeg";
+        if (path.endsWith(".webp")) return "image/webp";
         if (path.endsWith(".svg")) return "image/svg+xml";
         return "application/octet-stream";
     }
@@ -263,6 +284,15 @@ public class MainActivity extends Activity {
                 if (!"\"1\"".equals(v)) moveTaskToBack(true);
             }
         });
+    }
+
+    @Override
+    protected void onActivityResult(int code, int result, Intent data) {
+        super.onActivityResult(code, result, data);
+        if (code == REQ_PICK && pickCallback != null) {
+            pickCallback.onReceiveValue(WebChromeClient.FileChooserParams.parseResult(result, data));
+            pickCallback = null;
+        }
     }
 
     @Override

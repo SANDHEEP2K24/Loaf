@@ -24,6 +24,8 @@ python3 ../tools/build.py
 mkdir -p "$SRC/assets/recipes"
 cp ../docs/index.html "$SRC/assets/index.html"
 cp ../docs/recipes/bundle.js "$SRC/assets/recipes/bundle.js"
+rm -rf "$SRC/assets/recipes/images" && mkdir -p "$SRC/assets/recipes/images"
+cp ../docs/recipes/images/* "$SRC/assets/recipes/images/" 2>/dev/null || true
 
 "$AAPT2" compile --dir "$SRC/res" -o "$B/compiled/res.zip"
 "$AAPT2" link -o "$B/unsigned.apk" -I "$ANDROID_JAR" \

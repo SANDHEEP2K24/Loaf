@@ -21,6 +21,8 @@ GitHub Pages republishes within a minute or two. The web app and the Android app
 | `title`, `desc`, `kicker` | Name, one-line description, and the small line above the title. |
 | `category` | Shown as a filter chip, e.g. Breads, Breakfast, Mains, Drinks, Desserts. |
 | `tags` | Extra search words, such as Hindi names. |
+| `image` | Optional. A file in `images/` (see below). Left out, `images/<id>.jpg`, `.png`, `.webp` or `.svg` is picked up automatically. |
+| `imageAlt` | Optional. A short description of the picture for screen readers. |
 | `yield` | `{base, min, max, step, unit:[singular, plural], note}`. Amounts are written for `base` and scale with the stepper. |
 | `serving` | `{unit:[singular, plural], perYield}`. Used for "protein per slice" and similar. |
 | `options` | Choices such as flour type: `{id, label, default, choices:[{id, name, desc, recommended}]}`. |
@@ -30,6 +32,12 @@ GitHub Pages republishes within a minute or two. The web app and the Android app
 | `steps` | See below. Up to 24 steps. |
 | `finish` | `{title, text}` shown when cooking is finished. |
 | `tips` | `[{icon, title, items:[...], open}]`. Icons: check, sun, box, flame, drop, leaf, info, bell. |
+
+### Pictures
+
+Put one picture per recipe in `docs/recipes/images/` and name it after the recipe, for example `masala-chai.jpg`. Run `python3 tools/build.py`; it finds the file and rejects anything over 400 KB. About 1000 px wide at JPEG quality 80 is plenty, and the picture is shown at 16:10, so keep the dish in the middle.
+
+The Android app bundles the pictures it was built with and downloads the rest from the website the first time they are shown. If a picture can't be loaded, the recipe shows its usual category icon. To change a picture that is already published, save it under a new name and set `image` to it, because phones keep the old copy.
 
 ### Values that depend on an option
 

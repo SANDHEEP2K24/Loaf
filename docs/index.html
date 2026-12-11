@@ -68,6 +68,13 @@ h1,h2,h3{margin:0;font-family:var(--serif);font-weight:700;letter-spacing:-.01em
 .rcard:active{transform:scale(.99)}
 .thumb{flex:none;width:66px;height:66px;border-radius:18px;background:var(--soft);display:grid;place-items:center;color:var(--accent)}
 .thumb svg{width:36px;height:36px}
+.thumb.photo{width:84px;height:84px;position:relative;overflow:hidden;border-radius:16px}
+.thumb.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.shot{margin-top:6px;border-radius:20px;overflow:hidden;background:var(--soft);aspect-ratio:16/10;box-shadow:var(--shadow);border:1px solid var(--line)}
+.shot img{width:100%;height:100%;object-fit:cover;display:block}
+.shot + .hero{margin-top:12px}
+.shot + .hero .art{display:none}
+.shot + .hero .kicker,.shot + .hero h1,.shot + .hero .desc{max-width:100%}
 .rc-body{flex:1;min-width:0;padding-right:34px}
 .rc-cat{font:700 11.5px/1.2 system-ui;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:flex;gap:6px;align-items:center}
 .newb{background:var(--accent);color:var(--accent-ink);border-radius:6px;padding:3px 6px;font:800 10.5px/1 system-ui;letter-spacing:.05em}
@@ -229,7 +236,12 @@ nav.tabs .live{position:absolute;top:8px;left:calc(50% + 14px);width:9px;height:
 .btn[disabled]{opacity:.65;pointer-events:none}
 .spin{width:18px;height:18px;border-radius:50%;border:2.5px solid currentColor;border-right-color:transparent;animation:rot .8s linear infinite}
 @keyframes rot{to{transform:rotate(360deg)}}
-.avatar{flex:none;width:56px;height:56px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font:700 24px/1 var(--serif)}
+.avatar{flex:none;width:64px;height:64px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font:700 26px/1 var(--serif);position:relative;border:0;padding:0}
+.avatar img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
+.avatar .cam{position:absolute;right:-3px;bottom:-3px;width:24px;height:24px;border-radius:50%;background:var(--card);color:var(--ink);border:1.5px solid var(--line);display:grid;place-items:center}
+.avatar .cam svg{width:13px;height:13px}
+.avatar.big{width:88px;height:88px;font-size:36px;margin:2px auto 14px}
+nav.tabs .tabav{width:26px;height:26px;border-radius:50%;object-fit:cover;display:block}
 .toggles{display:flex;flex-wrap:wrap;gap:8px}
 .tg{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:9px 14px;font:700 14px/1 system-ui;color:var(--ink)}
 .tg.on{background:var(--warn-soft);border-color:var(--warn);color:var(--warn)}
@@ -258,6 +270,9 @@ nav.tabs button{font-size:11.5px}
 nav.tabs .pill{width:52px}
 
 /* Appearance & updates */
+.addrow{display:flex;gap:8px;align-items:center;margin-top:12px}
+.addrow .input{flex:1;min-width:0;padding:11px 13px;font-size:15px}
+.addrow .btn{flex:none}
 .seg.wide{display:flex}
 .seg.wide button{flex:1;padding:9px 0;font-size:14px}
 .swatches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
@@ -271,6 +286,7 @@ nav.tabs .pill{width:52px}
 <script>(function(){try{var a=window.Android,raw=a?(a.getItem?a.getItem("state"):a.load()):localStorage.getItem("loaf:state"),t=(JSON.parse(raw||"{}")||{}).theme||{},m=t.mode,e=document.documentElement,d=m==="dark"||(m!=="light"&&(a&&a.isDark?a.isDark():matchMedia("(prefers-color-scheme: dark)").matches));if(d)e.classList.add("dark");if(t.palette)e.setAttribute("data-p",t.palette);e.style.colorScheme=d?"dark":"light"}catch(x){}})()</script>
 </head>
 <body>
+<input type="file" id="photoIn" accept="image/*" hidden>
 <div id="app">
   <header class="top">
     <button class="brand" data-a="go" data-v="#/" aria-label="Loaf home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27V15.5C5 9.5 9.5 6 16 6s11 3.5 11 9.5V27a1.5 1.5 0 0 1-1.5 1.5h-19A1.5 1.5 0 0 1 5 27Z" fill="var(--accent)"/><path d="M11 12.5l2.5 3M15.5 11l2.5 3.5M20 12.5l2.2 3" stroke="var(--card)" stroke-width="2" stroke-linecap="round"/></svg>Loaf</button>
@@ -284,7 +300,7 @@ nav.tabs .pill{width:52px}
 <script>
 "use strict";
 var IS_APP = !!window.Android;
-var APP_BUILD = "50b8b33a";
+var APP_BUILD = "39e33d5d";
 var SITE = "https://sandheep2k24.github.io/Loaf/";
 var REMOTE = IS_APP ? SITE + "recipes/all.json" : "recipes/all.json";
 
@@ -385,8 +401,36 @@ var DIET_INFO = {
   vegan: {name:"Vegan", desc:"No meat, fish, eggs, dairy or honey", avoid:["meat", "fish", "egg", "dairy", "honey"]},
   jain: {name:"Jain", desc:"Vegetarian, with no onion, garlic or root vegetables", avoid:["meat", "fish", "egg", "honey", "onion", "garlic", "root"]}
 };
-var ALLERGENS = [["peanut", "Peanut"], ["nuts", "Tree nuts"], ["dairy", "Milk"], ["egg", "Egg"], ["soy", "Soy"], ["gluten", "Gluten (wheat)"], ["sesame", "Sesame"]];
-var TAG_WORD = {meat:"meat", fish:"fish", egg:"egg", dairy:"dairy", honey:"honey", onion:"onion", garlic:"garlic", root:"root vegetables", peanut:"peanut", nuts:"tree nuts", soy:"soy", gluten:"gluten", sesame:"sesame", yeast:"yeast"};
+var ALLERGENS = [["peanut", "Peanut"], ["nuts", "Tree nuts"], ["dairy", "Milk"], ["egg", "Egg"], ["soy", "Soy"], ["gluten", "Gluten (wheat)"], ["sesame", "Sesame"],
+                 ["fish", "Fish"], ["shellfish", "Shellfish"], ["mustard", "Mustard"], ["celery", "Celery"], ["coconut", "Coconut"], ["onion", "Onion"], ["garlic", "Garlic"], ["yeast", "Yeast"]];
+var ALLERGEN_IDS = ALLERGENS.map(function(a){ return a[0]; });
+var TAG_WORD = {meat:"meat", fish:"fish", egg:"egg", dairy:"dairy", honey:"honey", onion:"onion", garlic:"garlic", root:"root vegetables", peanut:"peanut", nuts:"tree nuts", soy:"soy", gluten:"gluten", sesame:"sesame", yeast:"yeast", shellfish:"shellfish", mustard:"mustard", celery:"celery", coconut:"coconut"};
+/* "peanuts", "Milk", "prawns" and so on are mapped to the standard chip instead of becoming a custom word. */
+var ALLERGEN_ALIAS = {groundnut:"peanut", "tree nut":"nuts", nut:"nuts", lactose:"dairy", "cow milk":"dairy", wheat:"gluten", prawn:"shellfish", shrimp:"shellfish", "mustard seed":"mustard", "sesame seed":"sesame"};
+function knownAllergen(w){
+  var one = w.length > 3 ? w.replace(/(es|s)$/, "") : w, hit = null;
+  [w, one].forEach(function(x){
+    if(hit) return;
+    ALLERGENS.forEach(function(a){ if(!hit && (a[0] === x || a[1].toLowerCase() === x)) hit = a[0]; });
+    if(!hit && ALLERGEN_ALIAS[x]) hit = ALLERGEN_ALIAS[x];
+  });
+  return hit;
+}
+/* Anything else a person avoids is saved in the same list as "other:word" and matched against ingredient names. */
+function cleanWord(w){ return String(w || "").toLowerCase().replace(/[^a-z0-9 \-]/g, " ").replace(/\s+/g, " ").trim().slice(0, 30); }
+function otherWords(list){ return (list || []).filter(function(t){ return /^other:/.test(t); }).map(function(t){ return t.slice(6); }); }
+function cleanAllergies(list){
+  var seen = {}, out = [];
+  (Array.isArray(list) ? list : []).forEach(function(t){
+    t = String(t);
+    if(/^other:/.test(t)){ var w = cleanWord(t.slice(6)); t = w ? "other:" + w : ""; }
+    else if(ALLERGEN_IDS.indexOf(t) < 0) t = "";
+    if(t && !seen[t]){ seen[t] = 1; out.push(t); }
+  });
+  return out;
+}
+function tagWord(w){ return w.word || TAG_WORD[w.tag] || w.tag; }
+function wordRegex(w){ return new RegExp("(^|[^a-z])" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(s|es)?([^a-z]|$)", "i"); }
 var SPICE = {mild:0.5, medium:1, hot:1.5};
 function newProfile(){ return {name:"", diet:"vegetarian", allergies:[], spice:"medium", servings:2, proteinGoal:0, showAll:false}; }
 function avoidSet(){
@@ -409,7 +453,7 @@ function prefsFor(r){
 }
 function mkCtx(r, opts, n){
   var pr = S.profile;
-  return {r:r, opts:opts, n:n, scale:n / r.yield.base, avoid:avoidSet(), diet:pr ? pr.diet : null, spice:pr ? (SPICE[pr.spice] || 1) : 1};
+  return {r:r, opts:opts, n:n, scale:n / r.yield.base, avoid:avoidSet(), words:S.profile ? otherWords(S.profile.allergies) : [], diet:pr ? pr.diet : null, spice:pr ? (SPICE[pr.spice] || 1) : 1};
 }
 function fullOpts(r, partial){
   var o = Object.assign({}, partial);
@@ -504,6 +548,10 @@ function ings(C){
     }
     if(!x) return;
     x.contains.forEach(function(t){ if(C.avoid[t]) x.warn.push({tag:t, kind:C.avoid[t]}); });
+    if(C.words && C.words.length){
+      var hay = (x.name + " " + (x.short || "") + " " + (x.note || "")).toLowerCase();
+      C.words.forEach(function(w){ if(wordRegex(w).test(hay)) x.warn.push({tag:"other:" + w, word:w, kind:"allergy"}); });
+    }
     x.amt = x.base == null ? null : x.base * C.scale * (x.spice ? C.spice : 1);
     out.push(x);
   });
@@ -538,7 +586,7 @@ function conflictsOf(C){
   ings(C).forEach(function(i){ i.warn.forEach(function(w){ if(!seen[w.tag]){ seen[w.tag] = 1; out.push(w); } }); });
   return out;
 }
-function conflictLabel(w){ return "Contains " + TAG_WORD[w.tag]; }
+function conflictLabel(w){ return "Contains " + tagWord(w); }
 function recipeState(r){
   var C = ctx(r), cf = conflictsOf(C);
   return {C:C, diet:cf.filter(function(w){ return w.kind === "diet"; }), allergy:cf.filter(function(w){ return w.kind === "allergy"; }),
@@ -738,6 +786,7 @@ var IC = {
   down:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v12M7 11l5 5 5-5M4.5 20.5h15"/></svg>',
   phone:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>',
   user:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>',
+  camera:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7h2l1.2-2h6.6l1.2 2h2A1.5 1.5 0 0 1 20 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5z"/><circle cx="12" cy="12.5" r="3.2"/></svg>',
   mail:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>'
 };
 var CAT_ART = {
@@ -748,6 +797,20 @@ var CAT_ART = {
   Desserts:'<svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M9 24h30l-3 16H12Z" fill="currentColor" opacity=".9"/><circle cx="24" cy="17" r="8" fill="currentColor" opacity=".55"/><circle cx="24" cy="8" r="3" fill="currentColor"/></svg>'
 };
 function catArt(c){ return CAT_ART[c] || CAT_ART.Mains; }
+/* A recipe picture: the copy bundled with the app first, then the copy on the website; if neither loads, the category art shows instead. */
+function recipeImg(r, eager){
+  if(!r.image) return "";
+  return '<img src="recipes/images/' + esc(r.image) + '" data-fb="' + esc(SITE + "recipes/images/" + r.image) + '" alt="' + esc(r.imageAlt || r.title) + '"' + (eager ? "" : ' loading="lazy"') + ' decoding="async">';
+}
+document.addEventListener("error", function(e){
+  var t = e.target; if(!t || t.tagName !== "IMG") return;
+  var fb = t.getAttribute("data-fb");
+  if(fb){ t.removeAttribute("data-fb"); t.setAttribute("data-retry", "1"); t.src = fb; return; }
+  if(!t.hasAttribute("data-retry")) return;
+  var box = t.parentNode; t.parentNode.removeChild(t);
+  if(box && box.className.indexOf("shot") >= 0 && box.parentNode) box.parentNode.removeChild(box);
+  else if(box) box.className = box.className.replace(" photo", "");
+}, true);
 var LOGO = CAT_ART.Breads;
 
 /* ---------- Routing ---------- */
@@ -780,7 +843,7 @@ function parentOf(rt){
 function recipeCard(r){
   var st = recipeState(r), C = st.C, p = proteinPer(C), isNew = !S.seen[r.id];
   var warn = st.diet.concat(st.allergy).map(function(w){ return '<span class="chip sm warn">' + esc(conflictLabel(w)) + "</span>"; }).join("");
-  return '<div class="rcard" data-a="go" data-v="#/r/' + r.id + '" role="link" tabindex="0"><div class="thumb">' + catArt(r.category) + '</div><div class="rc-body">' +
+  return '<div class="rcard" data-a="go" data-v="#/r/' + r.id + '" role="link" tabindex="0"><div class="thumb' + (r.image ? " photo" : "") + '">' + catArt(r.category) + recipeImg(r) + '</div><div class="rc-body">' +
     '<div class="rc-cat">' + esc(r.category) + (isNew ? ' <span class="newb">NEW</span>' : "") + '</div><div class="rc-title">' + esc(r.title) + '</div><div class="rc-desc">' + esc(r.desc) + "</div>" +
     '<div class="rc-meta"><span class="chip sm">' + fmtDur(totalTime(C)) + "</span>" + (p != null ? '<span class="chip sm">≈ ' + Math.round(p) + " g protein / " + esc(servingWord(C, 1)) + "</span>" : "") + warn +
     (!warn && st.adapted ? '<span class="chip sm ok">Adapted for you</span>' : "") +
@@ -948,7 +1011,7 @@ function profileNotes(r, C){
   var h = "", warns = conflictsOf(C), list = ings(C), bits = [];
   if(warns.length){
     h += '<div class="note warn" style="margin-top:12px">' + IC.info + "<div>" + warns.map(function(w){
-      return "Contains <b>" + esc(TAG_WORD[w.tag]) + "</b>, " + (w.kind === "allergy" ? "which you're allergic to" : "which isn't part of your " + esc(dietWord()) + " diet");
+      return "Contains <b>" + esc(tagWord(w)) + "</b>, " + (w.kind === "allergy" ? "which you're allergic to" : "which isn't part of your " + esc(dietWord()) + " diet");
     }).join(". ") + "." + (betterChoice(r, C) ? " Another option below fits your profile." : "") + "</div></div>";
   }
   var seen = {};
@@ -970,6 +1033,7 @@ function viewRecipe(r){
   var C = ctx(r), p = prefsFor(r), prot = proteinPer(C), se = sess(r.id), h = "";
   var tot = C.n * (r.serving ? r.serving.perYield : 1);
   h += '<div class="crumb"><button class="back" data-a="go" data-v="#/">' + IC.back + 'Recipes</button><button class="heart' + (S.fav[r.id] ? " on" : "") + '" data-a="fav" data-v="' + r.id + '" aria-label="Save">' + IC.heart + "</button></div>";
+  if(r.image) h += '<div class="shot">' + recipeImg(r, true) + "</div>";
   h += '<div class="card hero"><div class="art">' + catArt(r.category) + '</div><div class="kicker">' + esc(r.kicker || r.category) + "</div><h1>" + esc(r.title) + '</h1><p class="desc">' + esc(r.desc) + "</p>" +
        '<div class="facts"><span class="chip">' + fmtDur(totalTime(C)) + ' total</span><span class="chip">' + tot + " " + esc(servingWord(C, tot)) + "</span>" +
        (prot != null ? '<span class="chip acc">≈ ' + Math.round(prot) + " g protein / " + esc(servingWord(C, 1)) + "</span>" : "") + "</div>" + goalLine(r, C, prot) + "</div>";
@@ -1117,7 +1181,7 @@ function render(scrollTop){
   var bare = AUTH_ROUTES[rt.name] || (rt.name === "setup" && !S.profile);
   document.querySelector("nav.tabs").style.display = bare ? "none" : "";
   var tabOf = rt.name === "cook" || rt.name === "cooking" ? "cooking" : rt.name === "saved" ? "saved" : rt.name === "profile" || rt.name === "setup" ? "profile" : "home";
-  var tabs = [["home", "#/", "Recipes", IC.book], ["cooking", "#/cooking", "Cooking", IC.timer], ["saved", "#/saved", "Saved", IC.heart], ["profile", "#/profile", "Profile", IC.user]];
+  var tabs = [["home", "#/", "Recipes", IC.book], ["cooking", "#/cooking", "Cooking", IC.timer], ["saved", "#/saved", "Saved", IC.heart], ["profile", "#/profile", "Profile", photoOk(S.photo) ? '<img class="tabav" src="' + esc(S.photo) + '" alt="">' : IC.user]];
   var running = !!runningTimer();
   document.getElementById("tabs").innerHTML = tabs.map(function(x){
     return '<button class="' + (tabOf === x[0] ? "on" : "") + '" data-a="go" data-v="' + x[1] + '"><span class="pill">' + x[3] + "</span>" + x[2] +
@@ -1367,6 +1431,32 @@ async function fsDelete(){
 }
 
 /* ---------- Sync ---------- */
+var photoBlocked = false; /* true for this session once the server refuses photos (rules not updated yet) */
+var PHOTO_RE = /^data:image\/jpeg;base64,[A-Za-z0-9+\/=]+$/;
+function photoOk(u){ return typeof u === "string" && u.length < 46000 && PHOTO_RE.test(u); }
+function avatarInner(name){ return photoOk(S.photo) ? '<img src="' + esc(S.photo) + '" alt="">' : esc((name || "L").charAt(0).toUpperCase()); }
+/* Centre-crops the picture to a small square JPEG (about 10 KB) so it is cheap to keep and sync. */
+function resizePhoto(file){
+  return new Promise(function(res, rej){
+    var url = URL.createObjectURL(file), img = new Image();
+    img.onload = function(){
+      try{
+        var w = img.naturalWidth, h = img.naturalHeight, side = Math.min(w, h), out = "";
+        [[192, 0.82], [192, 0.65], [160, 0.6], [128, 0.5]].some(function(c){
+          var cv = document.createElement("canvas"); cv.width = cv.height = c[0];
+          var g = cv.getContext("2d"); g.fillStyle = "#fff"; g.fillRect(0, 0, c[0], c[0]);
+          g.drawImage(img, (w - side) / 2, (h - side) / 2, side, side, 0, 0, c[0], c[0]);
+          out = cv.toDataURL("image/jpeg", c[1]);
+          return out.length < 40000;
+        });
+        URL.revokeObjectURL(url);
+        if(photoOk(out)) res(out); else rej(new Error("size"));
+      }catch(e){ URL.revokeObjectURL(url); rej(e); }
+    };
+    img.onerror = function(){ URL.revokeObjectURL(url); rej(new Error("image")); };
+    img.src = url;
+  });
+}
 function cloudDoc(){
   var p = S.profile || newProfile(), prefs = {};
   Object.keys(S.prefs).forEach(function(id){
@@ -1375,20 +1465,29 @@ function cloudDoc(){
     if(x.nSet) o.n = x.n;
     if(Object.keys(o).length) prefs[id] = o;
   });
-  return {name:p.name || "", diet:p.diet, allergies:p.allergies || [], spice:p.spice, servings:p.servings, proteinGoal:p.proteinGoal || 0, showAll:!!p.showAll,
-          units:S.units, favourites:Object.keys(S.fav), recipePrefs:prefs, updated:Date.now()};
+  var doc = {name:p.name || "", diet:p.diet, allergies:p.allergies || [], spice:p.spice, servings:p.servings, proteinGoal:p.proteinGoal || 0, showAll:!!p.showAll,
+             units:S.units, favourites:Object.keys(S.fav), recipePrefs:prefs, updated:Date.now()};
+  if(!photoBlocked){
+    if(photoOk(S.photo)) doc.photo = S.photo;
+    else if(S.photoGone) doc.photo = "";
+  }
+  return doc;
 }
 function applyCloud(d){
   var p = newProfile();
   ["name", "diet", "spice", "servings", "proteinGoal", "showAll"].forEach(function(k){ if(d[k] != null) p[k] = d[k]; });
   if(!DIET_INFO[p.diet]) p.diet = "vegetarian";
-  p.allergies = Array.isArray(d.allergies) ? d.allergies : [];
+  p.allergies = cleanAllergies(d.allergies);
   S.profile = p;
   if(d.units) S.units = d.units;
   S.fav = {}; (d.favourites || []).forEach(function(id){ S.fav[id] = 1; });
   Object.keys(S.prefs).forEach(function(id){ S.prefs[id].opts = {}; delete S.prefs[id].nSet; });
   var rp = d.recipePrefs || {};
   Object.keys(rp).forEach(function(id){ var x = rp[id] || {}, pp = S.prefs[id] || (S.prefs[id] = {opts:{}, checked:{}}); pp.opts = x.opts || {}; if(x.n){ pp.n = x.n; pp.nSet = true; } });
+  if(typeof d.photo === "string"){
+    if(d.photo === ""){ S.photo = null; S.photoGone = true; }
+    else if(photoOk(d.photo)){ S.photo = d.photo; S.photoGone = false; }
+  }
   S.sync = {at:d.updated || Date.now(), rev:0, dirty:false};
 }
 var pushTimer = null, pushing = false, pulling = false, lastPull = 0;
@@ -1415,7 +1514,13 @@ async function push(){
   pushing = true; setSync("saving");
   var rev = (S.sync && S.sync.rev) || 0;
   try{
-    var doc = cloudDoc(); await fsPut(doc);
+    var doc = cloudDoc();
+    try{ await fsPut(doc); }
+    catch(e){
+      /* Older Firestore rules don't know about photos yet: keep the photo on this device and sync the rest. */
+      if(e.code === "PERMISSION_DENIED" && "photo" in doc){ photoBlocked = true; delete doc.photo; await fsPut(doc); if(route().name === "profile") render(); }
+      else throw e;
+    }
     S.sync.at = doc.updated; if(S.sync.rev === rev) S.sync.dirty = false; save(); setSync("ok");
   }catch(e){ onSyncError(e); }
   pushing = false;
@@ -1429,6 +1534,8 @@ async function pull(){
     if(d && (d.updated || 0) > ((S.sync && S.sync.at) || 0)){ applyCloud(d); save(); render(); }
     else if(!d && S.profile) markDirty();
     else if(!d && !S.profile && route().name !== "setup") go("#/setup", true);
+    /* A photo that never reached the account (older rules, or an older app overwrote the document): send it again. */
+    if(d && S.profile && photoOk(S.photo) && typeof d.photo !== "string" && !photoBlocked) markDirty();
     setSync("ok");
     if(AUTH && AUTH.verified === false) lookup();
   }catch(e){ onSyncError(e); }
@@ -1441,7 +1548,7 @@ async function lookup(){
 function signOutLocal(forget){
   S.lastEmail = forget ? null : (AUTH ? AUTH.email : S.lastEmail);
   AUTH = null; saveAuth();
-  S.profile = null; S.fav = {}; S.sync = {}; S.welcomed = false;
+  S.profile = null; S.fav = {}; S.sync = {}; S.welcomed = false; S.photo = null; S.photoGone = false; photoBlocked = false;
   Object.keys(S.prefs).forEach(function(id){ var p = S.prefs[id]; p.opts = {}; delete p.n; delete p.nSet; });
   save(); SYNC = "ok";
 }
@@ -1621,9 +1728,14 @@ function profEditor(p){
     var di = DIET_INFO[d];
     h += '<button class="opt' + (p.diet === d ? " on" : "") + '" data-a="pDiet" data-v="' + d + '"><span class="radio"></span><span style="flex:1;min-width:0"><span class="t">' + di.name + '</span><span class="d">' + di.desc + "</span></span></button>";
   });
-  h += '<div class="label"><span>Allergies</span></div><div class="toggles">' + ALLERGENS.map(function(a){
+  h += '<div class="label"><span>Allergies and intolerances</span></div><div class="toggles">' + ALLERGENS.map(function(a){
     return '<button class="tg' + (p.allergies.indexOf(a[0]) >= 0 ? " on" : "") + '" data-a="pAllergy" data-v="' + a[0] + '" aria-pressed="' + (p.allergies.indexOf(a[0]) >= 0) + '">' + a[1] + "</button>";
-  }).join("") + '</div><p class="tiny muted" style="margin:8px 4px 0">Loaf warns you and swaps ingredients where it can. Always check packet labels too.</p>';
+  }).join("") + otherWords(p.allergies).map(function(w){
+    return '<button class="tg on" data-a="removeOther" data-v="' + esc(w) + '" aria-label="Remove ' + esc(w) + '">' + esc(cap(w)) + " ×</button>";
+  }).join("") + '</div>' +
+  '<form data-submit="addOther" class="addrow" novalidate><input class="input" data-f="otherAllergy" type="text" maxlength="30" autocomplete="off" autocapitalize="none" placeholder="Anything else? e.g. mango, mushroom" value="' + fv("otherAllergy") + '">' +
+  '<button class="btn sm ghost" type="submit">Add</button></form>' +
+  '<p class="tiny muted" style="margin:8px 4px 0">Loaf warns you and swaps ingredients where it can. Anything you add is matched against ingredient names. Always check packet labels too.</p>';
   h += '<div class="label"><span>Spice level</span></div><div class="card row" style="padding:12px 16px"><div class="small muted">Adjusts the chillies in recipes</div><span class="seg">' +
        ["mild", "medium", "hot"].map(function(s){ return '<button class="' + (p.spice === s ? "on" : "") + '" data-a="pSpice" data-v="' + s + '">' + cap(s) + "</button>"; }).join("") + "</span></div>";
   h += '<div class="label"><span>Usually cooking for</span></div><div class="card row" style="padding:12px 16px"><div><div style="font-weight:700">' + p.servings + (p.servings === 1 ? " person" : " people") +
@@ -1637,7 +1749,7 @@ function profEditor(p){
 }
 function viewSetup(){
   var p = FORM.prof || (FORM.prof = newProfile());
-  var h = '<div class="auth"><h1 style="margin-top:8px">' + (S.profile ? "Edit your profile" : "Set up your profile") + '</h1><p class="lead">Loaf adjusts ingredients and quantities to fit you. You can change this any time.</p>';
+  var h = '<div class="auth"><button class="avatar big" data-a="pickPhoto" aria-label="Add profile photo">' + avatarInner(FORM.pname) + '<span class="cam">' + IC.camera + '</span></button><h1 class="center" style="margin-top:0">' + (S.profile ? "Edit your profile" : "Set up your profile") + '</h1><p class="lead">Loaf adjusts ingredients and quantities to fit you. You can change this any time.</p>';
   h += '<label class="field"><span>Your name</span><input class="input" data-f="pname" type="text" autocomplete="name" maxlength="60" value="' + fv("pname") + '"></label>';
   h += profEditor(p);
   h += '<div class="gap"></div><div class="gap"></div><button class="btn" data-a="saveSetup">Save profile</button>';
@@ -1647,9 +1759,12 @@ function viewSetup(){
 function switchHtml(on, act, label){ return '<button class="switch' + (on ? " on" : "") + '" data-a="' + act + '" aria-label="' + label + '" aria-pressed="' + !!on + '"></button>'; }
 function viewProfile(){
   var p = S.profile, name = (p && p.name) || (AUTH ? AUTH.email.split("@")[0] : "");
-  var h = '<div class="card row" style="margin-top:6px;gap:14px;justify-content:flex-start"><div class="avatar">' + esc((name || "L").charAt(0).toUpperCase()) + '</div><div style="min-width:0;flex:1">' +
+  var h = '<div class="card row" style="margin-top:6px;gap:14px;justify-content:flex-start"><button class="avatar" data-a="pickPhoto" aria-label="' + (photoOk(S.photo) ? "Change" : "Add") + ' profile photo">' + avatarInner(name) + '<span class="cam">' + IC.camera + '</span></button><div style="min-width:0;flex:1">' +
           '<div style="font:700 20px/1.25 var(--serif)">' + esc(name || "Your profile") + '</div><div class="small muted" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">' +
-          (AUTH ? esc(AUTH.email) : "Not signed in · saved on this device") + "</div>" + (AUTH ? '<div style="margin-top:6px">' + syncBadge() + "</div>" : "") + "</div></div>";
+          (AUTH ? esc(AUTH.email) : "Not signed in · saved on this device") + "</div>" + (AUTH ? '<div style="margin-top:6px">' + syncBadge() + "</div>" : "") +
+          '<div style="margin-top:4px"><button class="linkbtn" data-a="pickPhoto">' + (photoOk(S.photo) ? "Change photo" : "Add photo") + "</button>" +
+          (photoOk(S.photo) ? ' <button class="linkbtn" style="margin-left:12px;color:var(--muted)" data-a="removePhoto">Remove</button>' : "") + "</div></div></div>";
+  if(AUTH && photoOk(S.photo) && photoBlocked) h += '<div class="note" style="margin-top:12px">' + IC.info + "<div>Your photo is saved on this device for now. Syncing it to your account isn’t switched on yet.</div></div>";
   if(AUTH && SYNC === "error" && SYNC_ERR) h += '<div class="note warn" style="margin-top:12px">' + IC.info + "<div>" + SYNC_ERR + ' <button class="linkbtn" data-a="retrySync">Try again</button></div></div>';
   if(AUTH && AUTH.verified === false) h += '<div class="note" style="margin-top:12px">' + IC.mail + '<div style="flex:1">Please confirm your email address using the link we sent to ' + esc(AUTH.email) + '. <button class="linkbtn" data-a="resendVerify">Send it again</button></div></div>';
   if(!AUTH && FBC()) h += '<div class="note" style="margin-top:12px">' + IC.user + '<div style="flex:1"><b>Create an account</b> to keep your profile and saved recipes on all your devices.' +
@@ -1744,6 +1859,17 @@ Object.assign(ACT, {
     S.profile = p; S.welcomed = true; FORM.prof = null; save(); markDirty();
     go("#/", true); toast("Profile saved");
   },
+  pickPhoto: function(){ var el = document.getElementById("photoIn"); if(el){ el.value = ""; el.click(); } },
+  removePhoto: function(){ S.photo = null; S.photoGone = true; save(); markDirty(); render(); toast("Photo removed"); },
+  addOther: function(){
+    var w = cleanWord(FORM.otherAllergy);
+    if(!w){ FORM.otherAllergy = ""; render(); return; }
+    var t = "other:" + w, known = knownAllergen(w);
+    if(known) t = known;
+    FORM.otherAllergy = "";
+    editProf(function(p){ if(p.allergies.indexOf(t) < 0) p.allergies.push(t); });
+  },
+  removeOther: function(v){ editProf(function(p){ var i = p.allergies.indexOf("other:" + v); if(i >= 0) p.allergies.splice(i, 1); }); },
   pDiet: function(v){ editProf(function(p){ p.diet = v; }); },
   pAllergy: function(v){ editProf(function(p){ var i = p.allergies.indexOf(v); if(i >= 0) p.allergies.splice(i, 1); else p.allergies.push(v); }); },
   pSpice: function(v){ editProf(function(p){ p.spice = v; }); },
@@ -1848,6 +1974,14 @@ Object.assign(ACT, {
     });
   },
   relinkDelete: function(){ S.afterSignIn = "#/delete"; var em = AUTH.email; signOutLocal(false); FORM.email = em; save(); go("#/link", true); }
+});
+document.getElementById("photoIn").addEventListener("change", function(e){
+  var f = e.target.files && e.target.files[0]; if(!f) return;
+  if(f.size > 30 * 1024 * 1024){ toast("That picture is too big. Try another."); return; }
+  resizePhoto(f).then(function(u){
+    S.photo = u; S.photoGone = false; photoBlocked = false;
+    save(); markDirty(); render(); toast("Photo updated");
+  }, function(){ toast("Couldn’t use that picture. Try another."); });
 });
 document.addEventListener("submit", function(e){
   e.preventDefault();
