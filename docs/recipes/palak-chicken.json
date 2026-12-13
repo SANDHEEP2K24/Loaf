@@ -159,8 +159,7 @@
             "protein": 1.5,
             "contains": [
               "coconut"
-            ],
-            "amount": null
+            ]
           },
           {
             "name": "Cashew paste",
@@ -169,8 +168,7 @@
             "protein": 18,
             "contains": [
               "nuts"
-            ],
-            "amount": null
+            ]
           }
         ]
       }

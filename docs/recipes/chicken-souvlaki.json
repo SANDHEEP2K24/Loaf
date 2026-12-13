@@ -121,14 +121,13 @@
             "protein": 1,
             "contains": [
               "coconut"
-            ],
-            "amount": null
+            ]
           },
           {
             "name": "Lemon juice mixed with water",
             "short": "lemon and water",
             "note": "use half the amount of curd, as a liquid",
-            "amount": null
+            "protein": 0
           }
         ]
       }

@@ -128,8 +128,7 @@
       "swap": {
         "dairy": {
           "name": "Oil",
-          "short": "oil",
-          "amount": null
+          "short": "oil"
         }
       }
     }

@@ -42,7 +42,7 @@
       "key": "chicken",
       "name": "Chicken wing drumettes",
       "short": "chicken",
-      "note": "about 12, frenched if you can",
+      "note": "frenched if you can",
       "amount": 700,
       "unit": "g",
       "protein": 12,
@@ -90,8 +90,7 @@
           "short": "tamari",
           "contains": [
             "soy"
-          ],
-          "amount": null
+          ]
         }
       }
     },
@@ -140,8 +139,7 @@
         "gluten": {
           "name": "Rice flour",
           "short": "rice flour",
-          "protein": 6,
-          "amount": null
+          "protein": 6
         }
       }
     },

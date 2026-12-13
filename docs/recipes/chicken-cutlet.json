@@ -150,8 +150,7 @@
           "name": "Crushed cornflakes",
           "short": "crushed cornflakes",
           "note": "check the label is gluten-free",
-          "protein": 7,
-          "amount": null
+          "protein": 7
         }
       }
     },

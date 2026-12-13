@@ -72,14 +72,13 @@
             "protein": 1,
             "contains": [
               "coconut"
-            ],
-            "amount": null
+            ]
           },
           {
             "name": "Lemon juice mixed with water",
             "short": "lemon and water",
             "note": "use half the amount of curd, as a liquid",
-            "amount": null
+            "protein": 0
           }
         ]
       }
@@ -126,7 +125,7 @@
     {
       "key": "tomato",
       "name": "Tomatoes, medium",
-      "note": "about 500 g, roughly chopped",
+      "note": "roughly chopped",
       "amount": 5,
       "unit": "pc",
       "whole": true
@@ -154,8 +153,7 @@
       "swap": {
         "dairy": {
           "name": "Oil",
-          "short": "oil",
-          "amount": null
+          "short": "oil"
         }
       }
     },
@@ -216,8 +214,7 @@
             "protein": 1.5,
             "contains": [
               "coconut"
-            ],
-            "amount": null
+            ]
           },
           {
             "name": "Cashew paste",
@@ -226,8 +223,7 @@
             "protein": 18,
             "contains": [
               "nuts"
-            ],
-            "amount": null
+            ]
           }
         ]
       }

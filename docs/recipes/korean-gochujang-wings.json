@@ -93,8 +93,7 @@
           "short": "tamari",
           "contains": [
             "soy"
-          ],
-          "amount": null
+          ]
         }
       }
     },
@@ -111,8 +110,7 @@
         "honey": {
           "name": "Jaggery or sugar",
           "short": "jaggery",
-          "note": "grated or powdered",
-          "amount": null
+          "note": "grated or powdered"
         }
       }
     },

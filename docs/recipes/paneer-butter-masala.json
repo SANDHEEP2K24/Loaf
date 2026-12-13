@@ -1,0 +1,506 @@
+{
+  "id": "paneer-butter-masala",
+  "num": 56,
+  "rev": 1,
+  "title": "Paneer butter masala",
+  "category": "Mains",
+  "desc": "Soft paneer in a silky, mildly sweet tomato and cashew gravy, finished with butter and cream. Rich, gentle and made for naan or rice.",
+  "kicker": "Paneer makhani · restaurant style",
+  "added": "2026-12-13",
+  "tags": [
+    "paneer butter masala",
+    "paneer makhani",
+    "butter paneer",
+    "paneer",
+    "punjabi",
+    "north indian",
+    "gravy",
+    "creamy",
+    "mild",
+    "restaurant style",
+    "festive",
+    "high protein",
+    "vegetarian"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "paneer",
+      "name": "Paneer",
+      "short": "paneer",
+      "note": "cut into 2 cm cubes",
+      "amount": 400,
+      "unit": "g",
+      "protein": 18,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": {
+          "name": "Firm tofu",
+          "short": "tofu",
+          "note": "pressed, cut into 2 cm cubes",
+          "protein": 12,
+          "contains": [
+            "soy"
+          ]
+        }
+      }
+    },
+    {
+      "key": "butter",
+      "name": "Butter",
+      "short": "butter",
+      "note": "for the gravy",
+      "amount": 2,
+      "unit": "tbsp",
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": {
+          "name": "Oil",
+          "short": "oil"
+        }
+      }
+    },
+    {
+      "key": "bay",
+      "name": "Bay leaf",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cardamom",
+      "name": "Green cardamom pods",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cloves",
+      "name": "Cloves",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "roughly chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ],
+      "swap": {
+        "onion": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "short": "grated ginger",
+      "note": "finely grated",
+      "amount": 15,
+      "unit": "g",
+      "contains": [
+        "root"
+      ],
+      "swap": {
+        "root": {
+          "name": "Dry ginger powder (sonth)",
+          "short": "dry ginger powder",
+          "note": "",
+          "amount": 0.5,
+          "unit": "tsp"
+        }
+      }
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "finely chopped",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ],
+      "swap": {
+        "garlic": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "tomato",
+      "name": "Tomatoes, medium",
+      "note": "roughly chopped",
+      "amount": 5,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cashew",
+      "name": "Cashew nuts",
+      "note": "soaked in hot water for 10 minutes",
+      "amount": 25,
+      "unit": "g",
+      "protein": 18,
+      "contains": [
+        "nuts"
+      ],
+      "swap": {
+        "nuts": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "key": "kashmiri",
+      "name": "Kashmiri chilli powder",
+      "note": "for colour; it is mild",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 0.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "coriPowder",
+      "name": "Coriander powder",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "sugar",
+      "name": "Sugar",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "cream",
+      "name": "Fresh cream",
+      "short": "cream",
+      "amount": 60,
+      "unit": "ml",
+      "protein": 2,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Coconut cream",
+            "short": "coconut cream",
+            "protein": 1.5,
+            "contains": [
+              "coconut"
+            ]
+          },
+          {
+            "name": "Cashew paste",
+            "short": "cashew paste",
+            "note": "soaked cashews, blended smooth",
+            "protein": 18,
+            "contains": [
+              "nuts"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "butter2",
+      "name": "Butter",
+      "short": "butter",
+      "note": "to finish",
+      "amount": 1,
+      "unit": "tbsp",
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "kasuri",
+      "name": "Kasuri methi (dried fenugreek)",
+      "short": "kasuri methi",
+      "note": "crushed between your palms",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "to garnish",
+      "amount": 10,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "soak",
+      "title": "Cut and soak the paneer",
+      "body": [
+        "Cut {amt:paneer} paneer into 2 cm cubes and put them in a bowl of warm water with a pinch of salt.",
+        "Leave them there while you make the gravy. This keeps the paneer soft."
+      ],
+      "est": 240,
+      "when": {
+        "allows": "dairy"
+      }
+    },
+    {
+      "id": "cubes",
+      "title": "Cut the cubes",
+      "body": [
+        "Pat {amt:paneer} {nm:paneer} dry with a clean cloth and cut it into 2 cm cubes. Set aside while you make the gravy."
+      ],
+      "est": 240,
+      "when": {
+        "avoids": "dairy"
+      }
+    },
+    {
+      "id": "prep",
+      "title": "Prepare the gravy base",
+      "body": [
+        {
+          "text": "Put the cashews in a small bowl of hot water to soak.",
+          "when": {
+            "allows": "nuts"
+          }
+        },
+        {
+          "text": "Roughly chop {amt:onion} onions and {amt:tomato} tomatoes.",
+          "when": {
+            "allows": "onion"
+          }
+        },
+        {
+          "text": "Roughly chop {amt:tomato} tomatoes.",
+          "when": {
+            "avoids": "onion"
+          }
+        }
+      ],
+      "est": 360
+    },
+    {
+      "id": "spices",
+      "title": "Warm the whole spices",
+      "body": [
+        "Melt {amt:butter} {nm:butter} in a wide, heavy pan on medium heat.",
+        "Add the bay leaf, cardamom pods and cloves. Stir for 30 seconds until fragrant."
+      ],
+      "est": 120,
+      "look": "Spices sizzling gently and smelling sweet. Nothing browned."
+    },
+    {
+      "id": "onions",
+      "title": "Soften the onions",
+      "body": [
+        "Add {amt:onion} chopped onions. Cook, stirring often, until soft and just turning pale gold. Don't let them brown, or the gravy loses its bright colour."
+      ],
+      "timer": 480,
+      "range": "6–8 min",
+      "look": "Onions soft and see-through, with only a hint of gold.",
+      "when": {
+        "allows": "onion"
+      }
+    },
+    {
+      "id": "aromatics",
+      "title": "Add ginger and garlic",
+      "body": [
+        "Add {amt:ginger} {nm:ginger} and {amt:garlic} chopped garlic cloves. Stir for 1 minute until the raw smell goes."
+      ],
+      "est": 120,
+      "look": "Fragrant, with no raw garlic smell.",
+      "when": {
+        "allows": "garlic"
+      }
+    },
+    {
+      "id": "ginger",
+      "title": "Add the ginger",
+      "body": [
+        "Add {amt:ginger} {nm:ginger}. Stir for 30 seconds until fragrant."
+      ],
+      "est": 60,
+      "when": {
+        "avoids": "garlic"
+      }
+    },
+    {
+      "id": "tomato",
+      "title": "Cook the tomatoes",
+      "body": [
+        "Add {amt:tomato} chopped tomatoes, {amt:kashmiri} Kashmiri chilli powder, {amt:chilliPowder} red chilli powder and {amt:salt} salt.",
+        {
+          "text": "Drain the cashews and add them too.",
+          "when": {
+            "allows": "nuts"
+          }
+        },
+        "Pour in {amt:water} water, cover and simmer on medium-low, stirring now and then, until the tomatoes are completely soft."
+      ],
+      "timer": 900,
+      "range": "12–15 min",
+      "look": "Tomatoes falling apart, with the skins curling away.",
+      "alerts": [
+        {
+          "key": "stir",
+          "title": "Stir the tomatoes",
+          "text": "Scrape the bottom of the pan so nothing catches. Add a splash of water if it looks dry.",
+          "after": 420
+        }
+      ]
+    },
+    {
+      "id": "blend",
+      "title": "Blend the gravy",
+      "body": [
+        "Take out the bay leaf, cardamom pods and cloves. Let the mixture cool for 5 minutes.",
+        "Blend it until completely smooth. For a silky restaurant finish, pass it through a sieve, then pour it back into the pan."
+      ],
+      "est": 480,
+      "look": "A smooth, deep orange-red sauce with no skins or seeds."
+    },
+    {
+      "id": "simmer",
+      "title": "Simmer the gravy",
+      "body": [
+        "Add {amt:coriPowder} coriander powder, {amt:garam} garam masala and {amt:sugar} sugar. Simmer on low, stirring often, until the gravy thickens slightly. Add a splash of hot water if it gets too thick."
+      ],
+      "timer": 480,
+      "range": "6–8 min",
+      "look": "Gravy coating the back of a spoon, with butter starting to shine at the edges."
+    },
+    {
+      "id": "paneer",
+      "title": "Simmer the cubes in the gravy",
+      "body": [
+        {
+          "text": "Drain the paneer and add the cubes to the pan.",
+          "when": {
+            "allows": "dairy"
+          }
+        },
+        {
+          "text": "Add the {nm:paneer} cubes to the pan.",
+          "when": {
+            "avoids": "dairy"
+          }
+        },
+        "Simmer very gently, spooning the gravy over, so the cubes warm through without turning rubbery."
+      ],
+      "timer": 240,
+      "range": "3–4 min",
+      "look": "Cubes soft and glossy with gravy, which should be the thickness of single cream."
+    },
+    {
+      "id": "finish",
+      "title": "Finish the gravy",
+      "body": [
+        "Switch the heat to low and stir in {amt:cream} {nm:cream}. Crush {amt:kasuri} kasuri methi between your palms over the pan.",
+        {
+          "text": "Stir in {amt:butter2} butter until it melts.",
+          "when": {
+            "allows": "dairy"
+          }
+        },
+        "Warm through for a minute without boiling hard. Taste and add salt if needed, then scatter over {amt:coriander} coriander leaves."
+      ],
+      "est": 240,
+      "look": "Glossy, creamy orange gravy."
+    }
+  ],
+  "notes": [
+    {
+      "text": "Restaurants often fry the paneer lightly first. If you like that, pan-fry the cubes in a little butter for 2 minutes, until pale gold, before adding them to the gravy."
+    }
+  ],
+  "finish": {
+    "title": "Paneer butter masala is ready",
+    "text": "Serve with naan, roti, paratha or jeera rice. Leftovers keep for 2 days in the fridge. The gravy thickens, so add a splash of water when you reheat it gently."
+  },
+  "tips": [
+    {
+      "title": "The gravy tastes sour",
+      "icon": "drop",
+      "items": [
+        "Add another pinch of sugar and a spoonful of cream.",
+        "Next time, cook the tomatoes a few minutes longer until they are completely soft."
+      ]
+    },
+    {
+      "title": "The paneer is hard or rubbery",
+      "icon": "flame",
+      "items": [
+        "Soak the cubes in warm water before adding them.",
+        "Heat them in the gravy for no more than 4 minutes."
+      ]
+    },
+    {
+      "title": "The gravy is grainy or thin",
+      "icon": "check",
+      "items": [
+        "Blend for longer, or pass it through a sieve.",
+        "For a thicker gravy, simmer it uncovered for a few more minutes before adding the paneer."
+      ]
+    }
+  ],
+  "image": "curry-paneer.svg",
+  "imageAlt": "Illustration of a bowl of paneer butter masala with naan"
+}

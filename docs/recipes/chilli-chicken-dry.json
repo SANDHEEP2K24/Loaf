@@ -81,8 +81,7 @@
         "gluten": {
           "name": "Rice flour",
           "short": "rice flour",
-          "protein": 6,
-          "amount": null
+          "protein": 6
         }
       }
     },
@@ -172,8 +171,7 @@
           "short": "tamari",
           "contains": [
             "soy"
-          ],
-          "amount": null
+          ]
         }
       }
     },

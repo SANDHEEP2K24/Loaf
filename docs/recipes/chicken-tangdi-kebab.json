@@ -42,7 +42,7 @@
       "key": "chicken",
       "name": "Chicken drumsticks",
       "short": "chicken",
-      "note": "about 8 drumsticks, skin removed, slashed to the bone",
+      "note": "skin removed, slashed to the bone",
       "amount": 800,
       "unit": "g",
       "protein": 13,
@@ -69,14 +69,13 @@
             "protein": 1,
             "contains": [
               "coconut"
-            ],
-            "amount": null
+            ]
           },
           {
             "name": "Lemon juice mixed with water",
             "short": "lemon and water",
             "note": "use half the amount of curd, as a liquid",
-            "amount": null
+            "protein": 0
           }
         ]
       }
@@ -157,8 +156,7 @@
       "swap": {
         "dairy": {
           "name": "Oil",
-          "short": "oil",
-          "amount": null
+          "short": "oil"
         }
       }
     },

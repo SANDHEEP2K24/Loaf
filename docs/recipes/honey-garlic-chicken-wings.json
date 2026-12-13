@@ -84,8 +84,7 @@
         "honey": {
           "name": "Jaggery or sugar",
           "short": "jaggery",
-          "note": "grated or powdered",
-          "amount": null
+          "note": "grated or powdered"
         }
       }
     },
@@ -105,8 +104,7 @@
           "short": "tamari",
           "contains": [
             "soy"
-          ],
-          "amount": null
+          ]
         }
       }
     },
@@ -157,8 +155,7 @@
       "swap": {
         "dairy": {
           "name": "Oil",
-          "short": "oil",
-          "amount": null
+          "short": "oil"
         }
       }
     },

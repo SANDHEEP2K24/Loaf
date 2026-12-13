@@ -96,8 +96,7 @@
           "short": "tamari",
           "contains": [
             "soy"
-          ],
-          "amount": null
+          ]
         }
       }
     },
@@ -139,8 +138,7 @@
         "peanut": {
           "name": "Sunflower seed butter",
           "short": "sunflower seed butter",
-          "protein": 20,
-          "amount": null
+          "protein": 20
         }
       }
     },
@@ -171,8 +169,7 @@
           "short": "tamari",
           "contains": [
             "soy"
-          ],
-          "amount": null
+          ]
         }
       }
     },
