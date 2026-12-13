@@ -19,7 +19,7 @@ New recipes appear automatically. Nobody needs to reinstall.
 |---|---|
 | `docs/` | The app itself, served by GitHub Pages (`index.html`, offline support, icons). |
 | `docs/recipes/` | One JSON file per recipe. [How to add a recipe](docs/recipes/README.md). |
-| `docs/recipes/images/` | Pictures for the recipes. The five first recipes have their own; the chicken recipes share original illustrations by dish type (curry, skewers, wings, soup and so on). Replace any of them with a real photo by saving `<recipe-id>.jpg` here. |
+| `docs/recipes/images/` | Pictures for the recipes. The five first recipes have their own; the chicken and soya chunk recipes share original illustrations by dish type (curry, skewers, wings, soup and so on). Replace any of them with a real photo by saving `<recipe-id>.jpg` here. |
 | `docs/download/Loaf.apk` | The latest Android app. |
 | `tools/build.py` | Checks the recipes and bundles them. Run it after every recipe change. |
 | `tools/firebase.json` | The Firebase web settings (`apiKey`, `projectId`) used for accounts. Leave them empty to run Loaf without accounts. |

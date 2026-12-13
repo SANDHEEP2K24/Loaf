@@ -1,0 +1,320 @@
+{
+  "id": "tandoori-soya-tikka",
+  "num": 71,
+  "rev": 1,
+  "title": "Tandoori soya tikka",
+  "category": "Sides",
+  "desc": "Soya chunks marinated in spiced curd and grilled with capsicum until charred at the edges. A smoky, high-protein starter.",
+  "kicker": "Smoky tikka · oven, air fryer or tawa",
+  "added": "2026-12-13",
+  "tags": [
+    "soya chunks",
+    "soya chunk",
+    "meal maker",
+    "nutrela",
+    "high protein",
+    "tikka",
+    "tandoori",
+    "soya tikka",
+    "grilled",
+    "starter",
+    "snack",
+    "party",
+    "skewers",
+    "punjabi",
+    "north indian",
+    "vegetarian"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "soya",
+      "name": "Soya chunks",
+      "short": "soya chunks",
+      "note": "dry weight",
+      "amount": 200,
+      "unit": "g",
+      "protein": 52,
+      "contains": [
+        "soy"
+      ]
+    },
+    {
+      "key": "curd",
+      "name": "Thick curd (dahi)",
+      "short": "curd",
+      "note": "hung or thick, whisked smooth",
+      "amount": 120,
+      "unit": "g",
+      "protein": 4,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Plain coconut yoghurt",
+            "short": "coconut yoghurt",
+            "note": "unsweetened",
+            "protein": 1,
+            "contains": [
+              "coconut"
+            ]
+          },
+          {
+            "name": "Lemon juice mixed with water",
+            "short": "lemon and water",
+            "note": "use half the amount of curd, as a liquid",
+            "protein": 0
+          }
+        ]
+      }
+    },
+    {
+      "key": "besan",
+      "name": "Gram flour (besan)",
+      "short": "besan",
+      "note": "roasted if you can",
+      "amount": 15,
+      "unit": "g",
+      "protein": 22
+    },
+    {
+      "key": "kashmiri",
+      "name": "Kashmiri chilli powder",
+      "note": "for colour; it is mild",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 0.75,
+      "unit": "tsp"
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "short": "grated ginger",
+      "note": "finely grated",
+      "amount": 10,
+      "unit": "g",
+      "contains": [
+        "root"
+      ],
+      "swap": {
+        "root": {
+          "name": "Dry ginger powder (sonth)",
+          "short": "dry ginger powder",
+          "note": "",
+          "amount": 0.25,
+          "unit": "tsp"
+        }
+      }
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "finely chopped",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ],
+      "swap": {
+        "garlic": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "capsicum",
+      "name": "Capsicum (bell pepper)",
+      "note": "cut into 2 cm squares",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "cut into 2 cm pieces",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ],
+      "swap": {
+        "onion": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "chaat",
+      "name": "Chaat masala",
+      "amount": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": "boil",
+      "title": "Boil the soya chunks",
+      "body": [
+        "Bring a large pot of water to a boil with a pinch of salt. Add {amt:soya} soya chunks and boil until soft all the way through."
+      ],
+      "timer": 480,
+      "range": "7–10 min",
+      "look": "A chunk pressed between your fingers feels soft, with no hard centre."
+    },
+    {
+      "id": "squeeze",
+      "title": "Rinse and squeeze",
+      "body": [
+        "Drain the chunks and rinse them under cold water until cool enough to handle.",
+        "Squeeze a handful at a time until no water drips out. This removes the beany smell and helps the chunks take up the masala."
+      ],
+      "est": 180,
+      "look": "Chunks that feel spongy and dry."
+    },
+    {
+      "id": "marinate",
+      "title": "Marinate the chunks",
+      "body": [
+        "In a bowl, mix {amt:curd} {nm:curd}, {amt:besan} besan, {amt:kashmiri} Kashmiri chilli powder, {amt:garam} garam masala, {amt:salt} salt, {amt:lemon} {nm:lemon} and {amt:oil} {nm:oil}.",
+        {
+          "text": "Add {amt:ginger} {nm:ginger} and {amt:garlic} garlic cloves, crushed to a paste.",
+          "when": {
+            "allows": "garlic"
+          }
+        },
+        {
+          "text": "Add {amt:ginger} {nm:ginger}.",
+          "when": {
+            "avoids": "garlic"
+          }
+        },
+        "Fold in the squeezed chunks and the capsicum squares until coated.",
+        {
+          "text": "Fold in the onion pieces too.",
+          "when": {
+            "allows": "onion"
+          }
+        }
+      ],
+      "est": 300
+    },
+    {
+      "id": "rest",
+      "title": "Let it marinate",
+      "body": [
+        "Cover and leave the bowl to marinate. Overnight in the fridge gives the best flavour."
+      ],
+      "timer": 1800,
+      "range": "30 min to overnight"
+    },
+    {
+      "id": "thread",
+      "title": "Thread the skewers",
+      "body": [
+        "Thread the chunks and capsicum squares onto skewers, alternating them.",
+        {
+          "text": "Add the onion pieces between them.",
+          "when": {
+            "allows": "onion"
+          }
+        },
+        "Soak wooden skewers in water first so they don't burn."
+      ],
+      "est": 360
+    },
+    {
+      "id": "grill",
+      "title": "Grill the tikka",
+      "body": [
+        "Cook the skewers in an oven preheated to 220°C, or an air fryer at 200°C, turning halfway, until charred in spots. On a stove, cook them on a hot, oiled griddle, turning every 3 minutes."
+      ],
+      "timer": 900,
+      "range": "12–16 min",
+      "look": "Chunks with dark charred spots and dry, set edges.",
+      "alerts": [
+        {
+          "key": "turn",
+          "title": "Turn the skewers",
+          "text": "Turn the skewers so they char evenly on the other side.",
+          "after": 420
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "title": "Finish with chaat masala",
+      "body": [
+        "Sprinkle over {amt:chaat} chaat masala and a squeeze of lemon. Serve hot with mint chutney."
+      ],
+      "est": 60
+    }
+  ],
+  "finish": {
+    "title": "Tandoori soya tikka is ready",
+    "text": "Serve with mint chutney and lemon wedges. Best eaten fresh, while it is still hot and charred."
+  },
+  "tips": [
+    {
+      "title": "The tikka is dry",
+      "icon": "drop",
+      "items": [
+        "Use thick yoghurt for the marinade, and take the skewers out as soon as they char. Overcooking dries soya out."
+      ]
+    },
+    {
+      "title": "It does not char",
+      "icon": "flame",
+      "items": [
+        "Squeeze the chunks well before marinating, and finish for the last 2 minutes under a hot grill."
+      ]
+    }
+  ],
+  "image": "skewers.svg",
+  "imageAlt": "Illustration of grilled skewers"
+}

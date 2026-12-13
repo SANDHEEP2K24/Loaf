@@ -1,0 +1,431 @@
+{
+  "id": "soya-korma",
+  "num": 61,
+  "rev": 1,
+  "title": "Soya korma",
+  "category": "Mains",
+  "desc": "Soya chunks in a mild, creamy korma of cashew paste, whisked curd and gentle whole spices. Pale, rich and fragrant.",
+  "kicker": "Creamy korma · cashew and curd",
+  "added": "2026-12-13",
+  "tags": [
+    "soya chunks",
+    "soya chunk",
+    "meal maker",
+    "nutrela",
+    "high protein",
+    "korma",
+    "creamy",
+    "mild",
+    "mughlai",
+    "north indian",
+    "gravy",
+    "white gravy",
+    "festive",
+    "vegetarian"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "soya",
+      "name": "Soya chunks",
+      "short": "soya chunks",
+      "note": "dry weight",
+      "amount": 200,
+      "unit": "g",
+      "protein": 52,
+      "contains": [
+        "soy"
+      ]
+    },
+    {
+      "key": "ghee",
+      "name": "Ghee",
+      "short": "ghee",
+      "amount": 2,
+      "unit": "tbsp",
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": {
+          "name": "Oil",
+          "short": "oil"
+        }
+      }
+    },
+    {
+      "key": "bay",
+      "name": "Bay leaf",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cardamom",
+      "name": "Green cardamom pods",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cloves",
+      "name": "Cloves",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "thinly sliced",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ],
+      "swap": {
+        "onion": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "short": "grated ginger",
+      "note": "finely grated",
+      "amount": 15,
+      "unit": "g",
+      "contains": [
+        "root"
+      ],
+      "swap": {
+        "root": {
+          "name": "Dry ginger powder (sonth)",
+          "short": "dry ginger powder",
+          "note": "",
+          "amount": 0.5,
+          "unit": "tsp"
+        }
+      }
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "finely chopped",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ],
+      "swap": {
+        "garlic": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "greenChilli",
+      "name": "Green chillies",
+      "note": "slit",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "cashew",
+      "name": "Cashew nuts",
+      "short": "cashews",
+      "note": "soaked in hot water for 10 minutes",
+      "amount": 40,
+      "unit": "g",
+      "protein": 18,
+      "contains": [
+        "nuts"
+      ],
+      "swap": {
+        "nuts": {
+          "name": "Sunflower seeds",
+          "short": "sunflower seeds",
+          "note": "soaked in hot water for 10 minutes",
+          "protein": 21,
+          "contains": []
+        }
+      }
+    },
+    {
+      "key": "curd",
+      "name": "Thick curd (dahi)",
+      "short": "curd",
+      "note": "whisked smooth",
+      "amount": 150,
+      "unit": "g",
+      "protein": 4,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Plain coconut yoghurt",
+            "short": "coconut yoghurt",
+            "note": "unsweetened",
+            "protein": 1,
+            "contains": [
+              "coconut"
+            ]
+          },
+          {
+            "name": "Lemon juice mixed with water",
+            "short": "lemon and water",
+            "note": "use half the amount of curd, as a liquid",
+            "protein": 0
+          }
+        ]
+      }
+    },
+    {
+      "key": "coriPowder",
+      "name": "Coriander powder",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "cuminPowder",
+      "name": "Cumin powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.25,
+      "unit": "tsp"
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "amount": 250,
+      "unit": "ml"
+    },
+    {
+      "key": "cream",
+      "name": "Fresh cream",
+      "short": "cream",
+      "amount": 60,
+      "unit": "ml",
+      "protein": 2,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Coconut cream",
+            "short": "coconut cream",
+            "protein": 1.5,
+            "contains": [
+              "coconut"
+            ]
+          },
+          {
+            "name": "Cashew paste",
+            "short": "cashew paste",
+            "note": "soaked cashews, blended smooth",
+            "protein": 18,
+            "contains": [
+              "nuts"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "to garnish",
+      "amount": 10,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "boil",
+      "title": "Boil the soya chunks",
+      "body": [
+        "Bring a large pot of water to a boil with a pinch of salt. Add {amt:soya} soya chunks and boil until soft all the way through.",
+        "While it boils, put the {nm:cashew} in a small bowl of hot water to soak."
+      ],
+      "timer": 480,
+      "range": "7–10 min",
+      "look": "A chunk pressed between your fingers feels soft, with no hard centre."
+    },
+    {
+      "id": "squeeze",
+      "title": "Rinse and squeeze",
+      "body": [
+        "Drain the chunks and rinse them under cold water until cool enough to handle.",
+        "Squeeze a handful at a time until no water drips out. This removes the beany smell and helps the chunks take up the masala."
+      ],
+      "est": 180,
+      "look": "Chunks that feel spongy and dry."
+    },
+    {
+      "id": "paste",
+      "title": "Blend the paste",
+      "body": [
+        "Drain the {nm:cashew} and blend them with {amt:greenChilli} green chillies and a splash of water until completely smooth."
+      ],
+      "est": 300,
+      "look": "A smooth, pale paste with no grit."
+    },
+    {
+      "id": "spices",
+      "title": "Warm the whole spices",
+      "body": [
+        "Heat {amt:ghee} {nm:ghee} in a wide, heavy pan on medium-low. Add the bay leaf, cardamom pods and cloves. Stir for 30 seconds until fragrant."
+      ],
+      "est": 120
+    },
+    {
+      "id": "onions",
+      "title": "Soften the onions",
+      "body": [
+        "Add {amt:onion} sliced onions and cook, stirring often, until soft and pale gold. Keep the heat low so they don't brown. A korma should stay pale."
+      ],
+      "timer": 480,
+      "range": "6–8 min",
+      "look": "Onions soft and pale gold, not brown.",
+      "when": {
+        "allows": "onion"
+      }
+    },
+    {
+      "id": "aromatics",
+      "title": "Add ginger and garlic",
+      "body": [
+        "Add {amt:ginger} {nm:ginger} and {amt:garlic} chopped garlic cloves. Stir for 1 minute until the raw smell goes."
+      ],
+      "est": 120,
+      "look": "Fragrant, with no raw garlic smell.",
+      "when": {
+        "allows": "garlic"
+      }
+    },
+    {
+      "id": "aromatics-g",
+      "title": "Add the ginger",
+      "body": [
+        "Add {amt:ginger} {nm:ginger}. Stir for 30 seconds until fragrant."
+      ],
+      "est": 60,
+      "when": {
+        "avoids": "garlic"
+      }
+    },
+    {
+      "id": "curd",
+      "title": "Build the masala",
+      "body": [
+        "Turn the heat to low. Stir in {amt:coriPowder} coriander powder, {amt:cuminPowder} cumin powder, {amt:turmeric} turmeric and {amt:salt} salt.",
+        "Add {amt:curd} {nm:curd} a little at a time, stirring constantly, so it doesn't split. Cook until it is absorbed and the masala looks glossy."
+      ],
+      "timer": 240,
+      "range": "3–5 min",
+      "look": "A glossy, thick masala with no split bits.",
+      "alerts": [
+        {
+          "key": "stir",
+          "title": "Keep stirring",
+          "text": "Stir constantly and keep the heat low so the gravy doesn't split.",
+          "after": 120
+        }
+      ]
+    },
+    {
+      "id": "gravy",
+      "title": "Simmer the gravy",
+      "body": [
+        "Stir in the blended paste and {amt:water} water. Simmer on low, stirring now and then, until the gravy thickens."
+      ],
+      "timer": 480,
+      "range": "6–8 min",
+      "look": "Creamy gravy that coats the back of a spoon."
+    },
+    {
+      "id": "soya",
+      "title": "Add the soya",
+      "body": [
+        "Add the squeezed soya chunks and simmer gently until they have soaked up the gravy."
+      ],
+      "timer": 480,
+      "range": "6–10 min",
+      "look": "Chunks soft and creamy-coated, with oil starting to show at the edges."
+    },
+    {
+      "id": "finish",
+      "title": "Finish the korma",
+      "body": [
+        "Stir in {amt:cream} {nm:cream} and {amt:garam} garam masala. Warm through for a minute without boiling hard.",
+        "Scatter over {amt:coriander} coriander leaves."
+      ],
+      "est": 120,
+      "look": "A smooth, pale, creamy gravy."
+    }
+  ],
+  "finish": {
+    "title": "Soya korma is ready",
+    "text": "Serve with naan, rotis or jeera rice. Leftovers keep for 2 days in the fridge. Add a splash of water when you reheat it gently."
+  },
+  "tips": [
+    {
+      "title": "The gravy split",
+      "icon": "drop",
+      "items": [
+        "Keep the heat low and add the yoghurt slowly while stirring. Use it at room temperature, not cold from the fridge."
+      ]
+    },
+    {
+      "title": "The korma turned brown",
+      "icon": "flame",
+      "items": [
+        "Cook the onions on low and stop once they are soft and pale gold."
+      ]
+    }
+  ],
+  "image": "curry-cream.svg",
+  "imageAlt": "Illustration of a bowl of creamy curry with naan"
+}

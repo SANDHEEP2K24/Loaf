@@ -1,0 +1,414 @@
+{
+  "id": "soya-tikka-masala",
+  "num": 65,
+  "rev": 1,
+  "title": "Soya tikka masala",
+  "category": "Mains",
+  "desc": "Curd-marinated soya chunks, pan-grilled until charred, in a smooth tomato masala finished with cream. Smoky, rich and mildly spiced.",
+  "kicker": "Tikka masala · charred soya in creamy gravy",
+  "added": "2026-12-13",
+  "tags": [
+    "soya chunks",
+    "soya chunk",
+    "meal maker",
+    "nutrela",
+    "high protein",
+    "tikka masala",
+    "tikka",
+    "tandoori",
+    "creamy",
+    "gravy",
+    "punjabi",
+    "north indian",
+    "restaurant style",
+    "vegetarian"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "soya",
+      "name": "Soya chunks",
+      "short": "soya chunks",
+      "note": "dry weight",
+      "amount": 200,
+      "unit": "g",
+      "protein": 52,
+      "contains": [
+        "soy"
+      ]
+    },
+    {
+      "key": "curd",
+      "name": "Thick curd (dahi)",
+      "short": "curd",
+      "note": "whisked smooth",
+      "amount": 100,
+      "unit": "g",
+      "protein": 4,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Plain coconut yoghurt",
+            "short": "coconut yoghurt",
+            "note": "unsweetened",
+            "protein": 1,
+            "contains": [
+              "coconut"
+            ]
+          },
+          {
+            "name": "Lemon juice mixed with water",
+            "short": "lemon and water",
+            "note": "use half the amount of curd, as a liquid",
+            "protein": 0
+          }
+        ]
+      }
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "kashmiri",
+      "name": "Kashmiri chilli powder",
+      "note": "for colour; it is mild",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "note": "for grilling and the gravy",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "finely chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ],
+      "swap": {
+        "onion": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "short": "grated ginger",
+      "note": "finely grated",
+      "amount": 15,
+      "unit": "g",
+      "contains": [
+        "root"
+      ],
+      "swap": {
+        "root": {
+          "name": "Dry ginger powder (sonth)",
+          "short": "dry ginger powder",
+          "note": "",
+          "amount": 0.5,
+          "unit": "tsp"
+        }
+      }
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "finely chopped",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ],
+      "swap": {
+        "garlic": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "tomato",
+      "name": "Tomatoes, medium",
+      "note": "chopped",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 0.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "coriPowder",
+      "name": "Coriander powder",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "sugar",
+      "name": "Sugar",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "key": "cream",
+      "name": "Fresh cream",
+      "short": "cream",
+      "amount": 60,
+      "unit": "ml",
+      "protein": 2,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Coconut cream",
+            "short": "coconut cream",
+            "protein": 1.5,
+            "contains": [
+              "coconut"
+            ]
+          },
+          {
+            "name": "Cashew paste",
+            "short": "cashew paste",
+            "note": "soaked cashews, blended smooth",
+            "protein": 18,
+            "contains": [
+              "nuts"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "kasuri",
+      "name": "Kasuri methi (dried fenugreek)",
+      "short": "kasuri methi",
+      "note": "crushed between your palms",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "to garnish",
+      "amount": 10,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "boil",
+      "title": "Boil the soya chunks",
+      "body": [
+        "Bring a large pot of water to a boil with a pinch of salt. Add {amt:soya} soya chunks and boil until soft all the way through."
+      ],
+      "timer": 480,
+      "range": "7–10 min",
+      "look": "A chunk pressed between your fingers feels soft, with no hard centre."
+    },
+    {
+      "id": "squeeze",
+      "title": "Rinse and squeeze",
+      "body": [
+        "Drain the chunks and rinse them under cold water until cool enough to handle.",
+        "Squeeze a handful at a time until no water drips out. This removes the beany smell and helps the chunks take up the masala."
+      ],
+      "est": 180,
+      "look": "Chunks that feel spongy and dry."
+    },
+    {
+      "id": "marinate",
+      "title": "Marinate the chunks",
+      "body": [
+        "Mix {amt:curd} {nm:curd}, {amt:lemon} {nm:lemon}, {amt:kashmiri} Kashmiri chilli powder, 1 tsp of the garam masala, {amt:turmeric} turmeric and half the salt in a bowl. Fold in the squeezed chunks until coated.",
+        "Leave them to marinate while you start the gravy."
+      ],
+      "est": 300
+    },
+    {
+      "id": "grill",
+      "title": "Char the chunks",
+      "body": [
+        "Heat 1 tbsp of the oil in a non-stick pan on medium-high. Add the marinated chunks in a single layer and cook, turning every 2 minutes, until charred in spots.",
+        "No pan? Roast them on a tray at 220°C, or air-fry at 200°C, for about 12 minutes, turning once."
+      ],
+      "timer": 480,
+      "range": "7–10 min",
+      "look": "Chunks with dark charred spots and no wet marinade left.",
+      "alerts": [
+        {
+          "key": "turn",
+          "title": "Turn the chunks",
+          "text": "Turn the chunks so they char evenly on all sides.",
+          "after": 120
+        },
+        {
+          "key": "turn2",
+          "title": "Turn again",
+          "text": "Turn once more. They should be charring nicely now.",
+          "after": 300
+        }
+      ]
+    },
+    {
+      "id": "temper",
+      "title": "Heat the oil",
+      "body": [
+        "Heat the rest of the oil in a wide pan on medium."
+      ],
+      "est": 60
+    },
+    {
+      "id": "onions",
+      "title": "Soften the onions",
+      "body": [
+        "Add {amt:onion} chopped onions. Cook, stirring often, until soft and golden."
+      ],
+      "timer": 480,
+      "range": "6–8 min",
+      "look": "Onions soft and golden.",
+      "when": {
+        "allows": "onion"
+      }
+    },
+    {
+      "id": "aromatics",
+      "title": "Add ginger and garlic",
+      "body": [
+        "Add {amt:ginger} {nm:ginger} and {amt:garlic} chopped garlic cloves. Stir for 1 minute until the raw smell goes."
+      ],
+      "est": 120,
+      "look": "Fragrant, with no raw garlic smell.",
+      "when": {
+        "allows": "garlic"
+      }
+    },
+    {
+      "id": "aromatics-g",
+      "title": "Add the ginger",
+      "body": [
+        "Add {amt:ginger} {nm:ginger}. Stir for 30 seconds until fragrant."
+      ],
+      "est": 60,
+      "when": {
+        "avoids": "garlic"
+      }
+    },
+    {
+      "id": "tomato",
+      "title": "Cook the tomatoes",
+      "body": [
+        "Add {amt:tomato} chopped tomatoes, {amt:chilliPowder} red chilli powder, {amt:coriPowder} coriander powder, the rest of the garam masala, the rest of the salt and {amt:sugar} sugar.",
+        "Cook, mashing the tomatoes, until the masala is thick and the oil separates."
+      ],
+      "timer": 600,
+      "range": "8–12 min",
+      "look": "Thick, jammy masala with oil at the edges.",
+      "alerts": [
+        {
+          "key": "stir",
+          "title": "Stir the masala",
+          "text": "Scrape the bottom so nothing catches.",
+          "after": 300
+        }
+      ]
+    },
+    {
+      "id": "gravy",
+      "title": "Simmer the gravy",
+      "body": [
+        "Pour in {amt:water} water and the charred chunks. Simmer for 5 minutes, until the gravy is thick and the chunks are soft."
+      ],
+      "timer": 300,
+      "range": "4–6 min",
+      "look": "Thick gravy coating the chunks."
+    },
+    {
+      "id": "finish",
+      "title": "Finish the gravy",
+      "body": [
+        "Switch the heat to low and stir in {amt:cream} {nm:cream}. Crush {amt:kasuri} kasuri methi between your palms over the pan.",
+        "Scatter over {amt:coriander} coriander leaves and serve hot."
+      ],
+      "est": 180
+    }
+  ],
+  "finish": {
+    "title": "Soya tikka masala is ready",
+    "text": "Serve with naan, rotis or jeera rice. Leftovers keep for 2 days in the fridge."
+  },
+  "tips": [
+    {
+      "title": "The marinade split in the pan",
+      "icon": "drop",
+      "items": [
+        "Squeeze the chunks well before marinating, and don't crowd the pan. Wet chunks steam instead of charring."
+      ]
+    }
+  ],
+  "image": "curry-red.svg",
+  "imageAlt": "Illustration of a bowl of red curry with naan"
+}

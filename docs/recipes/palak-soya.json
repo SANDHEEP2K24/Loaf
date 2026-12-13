@@ -1,0 +1,350 @@
+{
+  "id": "palak-soya",
+  "num": 60,
+  "rev": 1,
+  "title": "Palak soya",
+  "category": "Mains",
+  "desc": "Soya chunks in a bright, smooth spinach gravy with a touch of cream and lemon. Mild, green and full of protein.",
+  "kicker": "Spinach gravy · iron-rich",
+  "added": "2026-12-13",
+  "tags": [
+    "soya chunks",
+    "soya chunk",
+    "meal maker",
+    "nutrela",
+    "high protein",
+    "palak",
+    "spinach",
+    "saag",
+    "green",
+    "punjabi",
+    "north indian",
+    "gravy",
+    "healthy",
+    "iron",
+    "vegetarian"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "soya",
+      "name": "Soya chunks",
+      "short": "soya chunks",
+      "note": "dry weight",
+      "amount": 200,
+      "unit": "g",
+      "protein": 52,
+      "contains": [
+        "soy"
+      ]
+    },
+    {
+      "key": "spinach",
+      "name": "Spinach leaves",
+      "note": "washed, thick stalks trimmed",
+      "amount": 400,
+      "unit": "g",
+      "protein": 2.9
+    },
+    {
+      "key": "greenChilli",
+      "name": "Green chillies",
+      "note": "slit",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "key": "cumin",
+      "name": "Cumin seeds (jeera)",
+      "short": "cumin seeds",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "finely chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ],
+      "swap": {
+        "onion": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "short": "grated ginger",
+      "note": "finely grated",
+      "amount": 15,
+      "unit": "g",
+      "contains": [
+        "root"
+      ],
+      "swap": {
+        "root": {
+          "name": "Dry ginger powder (sonth)",
+          "short": "dry ginger powder",
+          "note": "",
+          "amount": 0.5,
+          "unit": "tsp"
+        }
+      }
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "finely chopped",
+      "amount": 5,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ],
+      "swap": {
+        "garlic": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "tomato",
+      "name": "Tomatoes, medium",
+      "note": "chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "coriPowder",
+      "name": "Coriander powder",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.25,
+      "unit": "tsp"
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "key": "cream",
+      "name": "Fresh cream",
+      "short": "cream",
+      "note": "optional",
+      "amount": 30,
+      "unit": "ml",
+      "protein": 2,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Coconut cream",
+            "short": "coconut cream",
+            "protein": 1.5,
+            "contains": [
+              "coconut"
+            ]
+          },
+          {
+            "name": "Cashew paste",
+            "short": "cashew paste",
+            "note": "soaked cashews, blended smooth",
+            "protein": 18,
+            "contains": [
+              "nuts"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": "boil",
+      "title": "Boil the soya chunks",
+      "body": [
+        "Bring a large pot of water to a boil with a pinch of salt. Add {amt:soya} soya chunks and boil until soft all the way through."
+      ],
+      "timer": 480,
+      "range": "7–10 min",
+      "look": "A chunk pressed between your fingers feels soft, with no hard centre."
+    },
+    {
+      "id": "squeeze",
+      "title": "Rinse and squeeze",
+      "body": [
+        "Drain the chunks and rinse them under cold water until cool enough to handle.",
+        "Squeeze a handful at a time until no water drips out. This removes the beany smell and helps the chunks take up the masala."
+      ],
+      "est": 180,
+      "look": "Chunks that feel spongy and dry."
+    },
+    {
+      "id": "blanch",
+      "title": "Blanch and blend the spinach",
+      "body": [
+        "Bring a pot of water to a boil. Add {amt:spinach} spinach and {amt:greenChilli} green chillies and boil for 2 minutes, until bright green.",
+        "Drain, rinse under cold water to keep the colour, then blend to a smooth puree with a splash of water."
+      ],
+      "est": 600,
+      "look": "Spinach bright green. Don't cook it longer or it turns dull."
+    },
+    {
+      "id": "temper",
+      "title": "Warm the oil and cumin",
+      "body": [
+        "Heat {amt:oil} {nm:oil} in a wide pan on medium. Add {amt:cumin} cumin seeds and let them sizzle for 20 seconds."
+      ],
+      "est": 60
+    },
+    {
+      "id": "onions",
+      "title": "Soften the onions",
+      "body": [
+        "Add {amt:onion} chopped onions and cook, stirring often, until soft and golden."
+      ],
+      "timer": 480,
+      "range": "6–8 min",
+      "look": "Onions soft and golden.",
+      "when": {
+        "allows": "onion"
+      }
+    },
+    {
+      "id": "aromatics",
+      "title": "Add ginger and garlic",
+      "body": [
+        "Add {amt:ginger} {nm:ginger} and {amt:garlic} chopped garlic cloves. Stir for 1 minute until the raw smell goes."
+      ],
+      "est": 120,
+      "look": "Fragrant, with no raw garlic smell.",
+      "when": {
+        "allows": "garlic"
+      }
+    },
+    {
+      "id": "aromatics-g",
+      "title": "Add the ginger",
+      "body": [
+        "Add {amt:ginger} {nm:ginger}. Stir for 30 seconds until fragrant."
+      ],
+      "est": 60,
+      "when": {
+        "avoids": "garlic"
+      }
+    },
+    {
+      "id": "tomato",
+      "title": "Cook the tomatoes",
+      "body": [
+        "Add {amt:tomato} chopped tomatoes, {amt:turmeric} turmeric, {amt:coriPowder} coriander powder and {amt:salt} salt. Cook, mashing the tomatoes, until soft and pulpy."
+      ],
+      "timer": 360,
+      "range": "5–7 min",
+      "look": "Tomatoes completely broken down."
+    },
+    {
+      "id": "puree",
+      "title": "Add the spinach puree",
+      "body": [
+        "Pour in the spinach puree and {amt:water} water. Simmer on medium-low for a few minutes, stirring often, until the raw smell goes. Keep the pan uncovered so the green stays bright."
+      ],
+      "timer": 360,
+      "range": "5–7 min",
+      "look": "A smooth, glossy dark-green gravy."
+    },
+    {
+      "id": "soya",
+      "title": "Add the soya",
+      "body": [
+        "Add the squeezed soya chunks and simmer gently so they soak up the gravy."
+      ],
+      "timer": 300,
+      "range": "4–6 min",
+      "look": "Gravy thick enough to coat the chunks."
+    },
+    {
+      "id": "finish",
+      "title": "Finish the gravy",
+      "body": [
+        "Stir in {amt:cream} {nm:cream}, {amt:garam} garam masala and {amt:lemon} {nm:lemon}. Warm through for a minute without boiling hard."
+      ],
+      "est": 120
+    }
+  ],
+  "finish": {
+    "title": "Palak soya is ready",
+    "text": "Serve with roti, paratha or jeera rice. Leftovers keep for 2 days in the fridge. The green dulls a little, but the taste is just as good."
+  },
+  "tips": [
+    {
+      "title": "The gravy turned dull brown",
+      "icon": "drop",
+      "items": [
+        "Blanch the spinach for just 2 minutes and cool it in cold water.",
+        "Add the lemon juice at the end, off the boil, and keep the pan uncovered."
+      ]
+    }
+  ],
+  "image": "curry-green.svg",
+  "imageAlt": "Illustration of a bowl of green spinach curry with naan"
+}

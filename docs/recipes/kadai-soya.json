@@ -1,0 +1,345 @@
+{
+  "id": "kadai-soya",
+  "num": 59,
+  "rev": 1,
+  "title": "Kadai soya",
+  "category": "Mains",
+  "desc": "Soya chunks and crunchy capsicum in a thick tomato masala, with a freshly crushed kadai spice mix of coriander seeds and red chillies.",
+  "kicker": "Kadai masala · capsicum and soya",
+  "added": "2026-12-13",
+  "tags": [
+    "soya chunks",
+    "soya chunk",
+    "meal maker",
+    "nutrela",
+    "high protein",
+    "kadai",
+    "kadhai",
+    "capsicum",
+    "punjabi",
+    "north indian",
+    "semi dry",
+    "gravy",
+    "vegan",
+    "vegetarian"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "soya",
+      "name": "Soya chunks",
+      "short": "soya chunks",
+      "note": "dry weight",
+      "amount": 200,
+      "unit": "g",
+      "protein": 52,
+      "contains": [
+        "soy"
+      ]
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "key": "cumin",
+      "name": "Cumin seeds (jeera)",
+      "short": "cumin seeds",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "corSeeds",
+      "name": "Coriander seeds",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "redChilli",
+      "name": "Dried red chillies",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "cut into wedges",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ],
+      "swap": {
+        "onion": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "capsicum",
+      "name": "Capsicum (bell pepper)",
+      "note": "cut into 2 cm squares",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "short": "grated ginger",
+      "note": "finely grated",
+      "amount": 15,
+      "unit": "g",
+      "contains": [
+        "root"
+      ],
+      "swap": {
+        "root": {
+          "name": "Dry ginger powder (sonth)",
+          "short": "dry ginger powder",
+          "note": "",
+          "amount": 0.5,
+          "unit": "tsp"
+        }
+      }
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "finely chopped",
+      "amount": 5,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ],
+      "swap": {
+        "garlic": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "tomato",
+      "name": "Tomatoes, medium",
+      "note": "finely chopped",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "kashmiri",
+      "name": "Kashmiri chilli powder",
+      "note": "for colour; it is mild",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "coriPowder",
+      "name": "Coriander powder",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.25,
+      "unit": "tsp"
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "kasuri",
+      "name": "Kasuri methi (dried fenugreek)",
+      "short": "kasuri methi",
+      "note": "crushed between your palms",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "to garnish",
+      "amount": 10,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "boil",
+      "title": "Boil the soya chunks",
+      "body": [
+        "Bring a large pot of water to a boil with a pinch of salt. Add {amt:soya} soya chunks and boil until soft all the way through."
+      ],
+      "timer": 480,
+      "range": "7–10 min",
+      "look": "A chunk pressed between your fingers feels soft, with no hard centre."
+    },
+    {
+      "id": "squeeze",
+      "title": "Rinse and squeeze",
+      "body": [
+        "Drain the chunks and rinse them under cold water until cool enough to handle.",
+        "Squeeze a handful at a time until no water drips out. This removes the beany smell and helps the chunks take up the masala."
+      ],
+      "est": 180,
+      "look": "Chunks that feel spongy and dry."
+    },
+    {
+      "id": "masala",
+      "title": "Crush the kadai masala",
+      "body": [
+        "Dry-roast {amt:corSeeds} coriander seeds and {amt:redChilli} dried red chillies in a pan on medium for 1 minute, until fragrant.",
+        "Crush them coarsely in a mortar or on a chopping board with a rolling pin. Set aside."
+      ],
+      "est": 240,
+      "look": "Seeds a shade darker and smelling toasty."
+    },
+    {
+      "id": "temper",
+      "title": "Warm the oil and cumin",
+      "body": [
+        "Heat {amt:oil} {nm:oil} in a kadai or wide pan on medium-high. Add {amt:cumin} cumin seeds and let them sizzle for 20 seconds."
+      ],
+      "est": 60
+    },
+    {
+      "id": "onions",
+      "title": "Cook the onion wedges",
+      "body": [
+        "Add {amt:onion} onions, cut into wedges, and cook, stirring, for 3 minutes, until they just start to soften but still hold their shape."
+      ],
+      "timer": 180,
+      "range": "3–4 min",
+      "look": "Wedges softened at the edges but still firm.",
+      "when": {
+        "allows": "onion"
+      }
+    },
+    {
+      "id": "aromatics",
+      "title": "Add ginger and garlic",
+      "body": [
+        "Add {amt:ginger} {nm:ginger} and {amt:garlic} chopped garlic cloves. Stir for 1 minute until the raw smell goes."
+      ],
+      "est": 120,
+      "look": "Fragrant, with no raw garlic smell.",
+      "when": {
+        "allows": "garlic"
+      }
+    },
+    {
+      "id": "aromatics-g",
+      "title": "Add the ginger",
+      "body": [
+        "Add {amt:ginger} {nm:ginger}. Stir for 30 seconds until fragrant."
+      ],
+      "est": 60,
+      "when": {
+        "avoids": "garlic"
+      }
+    },
+    {
+      "id": "tomato",
+      "title": "Cook the tomatoes",
+      "body": [
+        "Add {amt:tomato} chopped tomatoes, {amt:turmeric} turmeric, {amt:kashmiri} Kashmiri chilli powder, {amt:coriPowder} coriander powder and {amt:salt} salt.",
+        "Cook, mashing the tomatoes, until the oil separates at the edges."
+      ],
+      "timer": 600,
+      "range": "8–10 min",
+      "look": "Thick masala with oil showing at the sides.",
+      "alerts": [
+        {
+          "key": "stir",
+          "title": "Stir the masala",
+          "text": "Scrape the bottom so it doesn't catch.",
+          "after": 300
+        }
+      ]
+    },
+    {
+      "id": "soya",
+      "title": "Add the soya and kadai masala",
+      "body": [
+        "Add the squeezed soya chunks and the crushed kadai masala. Stir well, then pour in {amt:water} water and cook, covered, on medium-low."
+      ],
+      "timer": 360,
+      "range": "5–7 min",
+      "look": "Masala clinging to the chunks."
+    },
+    {
+      "id": "capsicum",
+      "title": "Add the capsicum",
+      "body": [
+        "Add the capsicum squares. Stir, cover and cook until the capsicum is tender but still has a little bite."
+      ],
+      "timer": 240,
+      "range": "3–5 min",
+      "look": "Capsicum bright green and just tender."
+    },
+    {
+      "id": "finish",
+      "title": "Finish",
+      "body": [
+        "Stir in {amt:garam} garam masala and crush {amt:kasuri} kasuri methi over the pan.",
+        "Scatter over {amt:coriander} coriander leaves and serve hot."
+      ],
+      "est": 120
+    }
+  ],
+  "finish": {
+    "title": "Kadai soya is ready",
+    "text": "Serve with roti, naan or paratha. It is best eaten the same day, while the capsicum still has some crunch."
+  },
+  "tips": [
+    {
+      "title": "The capsicum has gone soft",
+      "icon": "flame",
+      "items": [
+        "Add it late and cook for no more than 4 minutes. It also keeps cooking in the hot pan."
+      ]
+    }
+  ],
+  "image": "curry-red.svg",
+  "imageAlt": "Illustration of a bowl of red curry with naan"
+}

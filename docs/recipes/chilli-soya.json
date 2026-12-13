@@ -1,0 +1,335 @@
+{
+  "id": "chilli-soya",
+  "num": 69,
+  "rev": 1,
+  "title": "Chilli soya (dry)",
+  "category": "Sides",
+  "desc": "Crisp-coated soya chunks tossed in a hot, tangy chilli sauce with capsicum and spring onion. A snack, starter or side for fried rice.",
+  "kicker": "Indo-Chinese · crisp and saucy",
+  "added": "2026-12-13",
+  "tags": [
+    "soya chunks",
+    "soya chunk",
+    "meal maker",
+    "nutrela",
+    "high protein",
+    "chilli soya",
+    "chilli",
+    "indo chinese",
+    "chinese",
+    "starter",
+    "snack",
+    "dry",
+    "party",
+    "vegan",
+    "vegetarian"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "soya",
+      "name": "Soya chunks",
+      "short": "soya chunks",
+      "note": "dry weight",
+      "amount": 150,
+      "unit": "g",
+      "protein": 52,
+      "contains": [
+        "soy"
+      ]
+    },
+    {
+      "key": "cornflour",
+      "name": "Cornflour",
+      "amount": 40,
+      "unit": "g",
+      "tbsp": 8
+    },
+    {
+      "key": "maida",
+      "name": "Plain flour (maida)",
+      "short": "plain flour",
+      "amount": 20,
+      "unit": "g",
+      "protein": 10,
+      "contains": [
+        "gluten"
+      ],
+      "swap": {
+        "gluten": {
+          "name": "Rice flour",
+          "short": "rice flour",
+          "protein": 6
+        }
+      }
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "pepper",
+      "name": "Black pepper",
+      "note": "freshly crushed",
+      "amount": 0.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "fryOil",
+      "name": "Oil, for shallow frying",
+      "short": "oil",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "note": "for the sauce",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "short": "chopped ginger",
+      "note": "finely chopped",
+      "amount": 10,
+      "unit": "g",
+      "contains": [
+        "root"
+      ],
+      "swap": {
+        "root": {
+          "name": "Dry ginger powder (sonth)",
+          "short": "dry ginger powder",
+          "note": "",
+          "amount": 0.25,
+          "unit": "tsp"
+        }
+      }
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "finely chopped",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ],
+      "swap": {
+        "garlic": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "greenChilli",
+      "name": "Green chillies",
+      "note": "slit",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "springOnion",
+      "name": "Spring onions",
+      "note": "whites cut into pieces, greens chopped",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ],
+      "swap": {
+        "onion": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "capsicum",
+      "name": "Capsicum (bell pepper)",
+      "note": "cut into 2 cm squares",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "soy",
+      "name": "Soy sauce",
+      "short": "soy sauce",
+      "amount": 1.5,
+      "unit": "tbsp",
+      "contains": [
+        "soy",
+        "gluten"
+      ],
+      "swap": {
+        "gluten": {
+          "name": "Tamari",
+          "short": "tamari",
+          "contains": [
+            "soy"
+          ]
+        }
+      }
+    },
+    {
+      "key": "vinegar",
+      "name": "White vinegar",
+      "short": "vinegar",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "ketchup",
+      "name": "Tomato ketchup",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "sugar",
+      "name": "Sugar",
+      "amount": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": "boil",
+      "title": "Boil the soya chunks",
+      "body": [
+        "Bring a large pot of water to a boil with a pinch of salt. Add {amt:soya} soya chunks and boil until soft all the way through."
+      ],
+      "timer": 480,
+      "range": "7–10 min",
+      "look": "A chunk pressed between your fingers feels soft, with no hard centre."
+    },
+    {
+      "id": "squeeze",
+      "title": "Rinse and squeeze",
+      "body": [
+        "Drain the chunks and rinse them under cold water until cool enough to handle.",
+        "Squeeze a handful at a time until no water drips out. This removes the beany smell and helps the chunks take up the masala.",
+        "Cut any large chunks in half."
+      ],
+      "est": 180,
+      "look": "Chunks that feel spongy and dry."
+    },
+    {
+      "id": "coat",
+      "title": "Coat the chunks",
+      "body": [
+        "In a bowl, mix {amt:cornflour} cornflour, {amt:maida} {nm:maida}, {amt:salt} salt and {amt:pepper} pepper. Add the squeezed chunks and toss until coated, sprinkling in 2 to 3 tablespoons of water so the coating sticks."
+      ],
+      "est": 180,
+      "look": "Chunks lightly coated, with no dry flour left in the bowl."
+    },
+    {
+      "id": "fry",
+      "title": "Shallow-fry the chunks",
+      "body": [
+        "Heat {amt:fryOil} {nm:fryOil} in a wide pan on medium-high. Fry the chunks in a single layer, in two batches if needed, turning now and then, until golden and crisp. Drain on paper."
+      ],
+      "timer": 480,
+      "range": "7–10 min",
+      "look": "Chunks golden and crisp.",
+      "alerts": [
+        {
+          "key": "turn",
+          "title": "Turn the chunks",
+          "text": "Turn the chunks so they brown on all sides.",
+          "after": 180
+        }
+      ]
+    },
+    {
+      "id": "sauce",
+      "title": "Make the sauce",
+      "body": [
+        "Heat {amt:oil} {nm:oil} in a clean wok or pan on high.",
+        {
+          "text": "Add {amt:ginger} {nm:ginger}, {amt:garlic} chopped garlic cloves and {amt:greenChilli} green chillies. Stir for 20 seconds.",
+          "when": {
+            "allows": "garlic"
+          }
+        },
+        {
+          "text": "Add {amt:ginger} {nm:ginger} and {amt:greenChilli} green chillies. Stir for 20 seconds.",
+          "when": {
+            "avoids": "garlic"
+          }
+        },
+        {
+          "text": "Add the white parts of {amt:springOnion} spring onions and stir for 30 seconds.",
+          "when": {
+            "allows": "onion"
+          }
+        },
+        "Add the capsicum and stir-fry for 1 minute, so it stays crunchy."
+      ],
+      "est": 240
+    },
+    {
+      "id": "toss",
+      "title": "Toss and serve",
+      "body": [
+        "Stir in {amt:soy} {nm:soy}, {amt:vinegar} {nm:vinegar}, {amt:ketchup} ketchup and {amt:sugar} sugar. Add the crisp chunks and toss for 1 to 2 minutes, until glazed.",
+        {
+          "text": "Scatter over the spring onion greens and serve at once.",
+          "when": {
+            "allows": "onion"
+          }
+        }
+      ],
+      "est": 180,
+      "look": "Chunks glazed and glossy, with the sauce clinging."
+    }
+  ],
+  "finish": {
+    "title": "Chilli soya (dry) is ready",
+    "text": "Serve straight away with fried rice or on its own as a snack. The coating softens on standing, so it is best fresh."
+  },
+  "tips": [
+    {
+      "title": "The coating went soggy",
+      "icon": "drop",
+      "items": [
+        "Toss the crisp chunks in the sauce just before serving. Don't leave them sitting in it."
+      ]
+    },
+    {
+      "title": "It is too salty",
+      "icon": "info",
+      "items": [
+        "Soy sauce is salty already. Taste the sauce before adding any more salt."
+      ]
+    }
+  ],
+  "image": "dry-fry.svg",
+  "imageAlt": "Illustration of a pan of dry-fried spiced soya chunks"
+}

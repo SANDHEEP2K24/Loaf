@@ -1,0 +1,366 @@
+{
+  "id": "soya-chettinad-curry",
+  "num": 63,
+  "rev": 1,
+  "title": "Chettinad soya pepper curry",
+  "category": "Mains",
+  "desc": "Soya chunks in a fiery, fragrant Chettinad masala of freshly roasted coriander, fennel, black pepper and coconut. Bold and dark.",
+  "kicker": "Chettinad · roasted spices and coconut",
+  "added": "2026-12-13",
+  "tags": [
+    "soya chunks",
+    "soya chunk",
+    "meal maker",
+    "nutrela",
+    "high protein",
+    "chettinad",
+    "pepper",
+    "south indian",
+    "tamil",
+    "spicy",
+    "curry",
+    "gravy",
+    "coconut",
+    "vegan",
+    "vegetarian"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "soya",
+      "name": "Soya chunks",
+      "short": "soya chunks",
+      "note": "dry weight",
+      "amount": 200,
+      "unit": "g",
+      "protein": 52,
+      "contains": [
+        "soy"
+      ]
+    },
+    {
+      "key": "corSeeds",
+      "name": "Coriander seeds",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "key": "fennel",
+      "name": "Fennel seeds",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "peppercorns",
+      "name": "Black peppercorns",
+      "amount": 1.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "redChilli",
+      "name": "Dried red chillies",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "coconut",
+      "name": "Grated coconut",
+      "note": "fresh or frozen",
+      "amount": 40,
+      "unit": "g",
+      "protein": 3,
+      "contains": [
+        "coconut"
+      ],
+      "swap": {
+        "coconut": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "key": "cinnamon",
+      "name": "Cinnamon stick",
+      "note": "5 cm piece",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cardamom",
+      "name": "Green cardamom pods",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "curryLeaves",
+      "name": "Curry leaf sprigs",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "finely chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ],
+      "swap": {
+        "onion": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "short": "grated ginger",
+      "note": "finely grated",
+      "amount": 15,
+      "unit": "g",
+      "contains": [
+        "root"
+      ],
+      "swap": {
+        "root": {
+          "name": "Dry ginger powder (sonth)",
+          "short": "dry ginger powder",
+          "note": "",
+          "amount": 0.5,
+          "unit": "tsp"
+        }
+      }
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "finely chopped",
+      "amount": 5,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ],
+      "swap": {
+        "garlic": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "tomato",
+      "name": "Tomatoes, medium",
+      "note": "finely chopped",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.25,
+      "unit": "tsp"
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "amount": 250,
+      "unit": "ml"
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "to garnish",
+      "amount": 10,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "boil",
+      "title": "Boil the soya chunks",
+      "body": [
+        "Bring a large pot of water to a boil with a pinch of salt. Add {amt:soya} soya chunks and boil until soft all the way through."
+      ],
+      "timer": 480,
+      "range": "7–10 min",
+      "look": "A chunk pressed between your fingers feels soft, with no hard centre."
+    },
+    {
+      "id": "squeeze",
+      "title": "Rinse and squeeze",
+      "body": [
+        "Drain the chunks and rinse them under cold water until cool enough to handle.",
+        "Squeeze a handful at a time until no water drips out. This removes the beany smell and helps the chunks take up the masala."
+      ],
+      "est": 180,
+      "look": "Chunks that feel spongy and dry."
+    },
+    {
+      "id": "roast",
+      "title": "Roast and grind the masala",
+      "body": [
+        "Dry-roast {amt:corSeeds} coriander seeds, {amt:fennel} fennel seeds, {amt:peppercorns} black peppercorns and {amt:redChilli} dried red chillies in a pan on medium for 2 minutes, until fragrant.",
+        {
+          "text": "Add {amt:coconut} grated coconut and roast for 1 minute more, until it just starts to colour.",
+          "when": {
+            "allows": "coconut"
+          }
+        },
+        "Let it cool, then grind to a fine paste with a splash of water."
+      ],
+      "est": 480,
+      "look": "Spices fragrant and a shade darker. Nothing blackened."
+    },
+    {
+      "id": "temper",
+      "title": "Warm the oil and whole spices",
+      "body": [
+        "Heat {amt:oil} {nm:oil} in a wide, heavy pan on medium. Add the cinnamon, cardamom pods and {amt:curryLeaves} curry leaf sprigs. Let them crackle for 20 seconds."
+      ],
+      "est": 120,
+      "look": "Curry leaves crisp and the spices smelling sweet."
+    },
+    {
+      "id": "onions",
+      "title": "Brown the onions",
+      "body": [
+        "Add {amt:onion} chopped onions. Cook, stirring often, until golden brown."
+      ],
+      "timer": 480,
+      "range": "7–9 min",
+      "look": "Onions golden brown and soft.",
+      "when": {
+        "allows": "onion"
+      }
+    },
+    {
+      "id": "aromatics",
+      "title": "Add ginger and garlic",
+      "body": [
+        "Add {amt:ginger} {nm:ginger} and {amt:garlic} chopped garlic cloves. Stir for 1 minute until the raw smell goes."
+      ],
+      "est": 120,
+      "look": "Fragrant, with no raw garlic smell.",
+      "when": {
+        "allows": "garlic"
+      }
+    },
+    {
+      "id": "aromatics-g",
+      "title": "Add the ginger",
+      "body": [
+        "Add {amt:ginger} {nm:ginger}. Stir for 30 seconds until fragrant."
+      ],
+      "est": 60,
+      "when": {
+        "avoids": "garlic"
+      }
+    },
+    {
+      "id": "tomato",
+      "title": "Cook the tomatoes",
+      "body": [
+        "Add {amt:tomato} chopped tomatoes, {amt:turmeric} turmeric and {amt:salt} salt. Cook, mashing the tomatoes, until soft and pulpy."
+      ],
+      "timer": 420,
+      "range": "6–8 min",
+      "look": "Tomatoes completely broken down, with oil at the edges."
+    },
+    {
+      "id": "ground",
+      "title": "Add the ground masala",
+      "body": [
+        "Stir in the ground masala and cook for 2 minutes, until it smells roasted and the oil begins to separate."
+      ],
+      "est": 180,
+      "look": "A thick, dark masala that smells of roasted spice."
+    },
+    {
+      "id": "soya",
+      "title": "Simmer with the soya",
+      "body": [
+        "Add the squeezed soya chunks and {amt:water} water. Stir well, cover and simmer on medium-low until the gravy thickens and clings to the chunks."
+      ],
+      "timer": 720,
+      "range": "10–14 min",
+      "look": "Dark, glossy gravy clinging to the chunks.",
+      "alerts": [
+        {
+          "key": "stir",
+          "title": "Stir the curry",
+          "text": "Stir so the bottom doesn't catch. Add a splash of water if it gets too thick.",
+          "after": 360
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "title": "Finish with lemon",
+      "body": [
+        "Stir in {amt:lemon} {nm:lemon} and scatter over {amt:coriander} coriander leaves. Rest for 2 minutes before serving."
+      ],
+      "est": 120
+    }
+  ],
+  "finish": {
+    "title": "Chettinad soya pepper curry is ready",
+    "text": "Serve with steamed rice, parotta or dosa. It keeps for 2 days in the fridge and the flavour deepens."
+  },
+  "tips": [
+    {
+      "title": "The masala tastes bitter",
+      "icon": "flame",
+      "items": [
+        "Roast the spices on medium heat and stop as soon as they smell toasty. Burnt spices turn bitter."
+      ]
+    }
+  ],
+  "image": "curry-red.svg",
+  "imageAlt": "Illustration of a bowl of red curry with naan"
+}

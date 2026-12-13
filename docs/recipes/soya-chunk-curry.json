@@ -1,0 +1,333 @@
+{
+  "id": "soya-chunk-curry",
+  "num": 57,
+  "rev": 1,
+  "title": "Dhaba soya chunk curry",
+  "category": "Mains",
+  "desc": "Soft soya chunks in a rustic onion and tomato masala with whole spices. Everyday food for roti, rice or paratha.",
+  "kicker": "Dhaba style · everyday curry",
+  "added": "2026-12-13",
+  "tags": [
+    "soya chunks",
+    "soya chunk",
+    "meal maker",
+    "nutrela",
+    "high protein",
+    "dhaba",
+    "punjabi",
+    "north indian",
+    "curry",
+    "gravy",
+    "everyday",
+    "vegan",
+    "vegetarian"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "soya",
+      "name": "Soya chunks",
+      "short": "soya chunks",
+      "note": "dry weight",
+      "amount": 200,
+      "unit": "g",
+      "protein": 52,
+      "contains": [
+        "soy"
+      ]
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "key": "cumin",
+      "name": "Cumin seeds (jeera)",
+      "short": "cumin seeds",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "bay",
+      "name": "Bay leaf",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cloves",
+      "name": "Cloves",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "finely chopped",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ],
+      "swap": {
+        "onion": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "short": "grated ginger",
+      "note": "finely grated",
+      "amount": 15,
+      "unit": "g",
+      "contains": [
+        "root"
+      ],
+      "swap": {
+        "root": {
+          "name": "Dry ginger powder (sonth)",
+          "short": "dry ginger powder",
+          "note": "",
+          "amount": 0.5,
+          "unit": "tsp"
+        }
+      }
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "finely chopped",
+      "amount": 5,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ],
+      "swap": {
+        "garlic": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "tomato",
+      "name": "Tomatoes, medium",
+      "note": "finely chopped",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "kashmiri",
+      "name": "Kashmiri chilli powder",
+      "note": "for colour; it is mild",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 1,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "coriPowder",
+      "name": "Coriander powder",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.25,
+      "unit": "tsp"
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "kasuri",
+      "name": "Kasuri methi (dried fenugreek)",
+      "short": "kasuri methi",
+      "note": "crushed between your palms",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "to garnish",
+      "amount": 10,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "boil",
+      "title": "Boil the soya chunks",
+      "body": [
+        "Bring a large pot of water to a boil with a pinch of salt. Add {amt:soya} soya chunks and boil until soft all the way through."
+      ],
+      "timer": 480,
+      "range": "7–10 min",
+      "look": "A chunk pressed between your fingers feels soft, with no hard centre."
+    },
+    {
+      "id": "squeeze",
+      "title": "Rinse and squeeze",
+      "body": [
+        "Drain the chunks and rinse them under cold water until cool enough to handle.",
+        "Squeeze a handful at a time until no water drips out. This removes the beany smell and helps the chunks take up the masala."
+      ],
+      "est": 180,
+      "look": "Chunks that feel spongy and dry."
+    },
+    {
+      "id": "temper",
+      "title": "Warm the oil and whole spices",
+      "body": [
+        "Heat {amt:oil} {nm:oil} in a wide, heavy pan on medium heat. Add {amt:cumin} cumin seeds, the bay leaf and cloves. Let them sizzle for 30 seconds."
+      ],
+      "est": 120,
+      "look": "Cumin sizzling and a shade darker."
+    },
+    {
+      "id": "onions",
+      "title": "Brown the onions",
+      "body": [
+        "Add {amt:onion} chopped onions. Cook, stirring often, until deep golden brown. Dhaba curries get their flavour from properly browned onions."
+      ],
+      "timer": 600,
+      "range": "8–10 min",
+      "look": "Onions deep golden at the edges, soft and sweet-smelling.",
+      "when": {
+        "allows": "onion"
+      }
+    },
+    {
+      "id": "aromatics",
+      "title": "Add ginger and garlic",
+      "body": [
+        "Add {amt:ginger} {nm:ginger} and {amt:garlic} chopped garlic cloves. Stir for 1 minute until the raw smell goes."
+      ],
+      "est": 120,
+      "look": "Fragrant, with no raw garlic smell.",
+      "when": {
+        "allows": "garlic"
+      }
+    },
+    {
+      "id": "aromatics-g",
+      "title": "Add the ginger",
+      "body": [
+        "Add {amt:ginger} {nm:ginger}. Stir for 30 seconds until fragrant."
+      ],
+      "est": 60,
+      "when": {
+        "avoids": "garlic"
+      }
+    },
+    {
+      "id": "tomato",
+      "title": "Cook the masala",
+      "body": [
+        "Add {amt:tomato} chopped tomatoes, {amt:turmeric} turmeric, {amt:kashmiri} Kashmiri chilli powder, {amt:chilliPowder} red chilli powder, {amt:coriPowder} coriander powder and {amt:salt} salt.",
+        "Cook on medium, stirring often and mashing the tomatoes, until the oil separates at the edges."
+      ],
+      "timer": 600,
+      "range": "8–10 min",
+      "look": "Thick, jammy masala with oil showing at the sides.",
+      "alerts": [
+        {
+          "key": "stir",
+          "title": "Stir the masala",
+          "text": "Scrape the bottom so it doesn't catch. Add a splash of water if it looks dry.",
+          "after": 300
+        }
+      ]
+    },
+    {
+      "id": "simmer",
+      "title": "Simmer with the soya",
+      "body": [
+        "Add the squeezed soya chunks and stir for 2 minutes so every piece is coated.",
+        "Pour in {amt:water} water, cover and simmer on low until the gravy thickens."
+      ],
+      "timer": 600,
+      "range": "8–10 min",
+      "look": "Gravy clinging to the chunks, with a little oil on top."
+    },
+    {
+      "id": "finish",
+      "title": "Finish with garam masala",
+      "body": [
+        "Stir in {amt:garam} garam masala. Crush {amt:kasuri} kasuri methi between your palms over the pan.",
+        "Switch off the heat and scatter over {amt:coriander} coriander leaves. Rest for 2 minutes before serving."
+      ],
+      "est": 180
+    }
+  ],
+  "finish": {
+    "title": "Dhaba soya chunk curry is ready",
+    "text": "Serve with roti, paratha or jeera rice. It keeps for 2 days in the fridge and tastes even better the next day."
+  },
+  "tips": [
+    {
+      "title": "The gravy looks watery",
+      "icon": "drop",
+      "items": [
+        "Cook it uncovered on medium for a few minutes, mashing a few chunks into the gravy to thicken it."
+      ]
+    },
+    {
+      "title": "The chunks taste bland",
+      "icon": "flame",
+      "items": [
+        "Squeeze them very dry before they go in, so they can soak up the masala.",
+        "Let the curry rest for 10 minutes. The flavour deepens as it sits."
+      ]
+    }
+  ],
+  "image": "curry-red.svg",
+  "imageAlt": "Illustration of a bowl of red curry with naan"
+}

@@ -1,0 +1,381 @@
+{
+  "id": "soya-pulao",
+  "num": 66,
+  "rev": 1,
+  "title": "Soya pulao",
+  "category": "Mains",
+  "desc": "Fluffy basmati cooked with soya chunks, peas, mint and whole spices in one pot. A complete, high-protein meal with raita or a simple salad.",
+  "kicker": "One-pot pulao · rice, peas and soya",
+  "added": "2026-12-13",
+  "tags": [
+    "soya chunks",
+    "soya chunk",
+    "meal maker",
+    "nutrela",
+    "high protein",
+    "pulao",
+    "pulav",
+    "rice",
+    "one pot",
+    "lunch box",
+    "everyday",
+    "north indian",
+    "vegan",
+    "vegetarian"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "rice",
+      "name": "Basmati rice",
+      "amount": 300,
+      "unit": "g",
+      "protein": 8
+    },
+    {
+      "key": "soya",
+      "name": "Soya chunks",
+      "short": "soya chunks",
+      "note": "dry weight",
+      "amount": 120,
+      "unit": "g",
+      "protein": 52,
+      "contains": [
+        "soy"
+      ]
+    },
+    {
+      "key": "peas",
+      "name": "Green peas",
+      "note": "fresh or frozen",
+      "amount": 100,
+      "unit": "g",
+      "protein": 5
+    },
+    {
+      "key": "ghee",
+      "name": "Ghee",
+      "short": "ghee",
+      "amount": 3,
+      "unit": "tbsp",
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": {
+          "name": "Oil",
+          "short": "oil"
+        }
+      }
+    },
+    {
+      "key": "cumin",
+      "name": "Cumin seeds (jeera)",
+      "short": "cumin seeds",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "bay",
+      "name": "Bay leaf",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cardamom",
+      "name": "Green cardamom pods",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cloves",
+      "name": "Cloves",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cinnamon",
+      "name": "Cinnamon stick",
+      "note": "5 cm piece",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "thinly sliced",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ],
+      "swap": {
+        "onion": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "short": "grated ginger",
+      "note": "finely grated",
+      "amount": 15,
+      "unit": "g",
+      "contains": [
+        "root"
+      ],
+      "swap": {
+        "root": {
+          "name": "Dry ginger powder (sonth)",
+          "short": "dry ginger powder",
+          "note": "",
+          "amount": 0.5,
+          "unit": "tsp"
+        }
+      }
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "finely chopped",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ],
+      "swap": {
+        "garlic": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "greenChilli",
+      "name": "Green chillies",
+      "note": "slit",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "mint",
+      "name": "Mint leaves",
+      "note": "chopped",
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "amount": 480,
+      "unit": "ml"
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "to garnish",
+      "amount": 10,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "soak",
+      "title": "Rinse and soak the rice",
+      "body": [
+        "Rinse {amt:rice} basmati rice in several changes of water until the water runs almost clear.",
+        "Cover with cold water and leave it to soak while you prepare the soya. Drain just before it goes in the pan."
+      ],
+      "est": 180
+    },
+    {
+      "id": "boil",
+      "title": "Boil the soya chunks",
+      "body": [
+        "Bring a large pot of water to a boil with a pinch of salt. Add {amt:soya} soya chunks and boil until soft all the way through."
+      ],
+      "timer": 480,
+      "range": "7–10 min",
+      "look": "A chunk pressed between your fingers feels soft, with no hard centre."
+    },
+    {
+      "id": "squeeze",
+      "title": "Rinse and squeeze",
+      "body": [
+        "Drain the chunks and rinse them under cold water until cool enough to handle.",
+        "Squeeze a handful at a time until no water drips out. This removes the beany smell and helps the chunks take up the masala."
+      ],
+      "est": 180,
+      "look": "Chunks that feel spongy and dry."
+    },
+    {
+      "id": "temper",
+      "title": "Warm the whole spices",
+      "body": [
+        "Heat {amt:ghee} {nm:ghee} in a heavy pot on medium. Add {amt:cumin} cumin seeds, the bay leaf, cardamom pods, cloves and cinnamon. Stir for 30 seconds until fragrant."
+      ],
+      "est": 120
+    },
+    {
+      "id": "onions",
+      "title": "Soften the onions",
+      "body": [
+        "Add {amt:onion} sliced onions and cook, stirring often, until golden."
+      ],
+      "timer": 360,
+      "range": "5–7 min",
+      "look": "Onions golden at the edges.",
+      "when": {
+        "allows": "onion"
+      }
+    },
+    {
+      "id": "aromatics",
+      "title": "Add ginger and garlic",
+      "body": [
+        "Add {amt:ginger} {nm:ginger} and {amt:garlic} chopped garlic cloves. Stir for 1 minute until the raw smell goes."
+      ],
+      "est": 120,
+      "look": "Fragrant, with no raw garlic smell.",
+      "when": {
+        "allows": "garlic"
+      }
+    },
+    {
+      "id": "aromatics-g",
+      "title": "Add the ginger",
+      "body": [
+        "Add {amt:ginger} {nm:ginger}. Stir for 30 seconds until fragrant."
+      ],
+      "est": 60,
+      "when": {
+        "avoids": "garlic"
+      }
+    },
+    {
+      "id": "masala",
+      "title": "Add the soya and peas",
+      "body": [
+        "Add the squeezed soya chunks, {amt:peas} green peas, {amt:greenChilli} green chillies, {amt:mint} chopped mint, {amt:turmeric} turmeric, {amt:garam} garam masala and {amt:salt} salt. Stir for 2 minutes."
+      ],
+      "est": 180,
+      "look": "Chunks coated in the spices and smelling of mint."
+    },
+    {
+      "id": "rice",
+      "title": "Add the rice and water",
+      "body": [
+        "Add the drained rice and stir gently for 1 minute. Pour in {amt:water} water and bring to a boil. Taste the water. It should be pleasantly salty."
+      ],
+      "est": 240
+    },
+    {
+      "id": "cook",
+      "title": "Cook covered",
+      "body": [
+        "Cover with a tight lid, turn the heat to the lowest setting and cook without lifting the lid."
+      ],
+      "timer": 720,
+      "range": "10–12 min",
+      "look": "Water absorbed, with small steam holes on the surface.",
+      "alerts": [
+        {
+          "key": "lid",
+          "title": "Keep the lid on",
+          "text": "Resist lifting the lid. The steam is cooking the rice.",
+          "after": 360
+        }
+      ]
+    },
+    {
+      "id": "rest",
+      "title": "Rest the rice",
+      "body": [
+        "Switch off the heat and leave the pot covered so the rice finishes steaming."
+      ],
+      "timer": 300,
+      "range": "5–10 min"
+    },
+    {
+      "id": "finish",
+      "title": "Fluff and serve",
+      "body": [
+        "Squeeze over {amt:lemon} {nm:lemon} and scatter on {amt:coriander} coriander leaves. Fluff the rice gently with a fork."
+      ],
+      "est": 120
+    }
+  ],
+  "finish": {
+    "title": "Soya pulao is ready",
+    "text": "Serve with raita, a simple salad or a quick curry. Leftovers keep for a day in the fridge. Sprinkle with water and microwave until steaming hot."
+  },
+  "tips": [
+    {
+      "title": "The rice is mushy",
+      "icon": "drop",
+      "items": [
+        "Soak the rice for no more than 30 minutes, and measure the water carefully."
+      ]
+    },
+    {
+      "title": "The rice is hard in the centre",
+      "icon": "flame",
+      "items": [
+        "Add 3 tablespoons of hot water, cover again and steam on the lowest heat for 5 more minutes."
+      ]
+    }
+  ],
+  "image": "pulao.svg",
+  "imageAlt": "Illustration of a plate of fragrant rice with soya chunks"
+}

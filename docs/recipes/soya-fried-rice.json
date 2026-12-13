@@ -1,0 +1,305 @@
+{
+  "id": "soya-fried-rice",
+  "num": 68,
+  "rev": 1,
+  "title": "Soya chunk fried rice",
+  "category": "Mains",
+  "desc": "Crisp-tossed soya chunks, crunchy vegetables and cold rice stir-fried on high heat with soy sauce and pepper. A complete meal in one pan.",
+  "kicker": "Indo-Chinese · wok-style",
+  "added": "2026-12-13",
+  "tags": [
+    "soya chunks",
+    "soya chunk",
+    "meal maker",
+    "nutrela",
+    "high protein",
+    "fried rice",
+    "indo chinese",
+    "chinese",
+    "wok",
+    "rice",
+    "quick",
+    "lunch box",
+    "vegan",
+    "vegetarian"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "rice",
+      "name": "Cooked rice, cold",
+      "note": "day-old or cooled and spread on a plate",
+      "amount": 500,
+      "unit": "g",
+      "protein": 2.7
+    },
+    {
+      "key": "soya",
+      "name": "Soya chunks",
+      "short": "soya chunks",
+      "note": "dry weight",
+      "amount": 150,
+      "unit": "g",
+      "protein": 52,
+      "contains": [
+        "soy"
+      ]
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "short": "chopped ginger",
+      "note": "finely chopped",
+      "amount": 10,
+      "unit": "g",
+      "contains": [
+        "root"
+      ],
+      "swap": {
+        "root": {
+          "name": "Dry ginger powder (sonth)",
+          "short": "dry ginger powder",
+          "note": "",
+          "amount": 0.25,
+          "unit": "tsp"
+        }
+      }
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "finely chopped",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ],
+      "swap": {
+        "garlic": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "springOnion",
+      "name": "Spring onions",
+      "note": "whites thinly sliced, greens chopped",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ],
+      "swap": {
+        "onion": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "capsicum",
+      "name": "Capsicum (bell pepper)",
+      "note": "thinly sliced",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cabbage",
+      "name": "Cabbage",
+      "note": "shredded",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "key": "beans",
+      "name": "French beans",
+      "note": "thinly sliced",
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "key": "soy",
+      "name": "Soy sauce",
+      "short": "soy sauce",
+      "amount": 2,
+      "unit": "tbsp",
+      "contains": [
+        "soy",
+        "gluten"
+      ],
+      "swap": {
+        "gluten": {
+          "name": "Tamari",
+          "short": "tamari",
+          "contains": [
+            "soy"
+          ]
+        }
+      }
+    },
+    {
+      "key": "vinegar",
+      "name": "White vinegar",
+      "short": "vinegar",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "pepper",
+      "name": "Black pepper",
+      "note": "freshly crushed",
+      "amount": 0.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": "boil",
+      "title": "Boil the soya chunks",
+      "body": [
+        "Bring a large pot of water to a boil with a pinch of salt. Add {amt:soya} soya chunks and boil until soft all the way through."
+      ],
+      "timer": 480,
+      "range": "7–10 min",
+      "look": "A chunk pressed between your fingers feels soft, with no hard centre."
+    },
+    {
+      "id": "squeeze",
+      "title": "Rinse and squeeze",
+      "body": [
+        "Drain the chunks and rinse them under cold water until cool enough to handle.",
+        "Squeeze a handful at a time until no water drips out. This removes the beany smell and helps the chunks take up the masala.",
+        "Cut any large chunks into bite-size pieces."
+      ],
+      "est": 180,
+      "look": "Chunks that feel spongy and dry."
+    },
+    {
+      "id": "crisp",
+      "title": "Crisp the soya",
+      "body": [
+        "Heat 1 tbsp of the oil in a wok or large pan on high. Add the squeezed chunks with a pinch of salt and stir-fry until golden and lightly crisp. Lift them out."
+      ],
+      "timer": 300,
+      "range": "4–6 min",
+      "look": "Chunks golden with crisp edges."
+    },
+    {
+      "id": "aromatics",
+      "title": "Fry the aromatics",
+      "body": [
+        "Heat the rest of the oil on high.",
+        {
+          "text": "Add {amt:ginger} {nm:ginger} and {amt:garlic} chopped garlic cloves. Stir for 20 seconds, until fragrant.",
+          "when": {
+            "allows": "garlic"
+          }
+        },
+        {
+          "text": "Add {amt:ginger} {nm:ginger} and stir for 20 seconds, until fragrant.",
+          "when": {
+            "avoids": "garlic"
+          }
+        },
+        {
+          "text": "Add the white parts of {amt:springOnion} spring onions and stir for 30 seconds.",
+          "when": {
+            "allows": "onion"
+          }
+        }
+      ],
+      "est": 120,
+      "look": "Fragrant, nothing browned."
+    },
+    {
+      "id": "veg",
+      "title": "Stir-fry the vegetables",
+      "body": [
+        "Add the sliced capsicum, {amt:cabbage} shredded cabbage and {amt:beans} sliced beans. Stir-fry on high until just tender, with plenty of crunch left."
+      ],
+      "timer": 180,
+      "range": "2–4 min",
+      "look": "Vegetables bright and crisp-tender."
+    },
+    {
+      "id": "rice",
+      "title": "Add the rice and sauce",
+      "body": [
+        "Add {amt:rice} cold rice, breaking up any lumps with your spoon. Add the crisp soya, {amt:soy} {nm:soy}, {amt:vinegar} {nm:vinegar}, {amt:pepper} pepper and {amt:salt} salt.",
+        "Toss on high heat for 3 minutes, until every grain is coated and steaming hot."
+      ],
+      "timer": 180,
+      "range": "3–4 min",
+      "look": "Separate, glossy grains with no wet patches."
+    },
+    {
+      "id": "finish",
+      "title": "Finish",
+      "body": [
+        {
+          "text": "Toss through the chopped spring onion greens.",
+          "when": {
+            "allows": "onion"
+          }
+        },
+        "Taste and add a pinch of salt or pepper if needed. Serve at once."
+      ],
+      "est": 60
+    }
+  ],
+  "finish": {
+    "title": "Soya chunk fried rice is ready",
+    "text": "Serve with a quick chilli sauce or a bowl of soup. It is best eaten fresh. Leftovers keep for a day in the fridge."
+  },
+  "tips": [
+    {
+      "title": "The rice has gone sticky",
+      "icon": "drop",
+      "items": [
+        "Use cold, day-old rice. Fresh hot rice has too much steam and turns mushy in the wok."
+      ]
+    },
+    {
+      "title": "The wok is too crowded",
+      "icon": "flame",
+      "items": [
+        "Cook in two batches for a larger quantity. A crowded wok steams the food instead of frying it."
+      ]
+    }
+  ],
+  "image": "fried-rice.svg",
+  "imageAlt": "Illustration of a plate of fried rice with soya chunks"
+}

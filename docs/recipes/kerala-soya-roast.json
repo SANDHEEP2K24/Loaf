@@ -1,0 +1,328 @@
+{
+  "id": "kerala-soya-roast",
+  "num": 64,
+  "rev": 1,
+  "title": "Kerala soya roast",
+  "category": "Mains",
+  "desc": "Soya chunks roasted dry with slow-browned onions, curry leaves, fennel and crushed black pepper in coconut oil. A dark, glossy, dry curry.",
+  "kicker": "Nadan style · coconut oil and pepper",
+  "added": "2026-12-13",
+  "tags": [
+    "soya chunks",
+    "soya chunk",
+    "meal maker",
+    "nutrela",
+    "high protein",
+    "kerala",
+    "nadan",
+    "roast",
+    "south indian",
+    "pepper",
+    "dry curry",
+    "coconut oil",
+    "vegan",
+    "vegetarian"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "soya",
+      "name": "Soya chunks",
+      "short": "soya chunks",
+      "note": "dry weight",
+      "amount": 200,
+      "unit": "g",
+      "protein": 52,
+      "contains": [
+        "soy"
+      ]
+    },
+    {
+      "key": "coconutOil",
+      "name": "Coconut oil",
+      "short": "coconut oil",
+      "amount": 3,
+      "unit": "tbsp",
+      "contains": [
+        "coconut"
+      ],
+      "swap": {
+        "coconut": {
+          "name": "Oil",
+          "short": "oil"
+        }
+      }
+    },
+    {
+      "key": "curryLeaves",
+      "name": "Curry leaf sprigs",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "thinly sliced",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ],
+      "swap": {
+        "onion": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "short": "grated ginger",
+      "note": "finely grated",
+      "amount": 15,
+      "unit": "g",
+      "contains": [
+        "root"
+      ],
+      "swap": {
+        "root": {
+          "name": "Dry ginger powder (sonth)",
+          "short": "dry ginger powder",
+          "note": "",
+          "amount": 0.5,
+          "unit": "tsp"
+        }
+      }
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "finely chopped",
+      "amount": 5,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ],
+      "swap": {
+        "garlic": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "tomato",
+      "name": "Tomatoes, medium",
+      "note": "chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "fennelPowder",
+      "name": "Fennel powder",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "kashmiri",
+      "name": "Kashmiri chilli powder",
+      "note": "for colour; it is mild",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 0.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "coriPowder",
+      "name": "Coriander powder",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "pepper",
+      "name": "Black pepper",
+      "note": "freshly crushed",
+      "amount": 1,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.25,
+      "unit": "tsp"
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "amount": 100,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "id": "boil",
+      "title": "Boil the soya chunks",
+      "body": [
+        "Bring a large pot of water to a boil with a pinch of salt. Add {amt:soya} soya chunks and boil until soft all the way through."
+      ],
+      "timer": 480,
+      "range": "7–10 min",
+      "look": "A chunk pressed between your fingers feels soft, with no hard centre."
+    },
+    {
+      "id": "squeeze",
+      "title": "Rinse and squeeze",
+      "body": [
+        "Drain the chunks and rinse them under cold water until cool enough to handle.",
+        "Squeeze a handful at a time until no water drips out. This removes the beany smell and helps the chunks take up the masala."
+      ],
+      "est": 180,
+      "look": "Chunks that feel spongy and dry."
+    },
+    {
+      "id": "temper",
+      "title": "Warm the oil and curry leaves",
+      "body": [
+        "Heat {amt:coconutOil} {nm:coconutOil} in a wide, heavy pan on medium. Add {amt:curryLeaves} curry leaf sprigs and let them crackle for 20 seconds."
+      ],
+      "est": 120
+    },
+    {
+      "id": "onions",
+      "title": "Brown the onions",
+      "body": [
+        "Add {amt:onion} sliced onions and a pinch of salt. Cook slowly, stirring often, until deep golden brown. The slow browning gives the roast its sweetness."
+      ],
+      "timer": 720,
+      "range": "10–14 min",
+      "look": "Onions deep golden brown and jammy.",
+      "when": {
+        "allows": "onion"
+      }
+    },
+    {
+      "id": "aromatics",
+      "title": "Add ginger and garlic",
+      "body": [
+        "Add {amt:ginger} {nm:ginger} and {amt:garlic} chopped garlic cloves. Stir for 1 minute until the raw smell goes."
+      ],
+      "est": 120,
+      "look": "Fragrant, with no raw garlic smell.",
+      "when": {
+        "allows": "garlic"
+      }
+    },
+    {
+      "id": "aromatics-g",
+      "title": "Add the ginger",
+      "body": [
+        "Add {amt:ginger} {nm:ginger}. Stir for 30 seconds until fragrant."
+      ],
+      "est": 60,
+      "when": {
+        "avoids": "garlic"
+      }
+    },
+    {
+      "id": "spices",
+      "title": "Add the tomatoes and spices",
+      "body": [
+        "Add {amt:tomato} chopped tomatoes, {amt:fennelPowder} fennel powder, {amt:kashmiri} Kashmiri chilli powder, {amt:chilliPowder} red chilli powder, {amt:coriPowder} coriander powder, {amt:turmeric} turmeric and {amt:salt} salt.",
+        "Cook, stirring, until the tomatoes break down and the oil separates."
+      ],
+      "timer": 360,
+      "range": "5–7 min",
+      "look": "Thick masala with oil at the edges."
+    },
+    {
+      "id": "soya",
+      "title": "Cook the soya",
+      "body": [
+        "Add the squeezed soya chunks and {amt:water} water. Stir, cover and cook on medium-low until the water is absorbed."
+      ],
+      "timer": 480,
+      "range": "6–10 min",
+      "look": "Chunks coated in dark masala, with almost no liquid left."
+    },
+    {
+      "id": "roast",
+      "title": "Roast until dry",
+      "body": [
+        "Uncover and turn the heat to medium-high. Stir-fry until the masala dries out and clings to the chunks, with the oil glistening."
+      ],
+      "timer": 360,
+      "range": "5–8 min",
+      "look": "Dark, dry, glossy masala coating every chunk.",
+      "alerts": [
+        {
+          "key": "stir",
+          "title": "Keep stirring",
+          "text": "Stir often now. The masala catches easily once it dries.",
+          "after": 180
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "title": "Finish with pepper",
+      "body": [
+        "Stir in {amt:pepper} crushed black pepper and {amt:garam} garam masala. Cook for 1 minute, then switch off."
+      ],
+      "est": 120
+    }
+  ],
+  "finish": {
+    "title": "Kerala soya roast is ready",
+    "text": "Serve with parotta, appam or rice. It keeps for 3 days in the fridge and tastes even better the next day."
+  },
+  "tips": [
+    {
+      "title": "It is burning at the bottom",
+      "icon": "flame",
+      "items": [
+        "Add a splash of water and scrape the pan, then lower the heat. Stir often during the final roast."
+      ]
+    }
+  ],
+  "image": "dry-fry.svg",
+  "imageAlt": "Illustration of a pan of dry-fried spiced soya chunks"
+}

@@ -1,0 +1,226 @@
+{
+  "id": "soya-pakora",
+  "num": 74,
+  "rev": 1,
+  "title": "Soya pakora",
+  "category": "Sides",
+  "desc": "Soya chunks dipped in a spiced besan batter and deep-fried until crisp. Light, crunchy and made for chai.",
+  "kicker": "Besan fritters · crisp and spicy",
+  "added": "2026-12-13",
+  "tags": [
+    "soya chunks",
+    "soya chunk",
+    "meal maker",
+    "nutrela",
+    "high protein",
+    "pakora",
+    "pakoda",
+    "fritters",
+    "tea time",
+    "snack",
+    "monsoon",
+    "fried",
+    "vegan",
+    "vegetarian"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "soya",
+      "name": "Soya chunks",
+      "short": "soya chunks",
+      "note": "dry weight",
+      "amount": 150,
+      "unit": "g",
+      "protein": 52,
+      "contains": [
+        "soy"
+      ]
+    },
+    {
+      "key": "besan",
+      "name": "Gram flour (besan)",
+      "short": "besan",
+      "amount": 80,
+      "unit": "g",
+      "protein": 22
+    },
+    {
+      "key": "ricePowder",
+      "name": "Rice flour",
+      "note": "for crunch",
+      "amount": 20,
+      "unit": "g",
+      "protein": 6
+    },
+    {
+      "key": "ajwain",
+      "name": "Carom seeds (ajwain)",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "kashmiri",
+      "name": "Kashmiri chilli powder",
+      "note": "for colour; it is mild",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "key": "chaat",
+      "name": "Chaat masala",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 0.75,
+      "unit": "tsp"
+    },
+    {
+      "key": "greenChilli",
+      "name": "Green chillies",
+      "note": "finely chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "chopped",
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "key": "frying",
+      "name": "Oil, for deep frying",
+      "short": "oil",
+      "amount": 400,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "id": "boil",
+      "title": "Boil the soya chunks",
+      "body": [
+        "Bring a large pot of water to a boil with a pinch of salt. Add {amt:soya} soya chunks and boil until soft all the way through."
+      ],
+      "timer": 480,
+      "range": "7–10 min",
+      "look": "A chunk pressed between your fingers feels soft, with no hard centre."
+    },
+    {
+      "id": "squeeze",
+      "title": "Rinse and squeeze",
+      "body": [
+        "Drain the chunks and rinse them under cold water until cool enough to handle.",
+        "Squeeze a handful at a time until no water drips out. This removes the beany smell and helps the chunks take up the masala.",
+        "Cut any large chunks in half."
+      ],
+      "est": 180,
+      "look": "Chunks that feel spongy and dry."
+    },
+    {
+      "id": "batter",
+      "title": "Make the batter",
+      "body": [
+        "In a bowl, mix {amt:besan} besan, {amt:ricePowder} rice flour, {amt:ajwain} ajwain, {amt:kashmiri} Kashmiri chilli powder, {amt:turmeric} turmeric, {amt:salt} salt, {amt:greenChilli} green chillies and {amt:coriander} coriander.",
+        "Whisk in {amt:water} water gradually until you have a thick batter that coats the back of a spoon. Fold in the squeezed chunks.",
+        "Let the batter rest for a few minutes."
+      ],
+      "est": 240,
+      "look": "A thick batter that clings to the chunks."
+    },
+    {
+      "id": "heat",
+      "title": "Heat the oil",
+      "body": [
+        "Heat {amt:frying} {nm:frying} in a deep pan on medium-high. To test it, drop in a bit of batter. It should rise in a few seconds."
+      ],
+      "est": 300,
+      "look": "A small drop of batter rises and sizzles within a few seconds."
+    },
+    {
+      "id": "fry",
+      "title": "Fry the pakoras",
+      "body": [
+        "Lift the chunks out of the batter one at a time and slide them into the oil. Fry in batches, without crowding, turning now and then, until golden and crisp. Drain on paper."
+      ],
+      "timer": 480,
+      "range": "6–9 min",
+      "look": "Pakoras deep golden and crisp.",
+      "alerts": [
+        {
+          "key": "turn",
+          "title": "Turn the pakoras",
+          "text": "Turn them so they colour evenly.",
+          "after": 180
+        }
+      ]
+    },
+    {
+      "id": "serve",
+      "title": "Serve",
+      "body": [
+        "Sprinkle over {amt:chaat} chaat masala and serve hot with green chutney."
+      ],
+      "est": 60
+    }
+  ],
+  "finish": {
+    "title": "Soya pakora is ready",
+    "text": "Serve hot with green chutney and masala chai. They are best fresh. Re-crisp leftovers in a hot oven or air fryer."
+  },
+  "tips": [
+    {
+      "title": "The pakoras are oily",
+      "icon": "drop",
+      "items": [
+        "Fry them at the right temperature, and don't crowd the pan. If the oil isn't hot enough, they soak it up."
+      ]
+    },
+    {
+      "title": "The batter is too thin",
+      "icon": "info",
+      "items": [
+        "Whisk in a spoonful more besan. The batter should coat the chunks thickly."
+      ]
+    }
+  ],
+  "image": "fried-chicken.svg",
+  "imageAlt": "Illustration of golden crispy fried bites"
+}

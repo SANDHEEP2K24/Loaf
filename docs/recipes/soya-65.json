@@ -1,0 +1,282 @@
+{
+  "id": "soya-65",
+  "num": 70,
+  "rev": 1,
+  "title": "Soya 65",
+  "category": "Sides",
+  "desc": "Spiced soya chunks coated in a red masala batter, fried crisp and tossed with curry leaves and green chillies. A bar-snack favourite.",
+  "kicker": "South Indian classic · curry leaf and chilli",
+  "added": "2026-12-13",
+  "tags": [
+    "soya chunks",
+    "soya chunk",
+    "meal maker",
+    "nutrela",
+    "high protein",
+    "65",
+    "soya 65",
+    "south indian",
+    "starter",
+    "snack",
+    "fried",
+    "spicy",
+    "party",
+    "vegan",
+    "vegetarian"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "soya",
+      "name": "Soya chunks",
+      "short": "soya chunks",
+      "note": "dry weight",
+      "amount": 150,
+      "unit": "g",
+      "protein": 52,
+      "contains": [
+        "soy"
+      ]
+    },
+    {
+      "key": "cornflour",
+      "name": "Cornflour",
+      "amount": 30,
+      "unit": "g",
+      "tbsp": 8
+    },
+    {
+      "key": "ricePowder",
+      "name": "Rice flour",
+      "amount": 20,
+      "unit": "g",
+      "protein": 6
+    },
+    {
+      "key": "kashmiri",
+      "name": "Kashmiri chilli powder",
+      "note": "for colour; it is mild",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 0.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "short": "grated ginger",
+      "note": "finely grated",
+      "amount": 10,
+      "unit": "g",
+      "contains": [
+        "root"
+      ],
+      "swap": {
+        "root": {
+          "name": "Dry ginger powder (sonth)",
+          "short": "dry ginger powder",
+          "note": "",
+          "amount": 0.25,
+          "unit": "tsp"
+        }
+      }
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "finely chopped",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ],
+      "swap": {
+        "garlic": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 0.75,
+      "unit": "tsp"
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "key": "fryOil",
+      "name": "Oil, for shallow frying",
+      "short": "oil",
+      "amount": 70,
+      "unit": "ml"
+    },
+    {
+      "key": "curryLeaves",
+      "name": "Curry leaf sprigs",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "greenChilli",
+      "name": "Green chillies",
+      "note": "slit lengthways",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    }
+  ],
+  "steps": [
+    {
+      "id": "boil",
+      "title": "Boil the soya chunks",
+      "body": [
+        "Bring a large pot of water to a boil with a pinch of salt. Add {amt:soya} soya chunks and boil until soft all the way through."
+      ],
+      "timer": 480,
+      "range": "7–10 min",
+      "look": "A chunk pressed between your fingers feels soft, with no hard centre."
+    },
+    {
+      "id": "squeeze",
+      "title": "Rinse and squeeze",
+      "body": [
+        "Drain the chunks and rinse them under cold water until cool enough to handle.",
+        "Squeeze a handful at a time until no water drips out. This removes the beany smell and helps the chunks take up the masala.",
+        "Cut any large chunks in half."
+      ],
+      "est": 180,
+      "look": "Chunks that feel spongy and dry."
+    },
+    {
+      "id": "marinate",
+      "title": "Coat the chunks",
+      "body": [
+        "In a bowl, mix {amt:cornflour} cornflour, {amt:ricePowder} rice flour, {amt:kashmiri} Kashmiri chilli powder, {amt:chilliPowder} red chilli powder, {amt:garam} garam masala, {amt:turmeric} turmeric, {amt:lemon} {nm:lemon} and {amt:salt} salt.",
+        {
+          "text": "Add {amt:ginger} {nm:ginger} and {amt:garlic} garlic cloves, crushed to a paste.",
+          "when": {
+            "allows": "garlic"
+          }
+        },
+        {
+          "text": "Add {amt:ginger} {nm:ginger}.",
+          "when": {
+            "avoids": "garlic"
+          }
+        },
+        "Stir in {amt:water} water to make a thick paste, then fold in the squeezed chunks until every piece is coated."
+      ],
+      "est": 240,
+      "look": "Chunks coated in a thick red paste, with nothing pooling at the bottom."
+    },
+    {
+      "id": "rest",
+      "title": "Let the coating set",
+      "body": [
+        "Leave the coated chunks aside so the flavours soak in and the coating grips."
+      ],
+      "timer": 600,
+      "range": "10–15 min"
+    },
+    {
+      "id": "fry",
+      "title": "Fry until crisp",
+      "body": [
+        "Heat {amt:fryOil} {nm:fryOil} in a wide pan on medium-high. Fry the chunks in a single layer, in batches, turning now and then, until deep red and crisp. Drain on paper, keeping 1 tsp of the hot oil in the pan."
+      ],
+      "timer": 480,
+      "range": "7–10 min",
+      "look": "Chunks deep red and crisp, with no soft, floury patches.",
+      "alerts": [
+        {
+          "key": "turn",
+          "title": "Turn the chunks",
+          "text": "Turn them so they colour evenly.",
+          "after": 180
+        }
+      ]
+    },
+    {
+      "id": "toss",
+      "title": "Toss with curry leaves",
+      "body": [
+        "Reheat the oil in the pan. Add {amt:curryLeaves} curry leaf sprigs and {amt:greenChilli} green chillies. Fry for 20 seconds, until the leaves are crisp.",
+        "Add the crisp chunks and toss for 30 seconds. Serve hot."
+      ],
+      "est": 120,
+      "look": "Curry leaves crisp and glassy."
+    }
+  ],
+  "finish": {
+    "title": "Soya 65 is ready",
+    "text": "Serve hot with lemon wedges, or alongside a drink. It is best fresh, while the coating is crisp."
+  },
+  "tips": [
+    {
+      "title": "The coating falls off",
+      "icon": "drop",
+      "items": [
+        "Squeeze the chunks very dry before coating, and don't add extra water to the paste."
+      ]
+    },
+    {
+      "title": "The chunks are dark but soft inside",
+      "icon": "flame",
+      "items": [
+        "Fry on medium heat, not high, so the coating crisps without darkening too fast."
+      ]
+    }
+  ],
+  "image": "fried-chicken.svg",
+  "imageAlt": "Illustration of golden crispy fried bites"
+}

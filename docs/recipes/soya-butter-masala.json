@@ -1,0 +1,458 @@
+{
+  "id": "soya-butter-masala",
+  "num": 58,
+  "rev": 1,
+  "title": "Soya butter masala",
+  "category": "Mains",
+  "desc": "Golden pan-fried soya chunks in a silky tomato and cashew gravy finished with butter and cream. Rich, mild and made for naan.",
+  "kicker": "Soya makhani · rich and mild",
+  "added": "2026-12-13",
+  "tags": [
+    "soya chunks",
+    "soya chunk",
+    "meal maker",
+    "nutrela",
+    "high protein",
+    "butter masala",
+    "makhani",
+    "punjabi",
+    "north indian",
+    "gravy",
+    "creamy",
+    "mild",
+    "restaurant style",
+    "festive",
+    "vegetarian"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "soya",
+      "name": "Soya chunks",
+      "short": "soya chunks",
+      "note": "dry weight",
+      "amount": 200,
+      "unit": "g",
+      "protein": 52,
+      "contains": [
+        "soy"
+      ]
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "note": "for the chunks",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "butter",
+      "name": "Butter",
+      "short": "butter",
+      "note": "for the gravy",
+      "amount": 2,
+      "unit": "tbsp",
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": {
+          "name": "Oil",
+          "short": "oil"
+        }
+      }
+    },
+    {
+      "key": "bay",
+      "name": "Bay leaf",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cardamom",
+      "name": "Green cardamom pods",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "roughly chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ],
+      "swap": {
+        "onion": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "short": "grated ginger",
+      "note": "finely grated",
+      "amount": 15,
+      "unit": "g",
+      "contains": [
+        "root"
+      ],
+      "swap": {
+        "root": {
+          "name": "Dry ginger powder (sonth)",
+          "short": "dry ginger powder",
+          "note": "",
+          "amount": 0.5,
+          "unit": "tsp"
+        }
+      }
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "finely chopped",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ],
+      "swap": {
+        "garlic": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "tomato",
+      "name": "Tomatoes, medium",
+      "note": "roughly chopped",
+      "amount": 5,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cashew",
+      "name": "Cashew nuts",
+      "short": "cashews",
+      "note": "soaked in hot water for 10 minutes",
+      "amount": 25,
+      "unit": "g",
+      "protein": 18,
+      "contains": [
+        "nuts"
+      ],
+      "swap": {
+        "nuts": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "key": "kashmiri",
+      "name": "Kashmiri chilli powder",
+      "note": "for colour; it is mild",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 0.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "coriPowder",
+      "name": "Coriander powder",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "sugar",
+      "name": "Sugar",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 1.25,
+      "unit": "tsp"
+    },
+    {
+      "key": "cream",
+      "name": "Fresh cream",
+      "short": "cream",
+      "amount": 60,
+      "unit": "ml",
+      "protein": 2,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Coconut cream",
+            "short": "coconut cream",
+            "protein": 1.5,
+            "contains": [
+              "coconut"
+            ]
+          },
+          {
+            "name": "Cashew paste",
+            "short": "cashew paste",
+            "note": "soaked cashews, blended smooth",
+            "protein": 18,
+            "contains": [
+              "nuts"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "key": "butter2",
+      "name": "Butter",
+      "short": "butter",
+      "note": "to finish",
+      "amount": 1,
+      "unit": "tbsp",
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "kasuri",
+      "name": "Kasuri methi (dried fenugreek)",
+      "short": "kasuri methi",
+      "note": "crushed between your palms",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "to garnish",
+      "amount": 10,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "id": "boil",
+      "title": "Boil the soya chunks",
+      "body": [
+        "Bring a large pot of water to a boil with a pinch of salt. Add {amt:soya} soya chunks and boil until soft all the way through.",
+        {
+          "text": "While it boils, put the cashews in a small bowl of hot water to soak.",
+          "when": {
+            "allows": "nuts"
+          }
+        }
+      ],
+      "timer": 480,
+      "range": "7–10 min",
+      "look": "A chunk pressed between your fingers feels soft, with no hard centre."
+    },
+    {
+      "id": "squeeze",
+      "title": "Rinse and squeeze",
+      "body": [
+        "Drain the chunks and rinse them under cold water until cool enough to handle.",
+        "Squeeze a handful at a time until no water drips out. This removes the beany smell and helps the chunks take up the masala."
+      ],
+      "est": 180,
+      "look": "Chunks that feel spongy and dry."
+    },
+    {
+      "id": "fry",
+      "title": "Brown the chunks",
+      "body": [
+        "Heat {amt:oil} {nm:oil} in a non-stick pan on medium-high. Add the squeezed chunks with a pinch of salt and fry, turning now and then, until golden and slightly crisp at the edges. Set aside."
+      ],
+      "timer": 360,
+      "range": "5–7 min",
+      "look": "Chunks golden brown, with crisp edges."
+    },
+    {
+      "id": "spices",
+      "title": "Warm the whole spices",
+      "body": [
+        "Melt {amt:butter} {nm:butter} in a wide, heavy pan on medium heat. Add the bay leaf and cardamom pods. Stir for 30 seconds until fragrant."
+      ],
+      "est": 120
+    },
+    {
+      "id": "onions",
+      "title": "Soften the onions",
+      "body": [
+        "Add {amt:onion} chopped onions. Cook, stirring often, until soft and just turning pale gold. Don't let them brown, or the gravy loses its bright colour."
+      ],
+      "timer": 480,
+      "range": "6–8 min",
+      "look": "Onions soft and see-through, with only a hint of gold.",
+      "when": {
+        "allows": "onion"
+      }
+    },
+    {
+      "id": "aromatics",
+      "title": "Add ginger and garlic",
+      "body": [
+        "Add {amt:ginger} {nm:ginger} and {amt:garlic} chopped garlic cloves. Stir for 1 minute until the raw smell goes."
+      ],
+      "est": 120,
+      "look": "Fragrant, with no raw garlic smell.",
+      "when": {
+        "allows": "garlic"
+      }
+    },
+    {
+      "id": "aromatics-g",
+      "title": "Add the ginger",
+      "body": [
+        "Add {amt:ginger} {nm:ginger}. Stir for 30 seconds until fragrant."
+      ],
+      "est": 60,
+      "when": {
+        "avoids": "garlic"
+      }
+    },
+    {
+      "id": "tomato",
+      "title": "Cook the tomatoes",
+      "body": [
+        "Add {amt:tomato} chopped tomatoes, {amt:kashmiri} Kashmiri chilli powder, {amt:chilliPowder} red chilli powder and {amt:salt} salt.",
+        {
+          "text": "Drain the cashews and add them too.",
+          "when": {
+            "allows": "nuts"
+          }
+        },
+        "Pour in {amt:water} water, cover and simmer on medium-low, stirring now and then, until the tomatoes are completely soft."
+      ],
+      "timer": 900,
+      "range": "12–15 min",
+      "look": "Tomatoes falling apart, with the skins curling away.",
+      "alerts": [
+        {
+          "key": "stir",
+          "title": "Stir the tomatoes",
+          "text": "Scrape the bottom of the pan so nothing catches. Add a splash of water if it looks dry.",
+          "after": 420
+        }
+      ]
+    },
+    {
+      "id": "blend",
+      "title": "Blend the gravy",
+      "body": [
+        "Take out the bay leaf and cardamom pods. Let the mixture cool for 5 minutes.",
+        "Blend it until completely smooth, then pour it back into the pan."
+      ],
+      "est": 480,
+      "look": "A smooth, deep orange-red sauce with no skins or seeds."
+    },
+    {
+      "id": "simmer",
+      "title": "Simmer the gravy",
+      "body": [
+        "Add {amt:coriPowder} coriander powder, {amt:garam} garam masala and {amt:sugar} sugar. Simmer on low, stirring often, until the gravy thickens slightly. Add a splash of hot water if it gets too thick."
+      ],
+      "timer": 480,
+      "range": "6–8 min",
+      "look": "Gravy coating the back of a spoon."
+    },
+    {
+      "id": "soya",
+      "title": "Add the soya",
+      "body": [
+        "Add the browned chunks and spoon the gravy over them. Simmer gently so they soak up the flavour."
+      ],
+      "timer": 240,
+      "range": "3–5 min",
+      "look": "Chunks glossy with gravy."
+    },
+    {
+      "id": "finish",
+      "title": "Finish the gravy",
+      "body": [
+        "Switch the heat to low and stir in {amt:cream} {nm:cream}. Crush {amt:kasuri} kasuri methi between your palms over the pan.",
+        {
+          "text": "Stir in {amt:butter2} butter until it melts.",
+          "when": {
+            "allows": "dairy"
+          }
+        },
+        "Warm through for a minute without boiling hard. Taste and add salt if needed, then scatter over {amt:coriander} coriander leaves."
+      ],
+      "est": 240,
+      "look": "Glossy, creamy orange gravy."
+    }
+  ],
+  "finish": {
+    "title": "Soya butter masala is ready",
+    "text": "Serve with naan, roti or jeera rice. Leftovers keep for 2 days in the fridge. The gravy thickens, so add a splash of water when you reheat it gently."
+  },
+  "tips": [
+    {
+      "title": "The gravy tastes sour",
+      "icon": "drop",
+      "items": [
+        "Add another pinch of sugar and a spoonful of cream.",
+        "Next time, cook the tomatoes a few minutes longer until they are completely soft."
+      ]
+    },
+    {
+      "title": "The chunks are chewy",
+      "icon": "flame",
+      "items": [
+        "Boil them until soft all the way through, then brown them. Browning does not soften them."
+      ]
+    }
+  ],
+  "image": "curry-red.svg",
+  "imageAlt": "Illustration of a bowl of red curry with naan"
+}

@@ -1,0 +1,300 @@
+{
+  "id": "soya-kathi-roll",
+  "num": 76,
+  "rev": 1,
+  "title": "Soya kathi roll",
+  "category": "Sides",
+  "desc": "Spiced soya chunks, onion and capsicum rolled in a warm roti with a fresh mint chutney. A filling snack or light meal.",
+  "kicker": "Street-style roll · masala soya and mint chutney",
+  "added": "2026-12-13",
+  "tags": [
+    "soya chunks",
+    "soya chunk",
+    "meal maker",
+    "nutrela",
+    "high protein",
+    "kathi roll",
+    "roll",
+    "wrap",
+    "street food",
+    "kolkata",
+    "lunch box",
+    "snack",
+    "vegan",
+    "vegetarian"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "soya",
+      "name": "Soya chunks",
+      "short": "soya chunks",
+      "note": "dry weight",
+      "amount": 150,
+      "unit": "g",
+      "protein": 52,
+      "contains": [
+        "soy"
+      ]
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "thinly sliced",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ],
+      "swap": {
+        "onion": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "capsicum",
+      "name": "Capsicum (bell pepper)",
+      "note": "thinly sliced",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "short": "grated ginger",
+      "note": "finely grated",
+      "amount": 10,
+      "unit": "g",
+      "contains": [
+        "root"
+      ],
+      "swap": {
+        "root": {
+          "name": "Dry ginger powder (sonth)",
+          "short": "dry ginger powder",
+          "note": "",
+          "amount": 0.25,
+          "unit": "tsp"
+        }
+      }
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "finely chopped",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ],
+      "swap": {
+        "garlic": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "kashmiri",
+      "name": "Kashmiri chilli powder",
+      "note": "for colour; it is mild",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "chaat",
+      "name": "Chaat masala",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "mint",
+      "name": "Mint leaves",
+      "note": "for the chutney",
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "for the chutney",
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "key": "greenChilli",
+      "name": "Green chillies",
+      "note": "for the chutney",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "note": "for the chutney",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "key": "roti",
+      "name": "Whole wheat rotis",
+      "note": "fresh or reheated",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true,
+      "protein": 3,
+      "contains": [
+        "gluten"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "boil",
+      "title": "Boil the soya chunks",
+      "body": [
+        "Bring a large pot of water to a boil with a pinch of salt. Add {amt:soya} soya chunks and boil until soft all the way through."
+      ],
+      "timer": 480,
+      "range": "7–10 min",
+      "look": "A chunk pressed between your fingers feels soft, with no hard centre."
+    },
+    {
+      "id": "squeeze",
+      "title": "Rinse and squeeze",
+      "body": [
+        "Drain the chunks and rinse them under cold water until cool enough to handle.",
+        "Squeeze a handful at a time until no water drips out. This removes the beany smell and helps the chunks take up the masala.",
+        "Cut any large chunks into thin strips."
+      ],
+      "est": 180,
+      "look": "Chunks that feel spongy and dry."
+    },
+    {
+      "id": "chutney",
+      "title": "Blend the chutney",
+      "body": [
+        "Blend {amt:mint} mint, {amt:coriander} coriander, {amt:greenChilli} green chilli, a squeeze of the lemon, a pinch of salt and {amt:water} water to a smooth chutney."
+      ],
+      "est": 240,
+      "look": "A smooth, bright green chutney."
+    },
+    {
+      "id": "masala",
+      "title": "Cook the filling",
+      "body": [
+        "Heat {amt:oil} {nm:oil} in a pan on high.",
+        {
+          "text": "Add the sliced onion and cook for 2 minutes.",
+          "when": {
+            "allows": "onion"
+          }
+        },
+        {
+          "text": "Add {amt:ginger} {nm:ginger} and {amt:garlic} garlic cloves, crushed. Stir for 20 seconds.",
+          "when": {
+            "allows": "garlic"
+          }
+        },
+        {
+          "text": "Add {amt:ginger} {nm:ginger}. Stir for 20 seconds.",
+          "when": {
+            "avoids": "garlic"
+          }
+        },
+        "Add the soya, the sliced capsicum, {amt:kashmiri} Kashmiri chilli powder, {amt:garam} garam masala and {amt:salt} salt. Stir-fry on high until the soya is browned at the edges and the capsicum is just tender."
+      ],
+      "timer": 360,
+      "range": "5–7 min",
+      "look": "Soya browned at the edges, with the capsicum still crisp."
+    },
+    {
+      "id": "lemon",
+      "title": "Finish the filling",
+      "body": [
+        "Squeeze over {amt:lemon} {nm:lemon} and sprinkle with {amt:chaat} chaat masala. Toss and switch off."
+      ],
+      "est": 60
+    },
+    {
+      "id": "warm",
+      "title": "Warm the rotis",
+      "body": [
+        "Warm {amt:roti} rotis on a hot pan for 20 seconds each side, until soft and flexible."
+      ],
+      "est": 240
+    },
+    {
+      "id": "roll",
+      "title": "Fill and roll",
+      "body": [
+        "Spread a spoonful of chutney along the middle of each roti. Add the filling, roll up tightly and wrap the bottom in foil or paper."
+      ],
+      "est": 240,
+      "look": "A tight roll with the filling held in."
+    }
+  ],
+  "finish": {
+    "title": "Soya kathi roll is ready",
+    "text": "Eat straight away while the roti is warm. For a lunch box, pack the chutney and filling separately, then roll just before eating."
+  },
+  "tips": [
+    {
+      "title": "The roll falls apart",
+      "icon": "info",
+      "items": [
+        "Warm the rotis so they are soft, and don't overfill. Wrap the bottom in foil to hold it."
+      ]
+    }
+  ],
+  "image": "wraps.svg",
+  "imageAlt": "Illustration of two rolls"
+}

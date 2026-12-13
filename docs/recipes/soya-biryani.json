@@ -1,0 +1,430 @@
+{
+  "id": "soya-biryani",
+  "num": 67,
+  "rev": 1,
+  "title": "Soya chunk biryani",
+  "category": "Mains",
+  "desc": "Spiced curd-marinated soya chunks layered with fragrant basmati, fried onions, mint and ghee, then sealed and steamed on dum.",
+  "kicker": "Dum biryani · layered and steamed",
+  "added": "2026-12-13",
+  "tags": [
+    "soya chunks",
+    "soya chunk",
+    "meal maker",
+    "nutrela",
+    "high protein",
+    "biryani",
+    "dum",
+    "rice",
+    "layered",
+    "festive",
+    "weekend",
+    "mughlai",
+    "hyderabadi",
+    "vegetarian"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "rice",
+      "name": "Basmati rice",
+      "amount": 300,
+      "unit": "g",
+      "protein": 8
+    },
+    {
+      "key": "soya",
+      "name": "Soya chunks",
+      "short": "soya chunks",
+      "note": "dry weight",
+      "amount": 150,
+      "unit": "g",
+      "protein": 52,
+      "contains": [
+        "soy"
+      ]
+    },
+    {
+      "key": "curd",
+      "name": "Thick curd (dahi)",
+      "short": "curd",
+      "note": "whisked smooth",
+      "amount": 150,
+      "unit": "g",
+      "protein": 4,
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": [
+          {
+            "name": "Plain coconut yoghurt",
+            "short": "coconut yoghurt",
+            "note": "unsweetened",
+            "protein": 1,
+            "contains": [
+              "coconut"
+            ]
+          },
+          {
+            "name": "Lemon juice mixed with water",
+            "short": "lemon and water",
+            "note": "use half the amount of curd, as a liquid",
+            "protein": 0
+          }
+        ]
+      }
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "thinly sliced",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ],
+      "swap": {
+        "onion": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "fryOil",
+      "name": "Oil, for frying the onions",
+      "short": "oil",
+      "amount": 60,
+      "unit": "ml",
+      "when": {
+        "allows": "onion"
+      }
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "short": "grated ginger",
+      "note": "finely grated",
+      "amount": 15,
+      "unit": "g",
+      "contains": [
+        "root"
+      ],
+      "swap": {
+        "root": {
+          "name": "Dry ginger powder (sonth)",
+          "short": "dry ginger powder",
+          "note": "",
+          "amount": 0.5,
+          "unit": "tsp"
+        }
+      }
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "finely chopped",
+      "amount": 5,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ],
+      "swap": {
+        "garlic": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "greenChilli",
+      "name": "Green chillies",
+      "note": "slit",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "mint",
+      "name": "Mint leaves",
+      "note": "chopped",
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "chopped",
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "key": "kashmiri",
+      "name": "Kashmiri chilli powder",
+      "note": "for colour; it is mild",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 1,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "turmeric",
+      "name": "Turmeric powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "note": "for the marinade",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "saltRice",
+      "name": "Salt",
+      "note": "for the rice water",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "ghee",
+      "name": "Ghee",
+      "short": "ghee",
+      "amount": 3,
+      "unit": "tbsp",
+      "contains": [
+        "dairy"
+      ],
+      "swap": {
+        "dairy": {
+          "name": "Oil",
+          "short": "oil"
+        }
+      }
+    },
+    {
+      "key": "bay",
+      "name": "Bay leaves",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cardamom",
+      "name": "Green cardamom pods",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cloves",
+      "name": "Cloves",
+      "amount": 4,
+      "unit": "pc",
+      "whole": true
+    },
+    {
+      "key": "cinnamon",
+      "name": "Cinnamon stick",
+      "note": "5 cm piece",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true
+    }
+  ],
+  "steps": [
+    {
+      "id": "soak",
+      "title": "Rinse and soak the rice",
+      "body": [
+        "Rinse {amt:rice} basmati rice until the water runs almost clear. Cover with cold water and soak for 30 minutes while you prepare everything else."
+      ],
+      "est": 180
+    },
+    {
+      "id": "boil",
+      "title": "Boil the soya chunks",
+      "body": [
+        "Bring a large pot of water to a boil with a pinch of salt. Add {amt:soya} soya chunks and boil until soft all the way through."
+      ],
+      "timer": 480,
+      "range": "7–10 min",
+      "look": "A chunk pressed between your fingers feels soft, with no hard centre."
+    },
+    {
+      "id": "squeeze",
+      "title": "Rinse and squeeze",
+      "body": [
+        "Drain the chunks and rinse them under cold water until cool enough to handle.",
+        "Squeeze a handful at a time until no water drips out. This removes the beany smell and helps the chunks take up the masala."
+      ],
+      "est": 180,
+      "look": "Chunks that feel spongy and dry."
+    },
+    {
+      "id": "marinate",
+      "title": "Marinate the soya",
+      "body": [
+        "In a large bowl, mix {amt:curd} {nm:curd}, {amt:ginger} {nm:ginger}, {amt:kashmiri} Kashmiri chilli powder, {amt:chilliPowder} red chilli powder, {amt:garam} garam masala, {amt:turmeric} turmeric, {amt:lemon} {nm:lemon}, {amt:salt} salt, {amt:greenChilli} green chillies and half of the mint and coriander.",
+        {
+          "text": "Add {amt:garlic} chopped garlic cloves.",
+          "when": {
+            "allows": "garlic"
+          }
+        },
+        "Fold in the squeezed chunks and set aside."
+      ],
+      "est": 360
+    },
+    {
+      "id": "fried",
+      "title": "Fry the onions",
+      "body": [
+        "Heat {amt:fryOil} {nm:fryOil} in a pan on medium-high. Fry {amt:onion} sliced onions, stirring often, until deep golden brown and crisp. Lift them out onto a plate. They will crisp more as they cool."
+      ],
+      "timer": 720,
+      "range": "10–14 min",
+      "look": "Onions deep golden, not dark brown or bitter.",
+      "when": {
+        "allows": "onion"
+      }
+    },
+    {
+      "id": "parboil",
+      "title": "Parboil the rice",
+      "body": [
+        "Bring a large pot of water to a boil with {amt:saltRice} salt, the bay leaves, cardamom pods, cloves and cinnamon. Drain the soaked rice and add it.",
+        "Boil until the rice is about 70% cooked. It should break when pressed but still have a white core. Drain at once."
+      ],
+      "timer": 360,
+      "range": "5–6 min",
+      "look": "Grains almost cooked but still firm in the middle.",
+      "alerts": [
+        {
+          "key": "check",
+          "title": "Check the rice",
+          "text": "Press a grain between your fingers. Drain as soon as it breaks but still has a white core.",
+          "after": 300
+        }
+      ]
+    },
+    {
+      "id": "layer",
+      "title": "Layer the biryani",
+      "body": [
+        "Spread the marinated soya in the bottom of a heavy pot. Cover with half of the rice, then scatter over half of the mint and coriander.",
+        {
+          "text": "Add half of the fried onions.",
+          "when": {
+            "allows": "onion"
+          }
+        },
+        "Add the rest of the rice and top with the remaining mint and coriander.",
+        {
+          "text": "Top with the remaining fried onions.",
+          "when": {
+            "allows": "onion"
+          }
+        },
+        "Dot with {amt:ghee} {nm:ghee}."
+      ],
+      "est": 360
+    },
+    {
+      "id": "dum",
+      "title": "Cook on dum",
+      "body": [
+        "Cover with foil, then a tight lid. Cook on the lowest heat, ideally on a tawa so nothing catches.",
+        "Switch off the heat and leave the lid on."
+      ],
+      "timer": 1200,
+      "range": "18–22 min",
+      "look": "Steam escaping from the edges, with a rich biryani smell.",
+      "alerts": [
+        {
+          "key": "lid",
+          "title": "Keep it sealed",
+          "text": "Don't lift the lid. The steam is finishing the rice and soya.",
+          "after": 600
+        }
+      ]
+    },
+    {
+      "id": "rest",
+      "title": "Rest the biryani",
+      "body": [
+        "Leave the pot covered, off the heat, for 5 minutes before opening."
+      ],
+      "timer": 300
+    },
+    {
+      "id": "serve",
+      "title": "Serve",
+      "body": [
+        "Gently mix the layers from the edge so the rice stays whole, and serve with raita."
+      ],
+      "est": 120
+    }
+  ],
+  "finish": {
+    "title": "Soya chunk biryani is ready",
+    "text": "Serve with raita and a simple salad. Leftovers keep for a day in the fridge. Sprinkle with water and microwave until steaming hot."
+  },
+  "tips": [
+    {
+      "title": "The rice is mushy",
+      "icon": "drop",
+      "items": [
+        "Stop parboiling when the grains still have a white core. They finish cooking in the steam."
+      ]
+    },
+    {
+      "title": "The bottom has burnt",
+      "icon": "flame",
+      "items": [
+        "Cook the dum on the lowest heat on a tawa, and use a heavy-bottomed pot."
+      ]
+    }
+  ],
+  "image": "pulao.svg",
+  "imageAlt": "Illustration of a plate of fragrant rice with soya chunks"
+}

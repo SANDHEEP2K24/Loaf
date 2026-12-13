@@ -1,0 +1,324 @@
+{
+  "id": "soya-cutlet",
+  "num": 73,
+  "rev": 1,
+  "title": "Soya cutlet",
+  "category": "Sides",
+  "desc": "Herby soya patties with a crisp breadcrumb crust, shallow-fried until golden. A tea-time snack and a great sandwich filling.",
+  "kicker": "Shallow-fried patties · crisp crumb coat",
+  "added": "2026-12-13",
+  "tags": [
+    "soya chunks",
+    "soya chunk",
+    "meal maker",
+    "nutrela",
+    "high protein",
+    "cutlet",
+    "patty",
+    "tikki",
+    "snack",
+    "tea time",
+    "kids",
+    "lunch box",
+    "vegan",
+    "vegetarian"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "soya",
+      "name": "Soya chunks",
+      "short": "soya chunks",
+      "note": "dry weight",
+      "amount": 150,
+      "unit": "g",
+      "protein": 52,
+      "contains": [
+        "soy"
+      ]
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "finely chopped",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ],
+      "swap": {
+        "onion": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "greenChilli",
+      "name": "Green chillies",
+      "note": "finely chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "chopped",
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "short": "grated ginger",
+      "note": "finely grated",
+      "amount": 10,
+      "unit": "g",
+      "contains": [
+        "root"
+      ],
+      "swap": {
+        "root": {
+          "name": "Dry ginger powder (sonth)",
+          "short": "dry ginger powder",
+          "note": "",
+          "amount": 0.25,
+          "unit": "tsp"
+        }
+      }
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "finely chopped",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ],
+      "swap": {
+        "garlic": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "besan",
+      "name": "Gram flour (besan)",
+      "short": "besan",
+      "amount": 30,
+      "unit": "g",
+      "protein": 22
+    },
+    {
+      "key": "crumbs",
+      "name": "Breadcrumbs",
+      "note": "for the mixture",
+      "amount": 20,
+      "unit": "g",
+      "protein": 13,
+      "contains": [
+        "gluten"
+      ],
+      "swap": {
+        "gluten": {
+          "name": "Crushed cornflakes",
+          "short": "crushed cornflakes",
+          "note": "check the label is gluten-free",
+          "protein": 7
+        }
+      }
+    },
+    {
+      "key": "crumbsCoat",
+      "name": "Breadcrumbs",
+      "note": "for the coating",
+      "amount": 40,
+      "unit": "g",
+      "protein": 13,
+      "contains": [
+        "gluten"
+      ],
+      "swap": {
+        "gluten": {
+          "name": "Crushed cornflakes",
+          "short": "crushed cornflakes",
+          "note": "check the label is gluten-free",
+          "protein": 7
+        }
+      }
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "chaat",
+      "name": "Chaat masala",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 0.75,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 0.75,
+      "unit": "tsp"
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "fryOil",
+      "name": "Oil, for shallow frying",
+      "short": "oil",
+      "amount": 50,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "id": "boil",
+      "title": "Boil the soya chunks",
+      "body": [
+        "Bring a large pot of water to a boil with a pinch of salt. Add {amt:soya} soya chunks and boil until soft all the way through."
+      ],
+      "timer": 480,
+      "range": "7–10 min",
+      "look": "A chunk pressed between your fingers feels soft, with no hard centre."
+    },
+    {
+      "id": "squeeze",
+      "title": "Rinse and squeeze",
+      "body": [
+        "Drain the chunks and rinse them under cold water until cool enough to handle.",
+        "Squeeze a handful at a time until no water drips out. This removes the beany smell and helps the chunks take up the masala."
+      ],
+      "est": 180,
+      "look": "Chunks that feel spongy and dry."
+    },
+    {
+      "id": "grind",
+      "title": "Crush the chunks",
+      "body": [
+        "Pulse the squeezed chunks in a mixer in short bursts to a coarse crumb. Don't let it turn into a paste."
+      ],
+      "est": 240,
+      "look": "A coarse, crumbly mince."
+    },
+    {
+      "id": "mix",
+      "title": "Mix the cutlet mixture",
+      "body": [
+        "In a bowl, combine the soya, {amt:besan} besan, {amt:crumbs} breadcrumbs, {amt:coriander} chopped coriander and {amt:greenChilli} green chillies.",
+        {
+          "text": "Add the chopped onion.",
+          "when": {
+            "allows": "onion"
+          }
+        },
+        {
+          "text": "Add {amt:garlic} garlic cloves, crushed.",
+          "when": {
+            "allows": "garlic"
+          }
+        },
+        {
+          "text": "Add {amt:ginger} {nm:ginger}, {amt:garam} garam masala, {amt:chaat} chaat masala, {amt:chilliPowder} red chilli powder, {amt:salt} salt and {amt:lemon} {nm:lemon}. Mix and press together until it holds its shape."
+        }
+      ],
+      "est": 300
+    },
+    {
+      "id": "shape",
+      "title": "Shape and coat",
+      "body": [
+        "Divide the mixture into 8 portions and press each into a flat patty about 1.5 cm thick.",
+        "Press both sides into {amt:crumbsCoat} breadcrumbs, so it coats evenly."
+      ],
+      "est": 360,
+      "look": "Even patties with a dry, crumb-coated surface."
+    },
+    {
+      "id": "fry",
+      "title": "Shallow-fry the cutlets",
+      "body": [
+        "Heat {amt:fryOil} {nm:fryOil} in a wide non-stick pan on medium. Fry the cutlets in batches until deep golden on both sides. Drain on paper."
+      ],
+      "timer": 480,
+      "range": "7–10 min",
+      "look": "Cutlets deep golden with a crisp crust.",
+      "alerts": [
+        {
+          "key": "turn",
+          "title": "Turn the cutlets",
+          "text": "Flip the cutlets once. Don't flip them more than once, or the coating breaks.",
+          "after": 240
+        }
+      ]
+    },
+    {
+      "id": "serve",
+      "title": "Serve",
+      "body": [
+        "Serve hot with green chutney or ketchup."
+      ],
+      "est": 60
+    }
+  ],
+  "finish": {
+    "title": "Soya cutlet is ready",
+    "text": "Serve with green chutney, ketchup or tucked into a bun. Leftovers keep for 2 days in the fridge. Crisp them in a pan or air fryer."
+  },
+  "tips": [
+    {
+      "title": "The cutlets fall apart in the oil",
+      "icon": "drop",
+      "items": [
+        "Squeeze the chunks very dry and chill the patties for 10 minutes before frying."
+      ]
+    },
+    {
+      "title": "The coating burns before the inside heats",
+      "icon": "flame",
+      "items": [
+        "Fry on medium heat. The patties are cooked inside already, so you are only crisping them."
+      ]
+    }
+  ],
+  "image": "patties.svg",
+  "imageAlt": "Illustration of golden shallow-fried patties"
+}

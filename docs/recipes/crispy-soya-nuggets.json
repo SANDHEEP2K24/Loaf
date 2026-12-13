@@ -1,0 +1,238 @@
+{
+  "id": "crispy-soya-nuggets",
+  "num": 75,
+  "rev": 1,
+  "title": "Crispy soya nuggets",
+  "category": "Sides",
+  "desc": "Soya chunks in a crunchy seasoned crumb coat, baked or air-fried until golden. A lighter nugget for kids and dips.",
+  "kicker": "Baked nuggets · crunchy crumb coat",
+  "added": "2026-12-13",
+  "tags": [
+    "soya chunks",
+    "soya chunk",
+    "meal maker",
+    "nutrela",
+    "high protein",
+    "nuggets",
+    "baked",
+    "air fryer",
+    "kids",
+    "snack",
+    "lunch box",
+    "oven",
+    "vegan",
+    "vegetarian"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "soya",
+      "name": "Soya chunks",
+      "short": "soya chunks",
+      "note": "dry weight",
+      "amount": 150,
+      "unit": "g",
+      "protein": 52,
+      "contains": [
+        "soy"
+      ]
+    },
+    {
+      "key": "maida",
+      "name": "Plain flour (maida)",
+      "short": "plain flour",
+      "amount": 30,
+      "unit": "g",
+      "protein": 10,
+      "contains": [
+        "gluten"
+      ],
+      "swap": {
+        "gluten": {
+          "name": "Rice flour",
+          "short": "rice flour",
+          "protein": 6
+        }
+      }
+    },
+    {
+      "key": "cornflour",
+      "name": "Cornflour",
+      "amount": 20,
+      "unit": "g",
+      "tbsp": 8
+    },
+    {
+      "key": "water",
+      "name": "Water",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "key": "breadcrumbs",
+      "name": "Breadcrumbs",
+      "amount": 60,
+      "unit": "g",
+      "protein": 13,
+      "contains": [
+        "gluten"
+      ],
+      "swap": {
+        "gluten": {
+          "name": "Crushed cornflakes",
+          "short": "crushed cornflakes",
+          "note": "check the label is gluten-free",
+          "protein": 7
+        }
+      }
+    },
+    {
+      "key": "paprika",
+      "name": "Paprika",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "oregano",
+      "name": "Dried oregano",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "pepper",
+      "name": "Black pepper",
+      "note": "freshly crushed",
+      "amount": 0.5,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 0.75,
+      "unit": "tsp"
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "note": "for brushing",
+      "amount": 2,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": "boil",
+      "title": "Boil the soya chunks",
+      "body": [
+        "Bring a large pot of water to a boil with a pinch of salt. Add {amt:soya} soya chunks and boil until soft all the way through."
+      ],
+      "timer": 480,
+      "range": "7–10 min",
+      "look": "A chunk pressed between your fingers feels soft, with no hard centre."
+    },
+    {
+      "id": "squeeze",
+      "title": "Rinse and squeeze",
+      "body": [
+        "Drain the chunks and rinse them under cold water until cool enough to handle.",
+        "Squeeze a handful at a time until no water drips out. This removes the beany smell and helps the chunks take up the masala.",
+        "Cut any large chunks in half."
+      ],
+      "est": 180,
+      "look": "Chunks that feel spongy and dry."
+    },
+    {
+      "id": "season",
+      "title": "Season the chunks",
+      "body": [
+        "Toss the squeezed chunks with {amt:paprika} paprika, {amt:oregano} oregano, {amt:pepper} pepper and {amt:salt} salt."
+      ],
+      "est": 120
+    },
+    {
+      "id": "batter",
+      "title": "Make the batter",
+      "body": [
+        "Whisk {amt:maida} {nm:maida}, {amt:cornflour} cornflour and {amt:water} water into a smooth, thin batter. Spread the breadcrumbs on a plate."
+      ],
+      "est": 180,
+      "look": "A smooth, pourable batter."
+    },
+    {
+      "id": "coat",
+      "title": "Coat the nuggets",
+      "body": [
+        "Dip each chunk in the batter, let the excess drip off, then roll it in the breadcrumbs, pressing so the coating sticks. Place on a lined tray."
+      ],
+      "est": 480,
+      "look": "Chunks fully coated, with no bare patches."
+    },
+    {
+      "id": "bake",
+      "title": "Bake the nuggets",
+      "body": [
+        "Preheat the oven to 200°C. Brush the nuggets lightly with {amt:oil} {nm:oil}. Bake, turning once, until golden and crisp. Or air-fry at 190°C for about 12 minutes."
+      ],
+      "timer": 1320,
+      "range": "20–25 min",
+      "look": "Nuggets deep golden and crisp all over.",
+      "alerts": [
+        {
+          "key": "turn",
+          "title": "Turn the nuggets",
+          "text": "Turn the nuggets over so both sides turn golden.",
+          "after": 660
+        }
+      ]
+    },
+    {
+      "id": "serve",
+      "title": "Serve",
+      "body": [
+        "Serve hot with ketchup, mayo or a creamy dip."
+      ],
+      "est": 60
+    }
+  ],
+  "finish": {
+    "title": "Crispy soya nuggets are ready",
+    "text": "Serve with ketchup or a creamy dip. Leftovers keep for 2 days in the fridge. Crisp them in an air fryer or hot oven."
+  },
+  "tips": [
+    {
+      "title": "The coating is soggy",
+      "icon": "drop",
+      "items": [
+        "Put the nuggets on a wire rack or a well-oiled tray, so the base crisps as well."
+      ]
+    },
+    {
+      "title": "The crumbs fell off",
+      "icon": "info",
+      "items": [
+        "Squeeze the chunks very dry and press the crumbs on firmly."
+      ]
+    }
+  ],
+  "image": "fried-chicken.svg",
+  "imageAlt": "Illustration of golden crispy fried bites"
+}

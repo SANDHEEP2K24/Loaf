@@ -1,0 +1,309 @@
+{
+  "id": "soya-seekh-kebab",
+  "num": 72,
+  "rev": 1,
+  "title": "Soya seekh kebab",
+  "category": "Sides",
+  "desc": "Soya chunks crushed to a mince with mint, coriander, green chillies and besan, shaped on skewers and pan-grilled until browned and firm.",
+  "kicker": "Minced soya · herbs and spice",
+  "added": "2026-12-13",
+  "tags": [
+    "soya chunks",
+    "soya chunk",
+    "meal maker",
+    "nutrela",
+    "high protein",
+    "seekh",
+    "kebab",
+    "mince",
+    "starter",
+    "snack",
+    "grilled",
+    "mughlai",
+    "party",
+    "vegan",
+    "vegetarian"
+  ],
+  "yield": {
+    "base": 4,
+    "min": 2,
+    "max": 8,
+    "step": 1,
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perPerson": 1
+  },
+  "serving": {
+    "unit": [
+      "serving",
+      "servings"
+    ],
+    "perYield": 1,
+    "portion": 1
+  },
+  "ingredients": [
+    {
+      "key": "soya",
+      "name": "Soya chunks",
+      "short": "soya chunks",
+      "note": "dry weight",
+      "amount": 150,
+      "unit": "g",
+      "protein": 52,
+      "contains": [
+        "soy"
+      ]
+    },
+    {
+      "key": "besan",
+      "name": "Gram flour (besan)",
+      "short": "besan",
+      "note": "roasted if you can",
+      "amount": 30,
+      "unit": "g",
+      "protein": 22
+    },
+    {
+      "key": "onion",
+      "name": "Onions, medium",
+      "note": "grated",
+      "amount": 1,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "onion"
+      ],
+      "swap": {
+        "onion": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "mint",
+      "name": "Mint leaves",
+      "note": "chopped",
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "key": "coriander",
+      "name": "Coriander leaves",
+      "note": "chopped",
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "key": "greenChilli",
+      "name": "Green chillies",
+      "note": "finely chopped",
+      "amount": 2,
+      "unit": "pc",
+      "whole": true,
+      "spice": true
+    },
+    {
+      "key": "ginger",
+      "name": "Ginger",
+      "short": "grated ginger",
+      "note": "finely grated",
+      "amount": 10,
+      "unit": "g",
+      "contains": [
+        "root"
+      ],
+      "swap": {
+        "root": {
+          "name": "Dry ginger powder (sonth)",
+          "short": "dry ginger powder",
+          "note": "",
+          "amount": 0.25,
+          "unit": "tsp"
+        }
+      }
+    },
+    {
+      "key": "garlic",
+      "name": "Garlic cloves",
+      "note": "finely chopped",
+      "amount": 3,
+      "unit": "pc",
+      "whole": true,
+      "contains": [
+        "garlic"
+      ],
+      "swap": {
+        "garlic": {
+          "skip": true
+        }
+      }
+    },
+    {
+      "key": "garam",
+      "name": "Garam masala",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "key": "cuminPowder",
+      "name": "Cumin powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "key": "chilliPowder",
+      "name": "Red chilli powder",
+      "amount": 1,
+      "unit": "tsp",
+      "spice": true
+    },
+    {
+      "key": "salt",
+      "name": "Salt",
+      "amount": 0.75,
+      "unit": "tsp"
+    },
+    {
+      "key": "lemon",
+      "name": "Lemon juice",
+      "short": "lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "key": "oil",
+      "name": "Oil",
+      "note": "for cooking",
+      "amount": 2,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "id": "boil",
+      "title": "Boil the soya chunks",
+      "body": [
+        "Bring a large pot of water to a boil with a pinch of salt. Add {amt:soya} soya chunks and boil until soft all the way through."
+      ],
+      "timer": 480,
+      "range": "7–10 min",
+      "look": "A chunk pressed between your fingers feels soft, with no hard centre."
+    },
+    {
+      "id": "squeeze",
+      "title": "Rinse and squeeze",
+      "body": [
+        "Drain the chunks and rinse them under cold water until cool enough to handle.",
+        "Squeeze a handful at a time until no water drips out. This removes the beany smell and helps the chunks take up the masala."
+      ],
+      "est": 180,
+      "look": "Chunks that feel spongy and dry."
+    },
+    {
+      "id": "grind",
+      "title": "Crush the chunks",
+      "body": [
+        "Pulse the squeezed chunks in a mixer in short bursts to a coarse paste. It should hold together when pressed, but not be a smooth puree."
+      ],
+      "est": 240,
+      "look": "A coarse, crumbly paste that holds together when pressed."
+    },
+    {
+      "id": "mix",
+      "title": "Mix the kebab mixture",
+      "body": [
+        "In a bowl, combine the soya paste, {amt:besan} besan, {amt:mint} chopped mint, {amt:coriander} chopped coriander and {amt:greenChilli} green chillies.",
+        {
+          "text": "Add the grated onion, squeezed dry.",
+          "when": {
+            "allows": "onion"
+          }
+        },
+        {
+          "text": "Add {amt:garlic} garlic cloves, crushed.",
+          "when": {
+            "allows": "garlic"
+          }
+        },
+        {
+          "text": "Add {amt:ginger} {nm:ginger}, {amt:garam} garam masala, {amt:cuminPowder} cumin powder, {amt:chilliPowder} red chilli powder, {amt:salt} salt and {amt:lemon} {nm:lemon}. Knead for 2 minutes until it comes together."
+        }
+      ],
+      "est": 360,
+      "look": "A firm, sticky mixture that holds its shape."
+    },
+    {
+      "id": "shape",
+      "title": "Shape the kebabs",
+      "body": [
+        "Oil your palms. Divide the mixture into 8 portions and mould each onto a skewer, or shape into long, thin ovals by hand."
+      ],
+      "est": 360
+    },
+    {
+      "id": "chill",
+      "title": "Chill the kebabs",
+      "body": [
+        "Put the shaped kebabs in the fridge so they firm up and hold together while cooking."
+      ],
+      "timer": 900,
+      "range": "15–30 min"
+    },
+    {
+      "id": "cook",
+      "title": "Pan-grill the kebabs",
+      "body": [
+        "Heat {amt:oil} {nm:oil} in a non-stick pan on medium. Cook the kebabs, turning every 3 minutes, until browned all over and firm."
+      ],
+      "timer": 720,
+      "range": "10–14 min",
+      "look": "Kebabs browned on all sides, firm when pressed.",
+      "alerts": [
+        {
+          "key": "turn",
+          "title": "Turn the kebabs",
+          "text": "Turn the kebabs gently so they brown on the other side.",
+          "after": 180
+        },
+        {
+          "key": "turn2",
+          "title": "Turn again",
+          "text": "Turn once more to brown the remaining sides.",
+          "after": 420
+        }
+      ]
+    },
+    {
+      "id": "serve",
+      "title": "Serve",
+      "body": [
+        "Serve hot with mint chutney and lemon wedges."
+      ],
+      "est": 60
+    }
+  ],
+  "finish": {
+    "title": "Soya seekh kebab is ready",
+    "text": "Serve with mint chutney and lemon wedges. Leftovers keep for 2 days in the fridge. Reheat in a pan or air fryer to crisp them up again."
+  },
+  "tips": [
+    {
+      "title": "The kebabs crumble",
+      "icon": "drop",
+      "items": [
+        "Chill them for the full 15 minutes, and handle them gently. The besan sets them as they cook."
+      ]
+    },
+    {
+      "title": "The mixture is too wet",
+      "icon": "info",
+      "items": [
+        "Squeeze the chunks drier and add a spoonful more besan."
+      ]
+    }
+  ],
+  "image": "skewers.svg",
+  "imageAlt": "Illustration of grilled skewers"
+}
